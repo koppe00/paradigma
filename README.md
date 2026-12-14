@@ -1,4 +1,4 @@
-# Nagetrokken
+# Paradigma
 
 Nieuwssite die het topnieuws natrekt bij primaire bronnen en tegengeluid, en per artikel beoordeelt hoe de gevestigde
 media het brachten. Alles wordt gemaakt door AI-agents volgens een vaste werkwijze (zie `site/methode.md`).

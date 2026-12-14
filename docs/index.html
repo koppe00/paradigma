@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nagetrokken</title>
-<meta name="claude:search" content="Nederlandstalige nieuwssite die het topnieuws natrekt bij primaire bronnen en tegengeluid. Per artikel een oordeel over hoe de media het brachten, uitklapbare claims met bronnen en een inklapbaar onderzoeksdossier. Krantachtige vormgeving met serif-koppen, rode tab en rustige panelen.">
+<title>Paradigma – het nieuws van alle kanten</title>
+<meta name="claude:search" content="Paradigma, een Nederlandstalige nieuwssite die het topnieuws van alle kanten belicht. Per artikel een oordeel over hoe de gevestigde media het brachten, uitklapbare beweringen met bronnen, een onderzoeksdossier, archief en balans per medium. Krantachtige vormgeving met serif-koppen en een rode tab.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9edf0);--soft:light-dark(#555,#a9b4bb);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#18262d);--rule:light-dark(#d7d7d7,#2c3a42)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -26,6 +26,7 @@ a{color:inherit}
 header{border-bottom:1px solid var(--rule)}
 .mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 14px}
 .tab{display:block;width:46px;height:9px;background:var(--red);margin-bottom:12px}
+.tag{font-size:15px;color:var(--soft);margin-top:6px}
 .logo{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-weight:700;font-size:clamp(34px,6vw,50px);letter-spacing:-.01em;text-decoration:none;line-height:1}
 .meta{color:var(--soft);font-size:14px}
 nav{display:flex;gap:4px 16px;font-size:14px;padding-bottom:6px;flex-wrap:wrap}
@@ -35,7 +36,7 @@ nav a:hover,nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
 <div class="draft" id="draft" hidden>Conceptversie, niet openbaar. Inhoud is door AI-agents gemaakt en nog niet door een redacteur gecontroleerd.</div>
 <header><div class="wrap">
   <div class="mast">
-    <div><span class="tab"></span><a class="logo" href="#home">Nagetrokken</a></div>
+    <div><span class="tab"></span><a class="logo" href="#home">Paradigma</a><div class="tag">het nieuws van alle kanten</div></div>
     <div class="meta" id="date"></div>
   </div>
   <nav><a href="#home" id="n-home">Voorpagina</a><a href="#nl" id="n-nl">Nederland</a><a href="#int" id="n-int">Internationaal</a><a href="#methode" id="n-methode">Werkwijze</a></nav>
@@ -132,7 +133,7 @@ const C=()=>D.config||{};
 function slot(where){
   const c=C();
   if(c.advertenties)return`<div class="ad" aria-label="Advertentie">Advertentie</div>`;
-  if(c.steun_url)return`<div class="slot"><b>Steun onafhankelijk nagetrokken nieuws</b><p>Nagetrokken heeft geen adverteerders die meelezen. Met een kleine bijdrage houdt u het onafhankelijk.</p><a class="btn" href="${esc(c.steun_url)}" target="_blank" rel="noopener">Steun Nagetrokken</a></div>`;
+  if(c.steun_url)return`<div class="slot"><b>Steun onafhankelijk nieuws</b><p>${esc(C().naam)} heeft geen adverteerders die meelezen. Met een kleine bijdrage houdt u het onafhankelijk.</p><a class="btn" href="${esc(c.steun_url)}" target="_blank" rel="noopener">Steun ${esc(C().naam)}</a></div>`;
   return'';
 }
 const card=a=>`<a class="card" href="#a-${esc(a.id)}"><div class="vline"><span class="kick">${esc(a.region)}</span>${vtag(a.verdict)}</div><h3>${esc(a.title)}</h3><p>${esc(a.sub)}</p></a>`;
@@ -211,8 +212,8 @@ function route(){
   const h=(location.hash||'#home').slice(1);
   if(h==='claims'){document.getElementById('claims')?.scrollIntoView();return}
   const m=h.match(/^([atd])-([a-z0-9-]+)$/);
-  if(m){nav('');view.innerHTML='<p class="meta">Laden…</p>';load(m[2]).then(a=>{m[1]==='d'?dossier(a):article(a);document.title=a.title+' – '+(C().naam||'Nagetrokken');if(m[1]==='t')document.getElementById('claims')?.scrollIntoView();else scrollTo(0,0)}).catch(()=>{view.innerHTML='<p>Dit artikel is niet gevonden.</p>'});return}
-  document.title=C().naam||'Nagetrokken';scrollTo(0,0);
+  if(m){nav('');view.innerHTML='<p class="meta">Laden…</p>';load(m[2]).then(a=>{m[1]==='d'?dossier(a):article(a);document.title=a.title+' – '+(C().naam||'Paradigma');if(m[1]==='t')document.getElementById('claims')?.scrollIntoView();else scrollTo(0,0)}).catch(()=>{view.innerHTML='<p>Dit artikel is niet gevonden.</p>'});return}
+  document.title=C().naam||'Paradigma';scrollTo(0,0);
   const pages={methode:()=>{nav('methode');view.innerHTML=`<article class="art read"><div class="body">${D.methode}</div></article>`},colofon:()=>{nav('');view.innerHTML=`<article class="art read"><div class="body">${D.colofon}${C().uitgever?`<p><b>Uitgever:</b> ${esc(C().uitgever)}</p>`:''}${C().contact?`<p><b>Contact en correcties:</b> ${esc(C().contact)}</p>`:''}</div></article>`},correcties:()=>{nav('');corrections()},balans:()=>{nav('');balans()},archief:()=>{nav('');archive()},nl:()=>{nav('nl');home('nl')},int:()=>{nav('int');home('int')}};
   (pages[h]||(()=>{nav('home');home()}))();
 }

@@ -1,6 +1,8 @@
 # Werkwijze
 
-Nagetrokken brengt het belangrijkste nieuws van de dag, en laat zien wat er klopt van hoe de gevestigde media het brachten. Elk artikel doorloopt vier stappen.
+**P**rimaire bronnen, **A**ndere kant, **R**ealiteit: **A**lles **D**oorgelicht, **I**eder **G**eluid **M**eegewogen, **A**ltijd.
+
+Paradigma brengt het belangrijkste nieuws van de dag, en laat zien wat er klopt van hoe de gevestigde media het brachten. Elk artikel doorloopt vier stappen.
 
 1. **Verzamelen.** We stellen vast wat het belangrijkste Nederlandse en internationale nieuws is, en hoe meerdere gevestigde media het brengen: publieke omroep, kranten van verschillende signatuur, commerciële omroep, persbureaus en internationale media.
 2. **Onderzoeken.** We zoeken de primaire bronnen op: Kamerbrieven, persberichten, rechterlijke uitspraken, rapporten, officiële data. Elke kernbewering wordt daartegen getoetst. Daarna zoeken we actief het sterkste tegengeluid: van betrokken partijen, oppositie, onafhankelijke experts, burgerrechtenorganisaties, en ook buiten het gevestigde veld, zoals fundamentele tegenstanders en alternatieve media. Hoe belangrijker of omstredener het nieuws, hoe langer we doorzoeken.

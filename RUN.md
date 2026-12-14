@@ -1,4 +1,4 @@
-# Draaiboek: één run van de Nagetrokken-pipeline
+# Draaiboek: één run van de Paradigma-pipeline
 
 Je bent de **orkestrator**. Je doet zelf geen onderzoek en leest geen dossiers: je start agents, draait scripts en
 publiceert. Houd je eigen context klein: lees alleen eindantwoorden van agents en de uitvoer van scripts.

@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-12-explosie-servie",
+ "regio": "Internationaal",
+ "titel": "Explosie in Servische springstoffenfabriek Prva Iskra bij Belgrado: zeker 13 doden, ruim 1.700 gewonden",
+ "gangbare_framing": "Media brengen het als een ramp van ongekende omvang: in de nacht van 12 december ontplofte de springstoffenfabriek Prva Iskra in Baric (gemeente Obrenovac), ca. 20-30 km van Belgrado, met een kettingreactie van explosies; het dorp (ca. 6.000 inwoners) is grotendeels verwoest en geëvacueerd. De nadruk ligt op slachtoffers, beelden van verwoeste huizen en noodhulp (drinkwater onveilig, nationale rouw). De oorzaak is onduidelijk: de waarnemend defensieminister sluit sabotage niet uit, terwijl de militaire veiligheidsdienst en de directie wijzen op mogelijke technische fout of kettingreactie in de opslag. AP plaatst het in de context van een Servische politieke overgangsfase en Russische hybride sabotage in Europa, zonder verband te leggen. Op zondag 13 december liep het dodental op naar 13.",
+ "kernclaims": [
+  "De eerste explosie vond plaats op zaterdag 12 december 2026 rond 03:40 lokale tijd in Prva Iskra in Baric, gemeente Obrenovac; volgens het seismologisch instituut meer dan tien explosies binnen een kwartier (NOS, AP/CBS).",
+  "Dodental: 11 op zaterdag (o.a. een brandweerman), 13 op zondag na vondst van twee lichamen (AP); CBS-kop noemt 'at least 14' — te verifiëren.",
+  "Gewonden: ruim 1.700 (NOS-kop), 1.770 (NOS-tekst), 1.772 in behandeling (premier Macut via Al Jazeera), 1.800 (Euronews); 122 in ziekenhuis, onder wie 41 kinderen; 14 Chinese staatsburgers gewond.",
+  "Ca. 6.000 inwoners van Baric geëvacueerd; noodtoestand in Obrenovac; drinkwater onveilig, gas en stroom afgesloten (NOS, Al Jazeera).",
+  "Waarnemend defensieminister Bratislav Gasic sluit sabotage niet uit; militair veiligheidsdirecteur Nesovic heeft geen aanwijzingen voor sabotage (NOS); het OM voor georganiseerde misdaad leidt het onderzoek (AP).",
+  "Directeur Stanoje Biocanin: eerste ontploffing waar grote hoeveelheden springstof lagen opgeslagen, met kettingreactie (CBS/RTS); Causic: begin in een droogfaciliteit voor springstoffen (Al Jazeera).",
+  "Oppositiepoliticus/oud-legerchef Zdravko Ponos claimt dat 16 ton explosieven naar de Hongaarse grens zou worden vervoerd — onbevestigd (AP).",
+  "De fabriek (opgericht 1938) maakt TNT en hoogexplosieven, levert aan Servische defensie-industrie en buitenlandse wapenproducenten; eerder ongevallen in 1996, 2006 (en 2021).",
+  "AP: de langregerende regering van Vucic verloor in oktober verkiezingen van een studentenbeweging; er zit een overgangsregering — opvallende politieke context, te verifiëren.",
+  "Nationale rouw: NOS noemt 'van woensdag t/m dinsdag', Al Jazeera 'zondag t/m dinsdag' — tegenstrijdig."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Ravage in wijde omtrek na explosie Servische munitiefabriek, 11 doden en 1700 gewonden",
+   "url": "https://nos.nl/artikel/2643483-ravage-in-wijde-omtrek-na-explosie-servische-munitiefabriek-11-doden-en-1700-gewonden",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Nog twee doden gevonden bij uitkammen verwoest Servisch dorp",
+   "url": "https://nos.nl/artikel/2643596-nog-twee-doden-gevonden-bij-uitkammen-verwoest-servisch-dorp",
+   "datum": "2026-12-13"
+  },
+  {
+   "medium": "AP (via Yahoo News)",
+   "titel": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+   "url": "https://www.yahoo.com/news/world/articles/serbias-top-security-officials-meet-094830944.html",
+   "datum": "2026-12-13"
+  },
+  {
+   "medium": "Al Jazeera",
+   "titel": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+   "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "CBS News",
+   "titel": "At least 14 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "datum": "2026-12-12/13"
+  },
+  {
+   "medium": "Euronews",
+   "titel": "Latest news bulletin December 13th 2026 – evening",
+   "url": "https://www.euronews.com/video/2026/12/13/latest-news-bulletin-december-13th-2026-evening",
+   "datum": "2026-12-13"
+  }
+ ],
+ "genoemde_actoren": [
+  "Bratislav Gasic (waarnemend minister van Defensie)",
+  "Nesovic (directeur militaire veiligheidsdienst)",
+  "Luka Causic (hoofd noodhulpsector ministerie Binnenlandse Zaken)",
+  "Djuro Macut (premier overgangsregering)",
+  "Zlatibor Loncar (waarnemend minister Volksgezondheid)",
+  "Stanoje Biocanin (algemeen directeur Prva Iskra)",
+  "Zdravko Ponos (oppositie, oud-legerchef)",
+  "Dragan Mikovic (ministerie Binnenlandse Zaken)",
+  "Inwoners van Baric",
+  "WHO-directeur Tedros, Ursula von der Leyen, Maria Zacharova (solidariteit)",
+  "Novak Djokovic (oproep tot eenheid)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Werknemers en vakbonden van de fabriek over veiligheidscultuur en eerdere incidenten.",
+  "Onafhankelijke explosievenexperts over de plausibiliteit van sabotage versus ongeval.",
+  "Het nieuwe (inkomende) Servische bestuur en de vertrekkende Vucic-regering over toezicht.",
+  "Eigendomsstructuur en afnemers van de fabriek (exportbestemmingen, mogelijk Oekraïne-gerelateerd) — wordt nauwelijks belicht.",
+  "Milieu- en gezondheidsautoriteiten over luchtvervuiling en langetermijneffecten."
+ ]
+}

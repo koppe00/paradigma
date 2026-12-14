@@ -1,0 +1,93 @@
+{
+  "id": 5,
+  "oordeel": "Klopt, maar mist context",
+  "oordeel_uitleg": "Kop en lead van de NOS kloppen: de sector staat onder druk en de zorgen worden aan ouders en instellingen toegeschreven. In de tekst ontbreekt dat de zestien kinderen een noodscenario hebben. Ook staat er niet bij dat de 110 procent een contractueel plafond is op een tarief dat op kosten uit 2014 is gebaseerd, en dat 24 december maar voor één villa geldt.",
+  "claims": [
+    {
+      "claim": "Villa ExpertCare (eigendom van B. Braun) sluit om financiële redenen zijn zorgvilla's, waar ongeveer 80 kinderen medische kindzorg kregen.",
+      "media": ["NOS"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "B. Braun is eigenaar en de sluiting betrof 'circa 80 kinderen' (Kamerbrief april 2026; Kamervragen Bikker). De financiële reden komt van VEC zelf. Volgens Omroep Brabant achtte de Ondernemingskamer 'grote verliezen sinds 2021' voldoende om te mogen stoppen. Volgens VEC ging het ook om zorginhoudelijke en organisatorische houdbaarheid, en de IGJ greep in vanwege kwaliteit en veiligheid. Het is dus niet alleen geld.",
+      "bronnen": [
+        {"titel": "Kamerbrief 10-04-2026, Kamerstuk 24 170 nr. 399", "url": "https://zoek.officielebekendmakingen.nl/kst-24170-399.pdf"},
+        {"titel": "Antwoorden Kamervragen Bikker (2026Z02971)", "url": "https://www.openkamer.org/kamervraag/2026Z02971/"},
+        {"titel": "Villa ExpertCare, eigen verklaring", "url": "https://expertcare.nl/villa-expertcare/"}
+      ]
+    },
+    {
+      "claim": "De laatste kinderen vertrekken op 24 december; voor zestien kinderen is nog geen andere plek.",
+      "media": ["NOS"],
+      "oordeel": "mist context",
+      "toelichting": "Het getal zestien komt uit de Kamerbrief van 20 november, via NOS, Skipr en Omroep Brabant; de brief zelf was niet leesbaar. Het gaat om kinderen zonder passende vervolgplek. Voor hen geldt een noodscenario, zoals thuiszorg of tijdelijke ziekenhuisopname, dat verzekeraars en zorgkantoren per kind hebben uitgewerkt. Dat meldde de NOS op 20 november wel en op 12 december niet. 24 december is de sluitingsdatum van Rijswijk; Wezep sluit op 31 december.",
+      "bronnen": [
+        {"titel": "NOS 20-11-2026: Ondanks belofte hebben nog niet alle zorgvilla-kinderen een nieuwe plek", "url": "https://nos.nl/artikel/2640331-ondanks-belofte-hebben-nog-niet-alle-zorgvilla-kinderen-een-nieuwe-plek"},
+        {"titel": "Kamerbrief 29-06-2026, Kamerstuk 24 170 nr. 409", "url": "https://zoek.officielebekendmakingen.nl/kst-1262803.pdf"},
+        {"titel": "Omroep Brabant 10-11-2026: Grote zorgen om kinderen na sluiting zorgvilla's", "url": "https://www.omroepbrabant.nl/nieuws/6034020/grote-zorgen-om-kinderen-na-sluiting-zorgvillas-hoe-nu-verder"}
+      ]
+    },
+    {
+      "claim": "Zorgverzekeraars hebben het tarief dit jaar verhoogd naar 110 procent om op korte termijn plekken te creëren.",
+      "media": ["NOS", "Nationale Zorggids"],
+      "oordeel": "mist context",
+      "toelichting": "De NZa-beleidsregel van maart 2026 staat toe dat het maximumtarief met ten hoogste 10 procent wordt verhoogd als de verzekeraar dat schriftelijk overeenkomt. Het gaat dus om een plafond per contract, geen generieke verhoging. Dat verzekeraars dit breed toepassen, staat alleen bij de NOS; de Nationale Zorggids herhaalt de NOS. De maximumtarieven zijn gebaseerd op kosten uit boekjaar 2014.",
+      "bronnen": [
+        {"titel": "NZa Beleidsregel BR/REG-26109a, Staatscourant 2026, 10755", "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-10755.pdf"}
+      ]
+    },
+    {
+      "claim": "De NZa onderzoekt de kostprijs; nieuwe tarieven gelden pas vanaf 2028.",
+      "media": ["NOS"],
+      "oordeel": "klopt",
+      "toelichting": "De minister antwoordde op Kamervragen dat de maximumtarieven 'indien nodig' worden herijkt voor 2028. In het debat van 2 juli noemde zij resultaten in het voorjaar van 2027 en nieuwe tarieven per 1 januari 2028. Herijking betekent niet automatisch een verhoging.",
+      "bronnen": [
+        {"titel": "Antwoorden Kamervragen Bikker (2026Z02971)", "url": "https://www.openkamer.org/kamervraag/2026Z02971/"},
+        {"titel": "Handelingen debat 2 juli 2026", "url": "https://www.tweedekamer.nl/downloads/document?id=2026D47948"}
+      ]
+    },
+    {
+      "claim": "Branchevereniging Binkz start met het ministerie een onderzoek naar wachtlijsten en het aantal kinderen dat medische kindzorg nodig heeft.",
+      "media": ["NOS", "Nationale Zorggids"],
+      "oordeel": "niet te controleren",
+      "toelichting": "Een formele opdracht of opleverdatum is niet gevonden; de bewering rust op Binkz. Het past wel bij de aangekondigde 'verkenning van behoeften en capaciteit' (debat 2 juli) en bij het verzoek van de Kamercommissie om een langetermijnvisie. Dat aantallen en capaciteit onbekend zijn, bevestigt de minister zelf ('capaciteit niet bekend').",
+      "bronnen": [
+        {"titel": "Antwoorden Kamervragen Bikker (2026Z02971)", "url": "https://www.openkamer.org/kamervraag/2026Z02971/"},
+        {"titel": "Commissieverzoek 11-11-2026", "url": "https://www.tweedekamer.nl/downloads/document?id=2026D57393"}
+      ]
+    },
+    {
+      "claim": "Kinderhospices en gespecialiseerde opvanglocaties kunnen de groeiende vraag nauwelijks bijbenen.",
+      "media": ["Nationale Zorggids"],
+      "oordeel": "niet te controleren",
+      "toelichting": "Er zijn geen cijfers over de vraag of over de groei ervan. De minister schrijft dat de capaciteit van de zeven andere aanbieders niet bekend is, en het onderzoek naar wachtlijsten moet nog beginnen. Dat er een tekort aan plekken is, blijkt wel uit de sluiting van VEC: interim-bestuurder Kruithof noemt de eerdere inschatting 'naïef'. Een groeiende vraag is niet gedocumenteerd. Nationale Zorggids is een vaksite die de NOS herpubliceert.",
+      "bronnen": [
+        {"titel": "Nationale Zorggids 14-12-2026: Aanbieders van intensieve kindzorg maken zich grote zorgen over de toekomst", "url": "https://www.nationalezorggids.nl/gehandicaptenzorg/aanbieders-van-intensieve-kindzorg-maken-zich-grote-zorgen-over-de-toekomst/"},
+        {"titel": "Antwoorden Kamervragen Bikker (2026Z02971)", "url": "https://www.openkamer.org/kamervraag/2026Z02971/"}
+      ]
+    },
+    {
+      "claim": "Een nieuwe cao gaat in februari in; kinderhospice Binnenveld vreest de financiële gevolgen.",
+      "media": ["NOS"],
+      "oordeel": "niet te controleren",
+      "toelichting": "De zorg van Binnenveld is als uitspraak in de NOS gedocumenteerd. Welke cao het betreft en wat de financiële gevolgen zijn, is niet vastgesteld.",
+      "bronnen": [
+        {"titel": "NOS 12-12-2026: Grote zorgen bij ouders en instellingen", "url": "https://nos.nl/artikel/2643442-grote-zorgen-bij-ouders-en-instellingen-medische-kindzorg-staat-onder-druk"}
+      ]
+    }
+  ],
+  "andere_kant": [
+    {"wie": "Villa ExpertCare / B. Braun", "belang": "Verliezen stoppen en reputatieschade beperken", "argument": "Verlieslatend sinds 2021 (ongeveer €1 mln per jaar op €5,5 mln omzet), tarieven bewegen onvoldoende mee en voortzetting is 'niet langer verantwoord'. De interim-bestuurder erkent dat de capaciteitsinschatting 'naïef' was.", "onderbouwing": "aannemelijk"},
+    {"wie": "Minister / VWS", "belang": "Beperkte bevoegdheden en budget", "argument": "Er is geen mandaat om VEC te dwingen, staatssteunregels beletten financiële steun, en de zorgplicht ligt bij de verzekeraars.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Zorgverzekeraars en zorgkantoren", "belang": "Kostenbeheersing en hun zorgplicht", "argument": "Zij zijn voorbereid op acute discontinuïteit, hebben per kind een noodscenario en blijven zich inzetten voor een plek. Een eigen verklaring over de 110 procent is niet gevonden.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Kinderhospice Binnenveld en Binkz", "belang": "Voortbestaan van non-profitaanbieders en de sector", "argument": "Een hoger tarief levert geen plekken op zolang ruimte en personeel de knelpunten zijn. Binkz wil een noodfonds, een sneller kostprijsonderzoek en handhaving van de zorgplicht.", "onderbouwing": "aannemelijk"},
+    {"wie": "Kamerleden (SP, PRO, CU) en de cliëntenraad", "belang": "Politieke controle en de belangen van ouders", "argument": "Een multinational stoot verlieslatende niszorg af in het belang van de aandeelhouder. Zij willen interventiebevoegdheden. De vastgoedsuggesties zijn niet getoetst.", "onderbouwing": "speculatief"}
+  ],
+  "open_vragen": [
+    "Wat staat er precies in de Kamerbrief van 20 november over de zestien kinderen, en hoe lang duren hun noodscenario's?",
+    "Welke verzekeraars contracteren in 2026 daadwerkelijk het maximum van plus 10 procent, en voor welke aanbieders?",
+    "Is het onderzoek van Binkz en VWS formeel gestart, en wanneer levert het iets op?",
+    "Wat werd toegezegd in het commissiedebat van 25 november?",
+    "Zijn de verliescijfers van VEC onafhankelijk te toetsen?"
+  ],
+  "getoetste_media": ["NOS"],
+  "goed_gebracht": []
+}

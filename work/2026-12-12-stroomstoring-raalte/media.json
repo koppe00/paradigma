@@ -1,0 +1,162 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+  "lead": "Heel Raalte en omgeving zijn weer voorzien van stroom.",
+  "datum": "2026-12-12 22:40",
+  "url": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld",
+  "route": "Uit dossier_2; lead en tijd bevestigd via WebFetch op feeds.nos.nl/nosnieuwsbinnenland (item https://nos.nl/l/2643564)"
+ },
+ {
+  "medium": "NOS (eerder stuk)",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Nog 4000 aansluitingen Raalte zonder stroom, deel spanningsstation 'onherstelbaar beschadigd'",
+  "lead": "De problemen begonnen vanochtend vroeg toen er kortsluiting ontstond in een elektriciteitsstation in het Overijsselse dorp.",
+  "datum": "2026-12-11 07:40 GMT",
+  "url": "https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd",
+  "route": "Bing News RSS via WebFetch (run 4 aanvulronde, 14-12), query 'Raalte stroom Enexis': kop en eerste zin zelf gezien (kop is bijgewerkte versie; eerdere kop volgens ground.news: 'Duizenden huishoudens zonder stroom in Overijssel door brand in elektrakast'). Zelfde feed: NOS 11-12 02:29 GMT '6000 aansluitingen Raalte nog urenlang zonder stroom' (https://nos.nl/artikel/2643313) en NOS 11-12 13:55 GMT 'Raalte improviseert tijdens stroomstoring: 'Tap werkt en lampen staan aan'' (https://nos.nl/artikel/2643427)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": true,
+  "kop": "Na ruim 40 uur hebben alle huishoudens in Raalte weer stroom",
+  "lead": "De stroomstoring in Raalte is verholpen, bevestigd netbeheerder Enexis aan NU.nl. (beschrijving daarna afgekapt)",
+  "datum": "2026-12-12 14:39 GMT",
+  "url": "https://www.nu.nl/binnenland/6419687/na-ruim-40-uur-hebben-alle-huishoudens-in-raalte-weer-stroom.html",
+  "route": "Bing News RSS via WebFetch (run 4 aanvulronde, 14-12), query 'Raalte stroom Enexis'. Ook gezien: 'Bewoners Raalte en omgeving zitten nog enkele uren langer zonder stroom' (11-12 23:40 GMT, /binnenland/6419623/), 'Stroomstoring in Raalte zo hardnekkig dat netbeheerder geen eindtijd kan geven' (12-12 07:53 GMT, /binnenland/6419659/; lead: 'De stroomstoring die Raalte sinds vrijdag in zijn greep houdt blijkt zo hardnekkig dat netbeheerder Enexis…', afgekapt) en 'Jumbo annuleert deel van online bestellingen door stroomstoring in Raalte' (11-12 11:52 GMT, /economie/6419596/)"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": true,
+  "kop": "Na bijna 43 uur heeft iedereen in Raalte weer stroom, maar wel voor noodzakelijke apparaten",
+  "lead": "Iedereen in Raalte en omgeving heeft weer stroom, meldt Enexis. (beschrijving daarna afgekapt)",
+  "datum": "2026-12-12 13:38 GMT",
+  "url": "https://www.msn.com/nl-nl/nieuws/overig/na-bijna-43-uur-heeft-iedereen-in-raalte-weer-stroom-maar-wel-voor-noodzakelijke-apparaten/ar-AA2js65y",
+  "route": "Bing News RSS via WebFetch (run 4 aanvulronde, 14-12), query 'Raalte stroom Enexis'; via MSN-overname ('RTL Nieuws & Entertainment on MSN'). Ook: 'Nog steeds 2500 adressen zonder stroom in Raalte' (12-12 03:33 GMT, https://www.msn.com/nl-nl/nieuws/other/nog-steeds-2500-adressen-zonder-stroom-in-raalte/ar-AA2jrhxi; Nederlandse lead niet letterlijk gekregen). Query met site:rtl.nl gaf lege feed"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "nu.nl/rss, telegraaf.nl/rss, ad.nl/home/rss.xml, volkskrant.nl/nrc.nl/trouw.nl-RSS via WebFetch: site geblokkeerd; rtl.nl en fd.nl via Bash: proxy weigert host. WebSearch ('stroomstoring Raalte hersteld Enexis', 'Raalte stroomstoring 22.000 huishoudens brand stroomstation', 'Raalte stroom weer terug na 40 uur Heino Lemelerveld') gaf geen resultaat van dit medium. Bing News RSS-route (werkte bij bericht 1) niet meer bruikbaar: WebFetch-limiet bereikt. Aanvulronde 14-12: Bing News RSS 'Raalte stroomstoring site:telegraaf.nl' en 'Raalte stroom site:telegraaf.nl' gaf alleen oudere stroomstoringen (Den Haag, Spanje e.d.), niets over Raalte; ook niet in ongefilterde queries."
+ },
+ {
+  "medium": "AD (incl. De Stentor/Gelderlander)",
+  "soort": "krant (populair)",
+  "gevonden": true,
+  "kop": "Live stroomstoring Raalte | Karren met voedsel weggegooid, verwachte eindtijd storing bijgesteld naar 04.00 uur",
+  "lead": "In Raalte en omgeving zaten vrijdagochtend naar schatting meer dan 20.000 huishoudens zonder stroom.",
+  "datum": "2026-12-11 09:43 GMT",
+  "url": "https://www.ad.nl/binnenland/live-stroomstoring-raalte-karren-met-voedsel-weggegooid-verwachte-eindtijd-storing-bijgesteld-naar-04-00-uur~a81e91ac/",
+  "route": "Bing News RSS via WebFetch (run 4 aanvulronde, 14-12), query 'Raalte stroomstoring': originele kop en eerste zin zelf gezien (liveblog, kop wordt bijgewerkt). DPG-regio: De Stentor 13-12 09:39 GMT 'Grote stroomstoring rond Raalte is voorbij, onderzoek naar de oorzaak nog niet' (lead: 'De grote stroomstoring in Raalte en omstreken is voorbij.'; https://www.destentor.nl/raalte/grote-stroomstoring-rond-raalte-is-voorbij-onderzoek-naar-de-oorzaak-nog-niet~a1b2e973/); Tubantia 11-12 15:25 GMT 'LIVE | Grote stroomstoring houdt regio rond Raalte dag lang in haar greep: nog 3000 huishoudens in het donker'; BN DeStem 12-12 01:41 GMT 'Stroomstoring in Raalte voorbij na bijna twee dagen: 'Enorm improvisatievermogen''. Eerder alleen via ground.news (Engelse vertaling)"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "nu.nl/rss, telegraaf.nl/rss, ad.nl/home/rss.xml, volkskrant.nl/nrc.nl/trouw.nl-RSS via WebFetch: site geblokkeerd; rtl.nl en fd.nl via Bash: proxy weigert host. WebSearch ('stroomstoring Raalte hersteld Enexis', 'Raalte stroomstoring 22.000 huishoudens brand stroomstation', 'Raalte stroom weer terug na 40 uur Heino Lemelerveld') gaf geen resultaat van dit medium. Bing News RSS-route (werkte bij bericht 1) niet meer bruikbaar: WebFetch-limiet bereikt. Aanvulronde 14-12: Bing News RSS 'Raalte stroomstoring site:volkskrant.nl' gaf alleen oudere stroomstoringen (Den Haag, Spanje e.d.), niets over Raalte; ook niet in ongefilterde queries."
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "nu.nl/rss, telegraaf.nl/rss, ad.nl/home/rss.xml, volkskrant.nl/nrc.nl/trouw.nl-RSS via WebFetch: site geblokkeerd; rtl.nl en fd.nl via Bash: proxy weigert host. WebSearch ('stroomstoring Raalte hersteld Enexis', 'Raalte stroomstoring 22.000 huishoudens brand stroomstation', 'Raalte stroom weer terug na 40 uur Heino Lemelerveld') gaf geen resultaat van dit medium. Bing News RSS-route (werkte bij bericht 1) niet meer bruikbaar: WebFetch-limiet bereikt. Aanvulronde 14-12: Bing News RSS 'Raalte stroomstoring site:nrc.nl' gaf alleen oudere stroomstoringen (Den Haag, Spanje e.d.), niets over Raalte; ook niet in ongefilterde queries."
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "Burgemeester Raalte over de stroomstoring: 'Kijk of je elkaar kunt helpen'",
+  "lead": "De burgemeester van Raalte, Rob Zuidema, heeft inwoners opgeroepen om naar elkaar om te kijken.",
+  "datum": "2026-12-11 05:50 GMT",
+  "url": "https://www.trouw.nl/laatste-nieuws/burgemeester-raalte-over-de-stroomstoring-kijk-of-je-elkaar-kunt-helpen~b5fa4ae3/",
+  "route": "Bing News RSS via WebFetch (run 4 aanvulronde, 14-12), query 'Raalte stroomstoring site:trouw.nl': kop en eerste zin zelf gezien (rubriek laatste-nieuws, vermoedelijk ANP). Ook: 'Storing voorbij: iedereen in Raalte en omgeving heeft weer stroom' (12-12 14:49 GMT, https://www.trouw.nl/binnenland/storing-voorbij-iedereen-in-raalte-en-omgeving-heeft-weer-stroom~ba1cfbfc/; lead afgekapt: 'Kort voor 22.30 uur zaterdagavond hadden de laatste 186 aansluitingen, vooral gevestigd op een bedrijventerrein,')"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "nu.nl/rss, telegraaf.nl/rss, ad.nl/home/rss.xml, volkskrant.nl/nrc.nl/trouw.nl-RSS via WebFetch: site geblokkeerd; rtl.nl en fd.nl via Bash: proxy weigert host. WebSearch ('stroomstoring Raalte hersteld Enexis', 'Raalte stroomstoring 22.000 huishoudens brand stroomstation', 'Raalte stroom weer terug na 40 uur Heino Lemelerveld') gaf geen resultaat van dit medium. Bing News RSS-route (werkte bij bericht 1) niet meer bruikbaar: WebFetch-limiet bereikt. Aanvulronde 14-12: niet in ongefilterde Bing News RSS-queries ('Raalte stroomstoring', 'Raalte stroom Enexis'); geen aparte site-query gedaan."
+ },
+ {
+  "medium": "ANP (via Welingelichte Kringen)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Zendmasten uitgevallen door stroomstoring in Raalte",
+  "lead": "RAALTE (ANP) - Zendmasten van telecombedrijven zijn uitgevallen als gevolg van de stroomstoring in Raalte. (daarna afgekapt)",
+  "datum": "2026-12-11",
+  "url": "https://www.welingelichtekringen.nl/samenleving/zendmasten-uitgevallen-door-stroomstoring-in-raalte",
+  "route": "Uit dossier_2 (inhoud: KPN 15, VodafoneZiggo 4 masten uit; lead niet letterlijk vastgelegd); URL opnieuw gevonden via WebSearch. Aanvulronde: zelfde kop en lead zelf gezien via Bing News RSS ('ANP on MSN', 11-12 08:34 GMT, https://www.msn.com/nl-nl/nieuws/other/zendmasten-uitgevallen-door-stroomstoring-in-raalte/ar-AA2jmatt)"
+ },
+ {
+  "medium": "Hart van Nederland",
+  "soort": "commerciële tv (Talpa), aanvullend",
+  "gevonden": true,
+  "kop": "Kortsluiting oorzaak van stroomstoring Raalte: 'Toevalligheid en pech'",
+  "lead": "",
+  "datum": "2026-12-11 10:05",
+  "url": "https://www.hartvannederland.nl/tech/storing/artikelen/kortsluiting-oorzaak-van-stroomstoring-raalte-rond-1400-uur-opgelost",
+  "route": "Uit dossier_2. WebSearch toont nog vijf HvN-artikelen (koppen niet zichtbaar, alleen URL): raalte-20000-huishoudens-zonder-stroom-door-brand-in-elektrakast, steeds-meer-huizen-weer-stroom-in-raalte-en-heino, raalte-6000-huishoudens-pas-rond-middernacht-weer-stroom (kop volgens dossier: 'Politie onderzoekt stroomstoring Raalte, nog geen aanwijzingen voor opzet'), overijssel-raalte-stroomstoring-3000-adressen-herstel-vertraagd, overijssel-raalte-stroomstoring-2500-huishoudens-herstel-vertraagd"
+ },
+ {
+  "medium": "NL Times",
+  "soort": "Engelstalig online nieuws (NL)",
+  "gevonden": true,
+  "kop": "Fire at Raalte substation leaves 20,000 Overijssel households without power",
+  "lead": "",
+  "datum": "2026-12-11 08:00",
+  "url": "https://nltimes.nl/node/93798",
+  "route": "Uit dossier_2. WebSearch vond ook https://nltimes.nl/node/93819 (kop niet zichtbaar, vermoedelijk vervolg; niet gelezen)"
+ },
+ {
+  "medium": "DutchNews.nl",
+  "soort": "Engelstalig online nieuws (NL)",
+  "gevonden": true,
+  "kop": "Substation fire leaves 22,000 Overijssel homes without power",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://www.dutchnews.nl/2026/12/substation-fire-leaves-22000-overijssel-homes-without-power/",
+  "route": "Uit dossier_2; opnieuw gevonden via WebSearch"
+ },
+ {
+  "medium": "Overige (Reformatorisch Dagblad, BD, Nieuws.nl, 1Zwolle, RTV Oost)",
+  "soort": "diverse, aanvullend",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "https://ground.news/article/major-power-outage-in-overijssel-22-000-households-without-power",
+  "route": "Volgens dossier_2 vermeld door ground.news (16 media), maar artikelen niet gelezen; RTV Oost blokkeert via robots.txt. Aanvulronde (Bing News RSS) wel gezien: RD 12-12 14:48 GMT 'Lof van burgemeester Raalte voor betrokkenen bij stroomstoring' (https://www.rd.nl/a/lof-van-burgemeester-raalte-voor-betrokkenen-bij-stroomstoring); RD 12-12 09:34 GMT 'Steeds meer mensen met stroom in Raalte en omgeving'; WNL 12-12 'Herstel stroom in Raalte duurt langer dan verwacht'; NPO Radio 1 'Zo'n 21.000 huishoudens zonder stroom in Raalte door kortsluiting en brand in middenspanningsstation'; Hart van Nederland 13-12 'Raalte komt weer op gang na stroomstoring, zuinig doen met stroom hoeft niet meer'"
+ },
+ {
+  "medium": "Internationaal (Reuters/AP/AFP/BBC)",
+  "soort": "internationaal",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Lokaal binnenlands bericht; niet gezocht, behalve dat WebSearch geen internationale titels opleverde"
+ }
+]

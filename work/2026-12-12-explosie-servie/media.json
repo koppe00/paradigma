@@ -1,0 +1,242 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Ravage in wijde omtrek na explosie Servische munitiefabriek, 11 doden en 1700 gewonden",
+  "lead": "(niet opnieuw gelezen; volgens dossier noemt de tekst 1.770 gewonden)",
+  "datum": "2026-12-12",
+  "url": "https://nos.nl/artikel/2643483-ravage-in-wijde-omtrek-na-explosie-servische-munitiefabriek-11-doden-en-1700-gewonden",
+  "route": "overgenomen uit dossier_6 / stories.json"
+ },
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Nog twee doden gevonden bij uitkammen verwoest Servisch dorp",
+  "lead": "(niet opnieuw gelezen; volgens dossier: 13 doden, Vučić noemt het 'hoogst verdacht')",
+  "datum": "2026-12-13",
+  "url": "https://nos.nl/artikel/2643596-nog-twee-doden-gevonden-bij-uitkammen-verwoest-servisch-dorp",
+  "route": "overgenomen uit dossier_6 / stories.json"
+ },
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Doden en zeker 1000 gewonden door explosie van Servische munitiefabriek",
+  "lead": "(parafrase van Bing RSS-description) Explosie rond 03.30 uur beschadigde gebouwen in de omgeving; aantal slachtoffers nog onduidelijk.",
+  "datum": "2026-12-12 00:18 GMT",
+  "url": "https://nos.nl/artikel/2643453-doden-en-zeker-1000-gewonden-door-explosie-van-servische-munitiefabriek",
+  "route": "Bing News RSS 'Servië explosie fabriek' (cc=nl), WebFetch 14-12; vroege NOS-versie"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": true,
+  "kop": "Explosie Servische wapenfabriek Barič: wijst alles naar Rusland?",
+  "lead": "(niet gezien; artikel zelf niet leesbaar)",
+  "datum": "2026-12-12 (21:15 volgens Newslocker)",
+  "url": "https://www.newslocker.com/nl-nl/nieuws/sport/explosie-servische-wapenfabriek-bari-wijst-alles-naar-rusland-de-telegraaf/",
+  "route": "kop via aggregator Newslocker (Google Nieuws-bundel), WebFetch; telegraaf.nl/rss geblokkeerd; aanvulronde 14-12: Bing News RSS 'Servië explosie site:telegraaf.nl' gaf geen items uit 10-14 dec, lead nog steeds niet gezien"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": true,
+  "kop": "Dit weten we over de verwoestende ontploffing in een explosievenfabriek in Servië",
+  "lead": "(parafrase van Bing RSS-description, niet letterlijk) Explosies in een explosievenfabriek in een voorstad van Belgrado schokken Servië; zeker elf doden en 700 gewonden.",
+  "datum": "2026-12-12 14:37 GMT",
+  "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5670322/dit-weten-we-over-ontploffing-explosie-explosievenfabriek-servie",
+  "route": "Bing News RSS (zoekterm op kop + RTL), WebFetch 14-12; kop zelf gezien (eerder via Google Nieuws-bundel als 'Dit weten we over de ontploffing in een explosievenfabriek in Servië' – Bing-kop bevat 'verwoestende'); lead alleen als parafrase"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": true,
+  "kop": "Vraagtekens na gigantische explosie in Servische munitiefabriek: corruptie, incompetentie of toch sabotage?",
+  "lead": "(parafrase van Bing RSS-description, niet letterlijk) In Baric smeult het nog; bewoners halen spullen uit hun huizen. Het stuk bespreekt mogelijke oorzaken.",
+  "datum": "2026-12-13 13:17 GMT",
+  "url": "https://www.volkskrant.nl/buitenland/vraagtekens-na-gigantische-explosie-in-servische-munitiefabriek-corruptie-incompetentie-of-toch-sabotage~b874ecc6/",
+  "route": "Bing News RSS 'Servië explosie fabriek' (cc=nl), WebFetch 14-12; kop zelf gezien, lead als parafrase. Eerdere route: Google Nieuws-samenvatting op Newslocker"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": true,
+  "kop": "700 gewonden en ook doden na ontploffing bij explosievenfabriek in Servië",
+  "lead": "(parafrase van Bing RSS-description) In de nacht van vrijdag op zaterdag zware ontploffing op een industrieterrein; hulpdiensten melden minstens 700 gewonden.",
+  "datum": "2026-12-12 00:28 GMT",
+  "url": "https://www.nu.nl/buitenland/6419626/700-gewonden-en-ook-doden-na-ontploffing-bij-explosievenfabriek-in-servie.html",
+  "route": "Bing News RSS 'Servië explosie site:nu.nl', WebFetch 14-12; kop gezien, lead als parafrase. Meer NU-stukken: zie volgende regels"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": true,
+  "kop": "Servische fabriek leverde wapens aan Oekraïne en was belangrijke schakel in EU",
+  "lead": "(parafrase van Bing RSS-description) Prva Iskra had al eerder een dodelijk incident; de explosie roept vragen op over de veiligheid van het complex.",
+  "datum": "2026-12-13 08:38 GMT",
+  "url": "https://www.nu.nl/buitenland/6419730/servische-fabriek-leverde-wapens-aan-oekraine-en-was-belangrijke-schakel-in-eu.html",
+  "route": "Bing News RSS 'Servië explosie site:nu.nl', WebFetch 14-12. Overige NU-koppen in die feed: 'Drie dagen nationale rouw in Servië na dodelijke explosies in munitiefabriek' (12-12), 'Servië verscherpt beveiliging militaire faciliteiten na explosie' (13-12), 'Nog altijd kleine explosies in Servië, extra veiligheidsmaatregelen in Polen' (14-12; description: minstens 14 doden, 1.700 gewonden), liveblog 'Teruglezen | Ooggetuigen spreken van vuurbal en enorme knal bij explosie Servië'"
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": true,
+  "kop": "Van het dorp Baric is weinig over na dodelijke explosie, aan alle kanten schiet Servië te hulp",
+  "lead": "(parafrase van Bing RSS-description) Een dag na de explosie in een munitiefabriek in Baric is de onderlinge steun onder Serviërs groot, meldt correspondent Thijs Kettenis.",
+  "datum": "2026-12-13 07:40 GMT",
+  "url": "https://www.ad.nl/buitenland/van-het-dorp-baric-is-weinig-over-na-dodelijke-explosie-aan-alle-kanten-schiet-servie-te-hulp~a240f75e/",
+  "route": "Bing News RSS 'Servië explosie site:ad.nl', WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "In omgeving van ontplofte explosievenfabriek staat bijna geen huis meer overeind: ‘Alles is verwoest, Baric bestaat niet meer’",
+  "lead": "(parafrase van Bing RSS-description) Minstens dertien doden en ruim 1.600 gewonden bij ontploffing in dorp bij Belgrado; er waren eerder al zorgen over de fabriek.",
+  "datum": "2026-12-13 11:42 GMT",
+  "url": "https://www.nrc.nl/nieuws/2026/12/13/in-omgeving-van-ontplofte-explosievenfabriek-staat-bijna-geen-huis-meer-overeind-alles-is-verwoest-baric-bestaat-niet-meer-a4943674",
+  "route": "Bing News RSS 'Servië Baric site:nrc.nl', WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "Servië rouwt: in Baric staat bijna geen huis meer overeind | In Het Nieuws",
+  "lead": "(parafrase van Bing RSS-description) Nationale rouw; meer dan duizend gewonden, veertien doden, duizenden omwonenden geëvacueerd.",
+  "datum": "2026-12-13/14 (pubDate 13-12 18:30 GMT, URL 14-12)",
+  "url": "https://www.nrc.nl/nieuws/2026/12/14/servie-rouwt-in-baric-staat-bijna-geen-huis-meer-overeind-in-het-nieuws-a4943789",
+  "route": "Bing News RSS 'Servië Baric site:nrc.nl', WebFetch 14-12; podcastaflevering"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "Drie dagen van nationale rouw afgekondigd in Servië na grote explosie",
+  "lead": "(parafrase van Bing RSS-description) Oorzaak nog onbekend; volgens Servische autoriteiten zeker elf doden en meer dan 1600 gewonden.",
+  "datum": "2026-12-12 11:06 GMT",
+  "url": "https://www.trouw.nl/buitenland/drie-dagen-van-nationale-rouw-afgekondigd-in-servie-na-grote-explosie~b1bb249f/",
+  "route": "Bing News RSS 'Servië explosie fabriek' (cc=nl), WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "Heel Servië zamelt hulpgoederen in na explosie bij fabriek in Baric: 'Iedereen is geraakt door deze tragedie'",
+  "lead": "(parafrase van Bing RSS-description) Volgens de autoriteiten zeker dertien doden en 1700 gewonden.",
+  "datum": "2026-12-13 09:44 GMT",
+  "url": "https://www.trouw.nl/buitenland/heel-servie-zamelt-hulpgoederen-in-na-explosie-bij-fabriek-in-baric-iedereen-is-geraakt-door-deze-tragedie~b2d96e0a/",
+  "route": "Bing News RSS 'Servië explosie fabriek' (cc=nl), WebFetch 14-12; zelfde stuk (zelfde artikel-id) ook bij Het Parool als 'Na de explosie wordt er in Servië druk ingezameld voor de slachtoffers'"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": true,
+  "kop": "Meer dan 1600 gewonden bij explosies Servische munitiefabriek, Belgrado onderzoekt mogelijke sabotage",
+  "lead": "(parafrase van Bing RSS-description) 700 gewonden en ook doden, meldt Luka Causic (noodsituaties, ministerie van Binnenlandse Zaken). Let op: kop (1600) is bijgewerkt, description (700) niet; URL-slug noemt 'honderden'.",
+  "datum": "2026-12-12 11:00 GMT",
+  "url": "https://fd.nl/samenleving/1622274/explosie-in-servische-munitiefabriek-bij-belgrado-verwondt-honderden-mensen",
+  "route": "Bing News RSS 'Servië explosie fabriek site:fd.nl', WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "ANP (via Hart van Nederland)",
+  "soort": "persbureau (overname door SBS6-nieuwsmerk)",
+  "gevonden": true,
+  "kop": "Elf doden en ruim 1600 gewonden bij explosie Servië, dagen nationale rouw",
+  "lead": "Bij de zware explosie in een explosievenfabriek in Servië zijn zeker elf mensen om het leven gekomen (...) [zin loopt door over meer dan duizend gewonden, onder wie tientallen kinderen]",
+  "datum": "2026-12-12 (10:51/11:50, bijgewerkt 17:45)",
+  "url": "https://www.hartvannederland.nl/buitenlands-nieuws/overig/artikelen/servie-baric-explosievenfabriek-honderden-gewonden-nederlandse-slachtoffers",
+  "route": "WebSearch -> WebFetch; byline 'Redactie Hart van Nederland/ANP'"
+ },
+ {
+  "medium": "AP",
+  "soort": "persbureau (via The Irish News)",
+  "gevonden": true,
+  "kop": "Deadly blasts level Serbian explosives factory",
+  "lead": "A series of powerful blasts at an explosives factory in Serbia has killed at least 11 people (...) [vervolg: ruim 1.770 gewonden, huizen beschadigd, evacuaties]",
+  "datum": "2026-12-12",
+  "url": "https://www.irishnews.com/news/world/deadly-blasts-level-serbian-explosives-factory-S4DFYYMBLBPTTFWNGFQMUGRV24/",
+  "route": "WebSearch -> WebFetch; byline Jovana Gec en Justin Spike (AP). Meta-omschrijving noemt 1.700"
+ },
+ {
+  "medium": "AP",
+  "soort": "persbureau (via Yahoo News)",
+  "gevonden": true,
+  "kop": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+  "lead": "(niet opnieuw gelezen; dossier: context van overgangsregering, claim Ponoš, Russische sabotage in Europa zonder verband)",
+  "datum": "2026-12-13",
+  "url": "https://www.yahoo.com/news/world/articles/serbias-top-security-officials-meet-094830944.html",
+  "route": "overgenomen uit dossier_6 / stories.json"
+ },
+ {
+  "medium": "Reuters",
+  "soort": "persbureau (via TimesLIVE, Zuid-Afrika)",
+  "gevonden": true,
+  "kop": "Blasts at Serbian defence facility cause deaths, 700 injured",
+  "lead": "A series of blasts ripped through an explosives manufacturer in a suburb of Serbia's capital Belgrade early on Saturday, (...) [vervolg: ca. 700 gewonden, onbekend aantal doden, schade aan huizen]",
+  "datum": "2026-12-12 14:20",
+  "url": "https://www.timeslive.co.za/news/world/2026-12-12-blasts-at-serbian-defence-facility-cause-deaths-700-injured/",
+  "route": "WebSearch -> WebFetch (vroege versie, cijfers nog laag)"
+ },
+ {
+  "medium": "AFP",
+  "soort": "persbureau (via La DH, België)",
+  "gevonden": true,
+  "kop": "Serbie : à Baric, après l'explosion, \"on n'a plus rien\"",
+  "lead": "Voitures carbonisées, maisons éventrées, habitants sous le choc : le village de Baric, près de Belgrade (...) [vervolg: verwoest na nachtelijke explosies, zeker 11 doden en bijna 1.800 gewonden]",
+  "datum": "2026-12-12 18:17",
+  "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/serbie-a-baric-apres-lexplosion-on-na-plus-rien-3BGGYJODTNHG5N42V3ACGONSP4/",
+  "route": "WebSearch -> WebFetch; byline AFP"
+ },
+ {
+  "medium": "Al Jazeera",
+  "soort": "internationale omroep (Qatar)",
+  "gevonden": true,
+  "kop": "Eleven dead, nearly 1,800 injured, in Serbian explosives factory blast",
+  "lead": "(niet opnieuw gelezen; dossier: '1,772 injured … receiving treatment at hospitals')",
+  "datum": "2026-12-12",
+  "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+  "route": "overgenomen uit dossier_6; zoekresultaat toont eerdere kop 'Several dead, hundreds injured, in Serbian explosives factory blast'"
+ },
+ {
+  "medium": "Financial Times (via The Irish Times)",
+  "soort": "internationale zakenkrant",
+  "gevonden": true,
+  "kop": "Serbia steps up security as it seeks cause of arms factory explosions",
+  "lead": "(niet opnieuw gelezen; dossier: 13 doden, 'almost 2,000 injured', fabriek had 'stockpiled more product than was safe' volgens twee bronnen)",
+  "datum": "2026-12-14",
+  "url": "https://www.irishtimes.com/world/europe/2026/12/14/serbia-steps-up-security-as-it-seeks-cause-of-arms-factory-explosions/",
+  "route": "overgenomen uit dossier_6"
+ },
+ {
+  "medium": "ABC News Australia",
+  "soort": "internationale publieke omroep",
+  "gevonden": true,
+  "kop": "What we know about the deadly Serbian factory blast and why it matters",
+  "lead": "(niet opnieuw gelezen; dossier: 'at least 13 people killed', 'more than 10 detonations in 15 minutes')",
+  "datum": "2026-12-13",
+  "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+  "route": "overgenomen uit dossier_6"
+ },
+ {
+  "medium": "CBS News",
+  "soort": "Amerikaanse commerciële omroep",
+  "gevonden": true,
+  "kop": "At least 14 killed, more than 1,700 injured after huge blasts at explosives factory in Serbia, officials say",
+  "lead": "(niet opnieuw gelezen; dossier: tekst droeg het cijfer 14 aanvankelijk niet)",
+  "datum": "2026-12-12/13",
+  "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+  "route": "overgenomen uit dossier_6 / stories.json"
+ },
+ {
+  "medium": "Vreme",
+  "soort": "Servisch onafhankelijk weekblad (regio)",
+  "gevonden": true,
+  "kop": "Da li su skladišta 'Prve iskre' bila prepunjena?",
+  "lead": "(dossier citeert:) Još nije utvrđeno da li su količine eksploziva premašivale dozvoljene kapacitete.",
+  "datum": "2026-12-14",
+  "url": "https://vreme.com/vesti/prva-iskra-baric-skladista-eksploziv-dozvoljeni-kapaciteti/",
+  "route": "overgenomen uit dossier_6"
+ }
+]

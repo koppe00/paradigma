@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nagetrokken</title>
+<meta name="claude:search" content="Nederlandstalige nieuwssite die het topnieuws natrekt bij primaire bronnen en tegengeluid. Per artikel een oordeel over hoe de media het brachten, uitklapbare claims met bronnen en een inklapbaar onderzoeksdossier. Krantachtige vormgeving met serif-koppen, rode tab en rustige panelen.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9edf0);--soft:light-dark(#555,#a9b4bb);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#7fb6d1);--panel:light-dark(#e3ecf0,#18262d);--rule:light-dark(#d7d7d7,#2c3a42)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.read{max-width:690px}
+.v{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:3px;white-space:nowrap}
+.v-ok{background:light-dark(#d9efdb,#1f3d27);color:light-dark(#1d5b27,#a6dcb0)}.v-ctx{background:light-dark(#e1ebf3,#1c3140);color:light-dark(#21506f,#a7cbe3)}.v-over{background:light-dark(#fbe8c8,#40321a);color:light-dark(#7a4b00,#f3cf8f)}.v-bad{background:light-dark(#fbd6d3,#4a1e1b);color:light-dark(#8a1710,#ffb3ad)}.v-open{background:light-dark(#eee,#2b2b2b);color:light-dark(#444,#ccc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.draft{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:6px 12px}
+header{border-bottom:1px solid var(--rule)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0 14px}
+.tab{display:block;width:46px;height:9px;background:var(--red);margin-bottom:12px}
+.logo{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-weight:700;font-size:clamp(34px,6vw,50px);letter-spacing:-.01em;text-decoration:none;line-height:1}
+.meta{color:var(--soft);font-size:14px}
+nav{display:flex;gap:4px 16px;font-size:14px;padding-bottom:6px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--soft);padding:8px 0}
+nav a:hover,nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
+</style>
+<div class="draft" id="draft" hidden>Conceptversie, niet openbaar. Inhoud is door AI-agents gemaakt en nog niet door een redacteur gecontroleerd.</div>
+<header><div class="wrap">
+  <div class="mast">
+    <div><span class="tab"></span><a class="logo" href="#home">Nagetrokken</a></div>
+    <div class="meta" id="date"></div>
+  </div>
+  <nav><a href="#home" id="n-home">Voorpagina</a><a href="#nl" id="n-nl">Nederland</a><a href="#int" id="n-int">Internationaal</a><a href="#methode" id="n-methode">Werkwijze</a></nav>
+</div></header>
+
+<style>
+main{padding:28px 0 60px}
+.lead{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;padding-bottom:28px;border-bottom:1px solid var(--rule)}
+.lead h2{font-size:clamp(32px,4.8vw,50px);margin:10px 0 12px}
+.lead .s{font-size:19px;color:var(--soft);margin:0 0 14px}
+.lead aside{background:var(--panel);padding:20px 22px;align-self:start}
+.lead aside h3{font-size:18px;margin-bottom:8px}
+.lead aside p{margin:0 0 10px;font-size:15px}
+.vline{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.kick{font-size:13px;font-weight:600;color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 32px;margin-top:8px}
+.card{display:block;text-decoration:none;padding:20px 0;border-bottom:1px solid var(--rule)}
+.card h3{font-size:23px;margin:8px 0 6px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.card:hover h3,.lead a:hover h2{color:var(--slate)}
+.sec{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-size:24px;font-weight:600;margin:36px 0 0;padding-top:12px;border-top:3px solid var(--ink)}
+@media(max-width:760px){.lead{grid-template-columns:1fr}}
+</style>
+
+<style>
+.crumbs{font-size:14px;color:var(--soft);margin-bottom:18px;display:flex;gap:8px;flex-wrap:wrap}
+.crumbs a{color:var(--soft)}
+.art h1{font-size:clamp(32px,5vw,48px);margin:8px 0 12px}
+.art .s{font-size:20px;line-height:1.4;color:var(--soft);margin:0 0 14px;font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif}
+.stamp{font-size:13.5px;color:var(--soft);padding:10px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:22px}
+.verdict{background:var(--panel);padding:16px 20px;margin:0 0 26px}
+.verdict b{display:block;font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-size:17px;margin-bottom:6px}
+.verdict p{margin:8px 0 0;font-size:15.5px}
+.body h4{font-size:23px;margin:30px 0 8px}
+.body h2{font-size:26px;margin:32px 0 10px}
+.body h3{font-size:21px;margin:24px 0 8px}
+.body p{margin:0 0 16px}
+.body>p:first-child{font-size:18px}
+.body blockquote{margin:20px 0;padding:14px 18px;background:var(--panel)}
+.body ul{padding-left:20px}.body li{margin:5px 0}
+.body a,.claims a,.dos a{color:var(--slate);text-underline-offset:2px}
+.body table,.dos table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0 18px;display:block;overflow-x:auto}
+.body th,.body td,.dos th,.dos td{border-bottom:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}
+h2.part{font-size:26px;margin:40px 0 6px;padding-top:12px;border-top:3px solid var(--ink)}
+.hint{font-size:14px;color:var(--soft);margin:0 0 12px}
+details{border-bottom:1px solid var(--rule)}
+summary{cursor:pointer;list-style:none;padding:14px 28px 14px 0;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:20px;color:var(--soft)}
+details[open]>summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.claims summary .c{display:block;font-weight:500;margin-bottom:6px}
+.claims summary .m{font-size:13px;color:var(--soft);margin-left:6px}
+.claims .in{padding:0 0 16px;font-size:15.5px}
+.claims .in p{margin:0 0 10px}
+.claims .src{font-size:14px;margin:0;padding-left:18px}
+.other{display:grid;gap:12px;margin:8px 0 0}
+.other div{border-left:3px solid var(--rule);padding:2px 0 2px 14px;font-size:15.5px}
+.other b{display:block}
+.other span{font-size:13px;color:var(--soft)}
+.made{font-size:14.5px;color:var(--soft);background:var(--panel);padding:16px 20px;margin-top:34px}
+.made p{margin:0 0 8px}.made p:last-child{margin:0}
+.made a{color:var(--slate)}
+.dos summary{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-size:19px;font-weight:600}
+.dos .in{padding:0 0 18px;font-size:15.5px}
+.lbl{font-size:12px;font-weight:600;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.l-doc{background:light-dark(#d9efdb,#1f3d27);color:light-dark(#1d5b27,#a6dcb0)}.l-aan{background:light-dark(#e1ebf3,#1c3140);color:light-dark(#21506f,#a7cbe3)}.l-onb{background:light-dark(#fbe8c8,#40321a);color:light-dark(#7a4b00,#f3cf8f)}.l-spec{background:light-dark(#eee,#2b2b2b);color:light-dark(#444,#ccc)}.l-fout{background:light-dark(#fbd6d3,#4a1e1b);color:light-dark(#8a1710,#ffb3ad)}
+.vs{font-size:14px;margin:8px 0 0}
+.mk{margin-top:18px}.mk summary{font-weight:600}.mk ul{padding-left:18px;font-size:15px}.mk li{margin:6px 0}.mk a{color:var(--slate)}
+.rd h2{font-size:24px;margin:28px 0 8px}
+.scroll{overflow-x:auto}.bal{border-collapse:collapse;font-size:14px;min-width:640px;margin:16px 0}.bal th,.bal td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left}.bal td:not(:first-child),.bal th:not(:first-child){text-align:center}
+.back{display:inline-block;margin-top:30px;padding:12px 0;color:var(--slate)}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;font-size:14px;color:var(--soft)}.fl{display:flex;flex-wrap:wrap;gap:4px 18px;padding:0}.fl a{padding:8px 0;color:var(--soft)}
+.slot{background:var(--panel);padding:18px 20px;margin:24px 0}.slot b{display:block;font-size:17px;margin-bottom:4px}.slot p{margin:0 0 10px;font-size:15px}.slot a.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:10px 16px;font-weight:600;min-height:44px}
+.ad{border:1px dashed var(--rule);color:var(--soft);font-size:12px;text-align:center;padding:40px 10px;margin:24px 0}
+.arch{list-style:none;padding:0}.arch li{padding:10px 0;border-bottom:1px solid var(--rule)}.arch a{text-decoration:none}.arch small{display:block;color:var(--soft)}
+</style>
+
+<main><div class="wrap" id="view"><p class="meta">Laden…</p></div></main>
+<footer><div class="wrap"><nav class="fl"><a href="#methode">Werkwijze</a><a href="#colofon">Colofon</a><a href="#correcties">Correcties</a><a href="#balans">Balans per medium</a><a href="#archief">Archief</a></nav><p id="fcontact"></p></div></footer>
+
+<script>
+{
+const view=document.getElementById('view');
+let D=null;const A={};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vcls=t=>{t=(t||'').toLowerCase();if(t.startsWith('klopt, maar')||t.includes('context'))return'v-ctx';if(t.startsWith('klopt'))return'v-ok';if(t.includes('overdreven'))return'v-over';if(t.includes('onjuist'))return'v-bad';return'v-open'};
+const vtag=t=>t?`<span class="v ${vcls(t)}">${esc(t)}</span>`:'';
+const MON=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
+const DAY=['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'];
+const fmt=s=>{if(!s)return'';const[d,t]=s.split('T');const[y,m,dd]=d.split('-').map(Number);const dt=new Date(y,m-1,dd);return`${DAY[dt.getDay()]} ${dd} ${MON[m-1]} ${y}${t?', '+t:''}`};
+const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):'';
+const C=()=>D.config||{};
+function slot(where){
+  const c=C();
+  if(c.advertenties)return`<div class="ad" aria-label="Advertentie">Advertentie</div>`;
+  if(c.steun_url)return`<div class="slot"><b>Steun onafhankelijk nagetrokken nieuws</b><p>Nagetrokken heeft geen adverteerders die meelezen. Met een kleine bijdrage houdt u het onafhankelijk.</p><a class="btn" href="${esc(c.steun_url)}" target="_blank" rel="noopener">Steun Nagetrokken</a></div>`;
+  return'';
+}
+const card=a=>`<a class="card" href="#a-${esc(a.id)}"><div class="vline"><span class="kick">${esc(a.region)}</span>${vtag(a.verdict)}</div><h3>${esc(a.title)}</h3><p>${esc(a.sub)}</p></a>`;
+function nav(h){for(const k of ['home','nl','int','methode'])document.getElementById('n-'+k).classList.toggle('on',h===k)}
+function recent(list){const cut=new Date(Date.now()-4*864e5);return list.filter(a=>new Date(a.published)>=cut)}
+function home(filter){
+  let list=D.articles.filter(a=>!filter||a.regionKey===filter);
+  if(!list.length){view.innerHTML='<p>Er zijn nog geen afgeronde artikelen gepubliceerd.</p>';return}
+  if(filter){view.innerHTML=`<h2 class="sec">${filter==='nl'?'Nederland':'Internationaal'}</h2><div class="grid">${list.slice(0,30).map(card).join('')}</div><p><a href="#archief">Naar het archief</a></p>`;return}
+  const r=recent(list);if(r.length>=4)list=r;
+  const L=list.find(a=>a.id===D.lead)||list[0],rest=list.filter(a=>a!==L);
+  const nl=rest.filter(a=>a.regionKey==='nl'),int=rest.filter(a=>a.regionKey==='int');
+  view.innerHTML=`<section class="lead"><a href="#a-${esc(L.id)}" style="text-decoration:none"><div class="vline"><span class="kick">${esc(L.region)}</span>${vtag(L.verdict)}</div><h2>${esc(L.title)}</h2><p class="s">${esc(L.sub)}</p><p style="margin:0">${esc(L.lead)}</p></a>
+  <aside><h3>Hoe de media het brachten</h3><p>Bij elk artikel staat ons oordeel over de berichtgeving in de gevestigde media: klopt het, mist het context, is het overdreven of op onderdelen onjuist?</p><p>In het artikel klapt u elke bewering open, met de bronnen. Daaronder ligt het volledige onderzoek.</p><p style="margin:0"><a href="#methode">Over onze werkwijze</a></p>${slot('home')}</aside></section>
+  ${nl.length?`<h2 class="sec">Nederland</h2><div class="grid">${nl.map(card).join('')}</div>`:''}
+  ${int.length?`<h2 class="sec">Internationaal</h2><div class="grid">${int.map(card).join('')}</div>`:''}
+  <p style="margin-top:24px"><a href="#archief">Alle artikelen in het archief</a></p>`;
+}
+function claimsHtml(a){
+  return a.claims.map(c=>`<details><summary><span class="c">${esc(c.claim)}</span>${vtag(cap(c.oordeel||''))}<span class="m">${esc((c.media||[]).join(', '))}</span></summary>
+  <div class="in">${c.toelichting||''}${(c.bronnen||[]).length?`<ul class="src">${c.bronnen.map(b=>`<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.titel)}</a></li>`).join('')}</ul>`:''}</div></details>`).join('');
+}
+function tline(a){const t=a.toetsing;if(!t)return'';
+  if(t.a===t.b)return`<p class="vs">Twee toetsers kwamen los van elkaar tot hetzelfde oordeel.</p>`;
+  return`<p class="vs">Twee toetsers verschilden van mening (${esc(t.a)} tegenover ${esc(t.b)}); een derde toetser besliste: ${esc(a.motivering)}</p>`}
+function mediaHtml(a){return a.media.length?`<details class="mk"><summary>Koppen in de media (${a.media.length})</summary><ul>${a.media.map(m=>`<li><b>${esc(m.medium)}</b>: ${m.url?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.kop)}</a>`:esc(m.kop)}</li>`).join('')}</ul></details>`:''}
+function article(a){
+  const corr=a.corrections||[];
+  view.innerHTML=`<article class="art read"><div class="crumbs"><a href="#home">Voorpagina</a>›<a href="#${a.regionKey}">${esc(a.region)}</a></div>
+  <span class="kick">${esc(a.region)}</span><h1>${esc(a.title)}</h1><p class="s">${esc(a.sub)}</p>
+  <div class="stamp">Gepubliceerd ${fmt(a.published)}${a.updated?` · Bijgewerkt ${fmt(a.updated)}`:''}</div>
+  <div class="verdict"><b>Hoe de media het brachten</b>${vtag(a.verdict)}<p>${esc(a.verdictWhy)}</p>
+  ${a.good.length?`<p class="vs"><b>Goed gebracht door</b> ${a.good.map(g=>esc(g.medium)).join(', ')}.</p>`:''}
+  ${a.tested.length?`<p class="vs"><b>Getoetst</b> ${a.tested.map(esc).join(', ')}.</p>`:''}
+  ${tline(a)}
+  <p style="font-size:14px;margin-top:10px"><a href="#claims" style="color:var(--slate)">Bekijk de beweringen één voor één</a></p></div>
+  <div class="body">${a.pub}</div>
+  ${slot('art')}
+  <h2 class="part" id="claims">Bewering voor bewering</h2><p class="hint">Wat er in de media werd gemeld, en wat de bronnen zeggen. Tik op een bewering voor de toelichting.</p>
+  <div class="claims">${claimsHtml(a)}</div>${mediaHtml(a)}
+  ${a.other.length?`<h2 class="part">Andere stemmen</h2><div class="other">${a.other.map(o=>`<div><b>${esc(o.wie)}</b>${esc(o.argument)}<br><span>Belang: ${esc(o.belang)} · Onderbouwing: ${esc(o.onderbouwing)}</span></div>`).join('')}</div>`:''}
+  <div class="made"><p><b>Zo is dit stuk gemaakt.</b> AI-agents legden de berichtgeving van meerdere gevestigde media naast primaire bronnen en zochten actief naar tegengeluid, ook buiten het gevestigde veld. Het onderzoek was afgerond voordat dit stuk werd gepubliceerd. Twee toetsers gaven los van elkaar een oordeel. <a href="#methode">Werkwijze</a></p>
+  <p><b>Correcties:</b> ${corr.length?corr.map(c=>`${fmt(c.date)}: ${esc(c.text)}`).join('<br>'):'geen.'}${C().contact?` Ziet u een fout? Mail ${esc(C().contact)}.`:''}</p>
+  <p><a href="#d-${esc(a.id)}">Lees het volledige onderzoek, met alle bronnen</a></p></div>
+  <a class="back" href="#home">← Terug naar de voorpagina</a></article>`;
+}
+function dossier(a){
+  const d=a.dossier;
+  view.innerHTML=`<article class="art read"><div class="crumbs"><a href="#home">Voorpagina</a>›<a href="#a-${esc(a.id)}">Artikel</a>›<span>Onderzoek</span></div>
+  <span class="kick">Het onderzoek achter het artikel</span><h1>${esc(a.title)}</h1>
+  <p class="hint">Primaire bronnen, wie wat zegt en wat nog openstaat. Labels: <span class="lbl l-doc">gedocumenteerd</span> <span class="lbl l-aan">aannemelijk</span> <span class="lbl l-onb">onbevestigd</span> <span class="lbl l-spec">speculatief</span> <span class="lbl l-fout">onjuist of misleidend</span></p>
+  ${a.read?`<div class="body rd">${a.read}</div>`:''}${mediaHtml(a)}
+  <h2 class="part">Volledig werkdocument</h2><p class="hint">Het onbewerkte document van de onderzoeksstap, voor wie alles wil nalopen.</p>
+  <div class="dos">${d.intro?`<details><summary>Inleiding</summary><div class="in">${d.intro}</div></details>`:''}${d.secs.map(s=>`<details><summary>${esc(s.t)}</summary><div class="in">${s.h}</div></details>`).join('')}</div>
+  <a class="back" href="#a-${esc(a.id)}">← Terug naar het artikel</a></article>`;
+}
+function balans(){
+  const B=D.balans||{},cols=['klopt','klopt grotendeels','mist context','overdreven','onjuist','niet te controleren','goed gebracht'];
+  const rows=Object.entries(B).map(([m,c])=>[m,c,Object.values(c).reduce((x,y)=>x+y,0)]).filter(r=>r[2]>=2).sort((x,y)=>y[2]-x[2]);
+  view.innerHTML=`<article class="art"><h1>Balans per medium</h1><p class="read">Hoe vaak beweringen van elk medium welk oordeel kregen, over alle gepubliceerde artikelen. Bij kleine aantallen zegt dit weinig: het is bedoeld om scheefgroei over langere tijd te zien, ook in onze eigen selectie. "Goed gebracht" telt artikelen waarin een medium de kern juist en met de juiste zekerheid bracht.</p>
+  <div class="scroll"><table class="bal"><thead><tr><th>Medium</th>${cols.map(c=>`<th>${cap(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(([m,c])=>`<tr><td>${esc(m)}</td>${cols.map(k=>`<td>${c[k]||''}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+  <p class="hint">Alleen media met minstens twee getoetste beweringen. Bijgewerkt ${fmt(D.built)}.</p></article>`;
+}
+function corrections(){
+  const rows=D.corrections||[];
+  view.innerHTML=`<article class="art read"><h1>Correcties</h1><p>Maken we een fout, of verandert ons oordeel door nieuwe informatie, dan passen we het artikel aan en vermelden we dat daar en op deze pagina, met datum. We passen nooit stilzwijgend aan.</p>
+  ${rows.length?rows.map(r=>`<p><b>${fmt(r.date)}</b> · <a href="#a-${esc(r.id)}">${esc(r.title)}</a><br>${esc(r.text)}</p>`).join(''):'<p class="hint">Er zijn nog geen correcties.</p>'}</article>`;
+}
+function archive(){
+  const by={};for(const a of D.articles){const k=a.published.split('T')[0];(by[k]=by[k]||[]).push(a)}
+  view.innerHTML=`<article class="art read"><h1>Archief</h1>${Object.keys(by).sort().reverse().map(k=>`<h2 class="part">${cap(fmt(k))}</h2><ul class="arch">${by[k].map(a=>`<li><a href="#a-${esc(a.id)}"><b>${esc(a.title)}</b></a> ${vtag(a.verdict)}<small>${esc(a.region)}${a.updated?' · bijgewerkt':''}</small></li>`).join('')}</ul>`).join('')}</article>`;
+}
+function load(id){if(A[id])return Promise.resolve(A[id]);return fetch('a/'+encodeURIComponent(id)+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>A[id]=j)}
+function route(){
+  if(!D)return;
+  const h=(location.hash||'#home').slice(1);
+  if(h==='claims'){document.getElementById('claims')?.scrollIntoView();return}
+  const m=h.match(/^([atd])-([a-z0-9-]+)$/);
+  if(m){nav('');view.innerHTML='<p class="meta">Laden…</p>';load(m[2]).then(a=>{m[1]==='d'?dossier(a):article(a);document.title=a.title+' – '+(C().naam||'Nagetrokken');if(m[1]==='t')document.getElementById('claims')?.scrollIntoView();else scrollTo(0,0)}).catch(()=>{view.innerHTML='<p>Dit artikel is niet gevonden.</p>'});return}
+  document.title=C().naam||'Nagetrokken';scrollTo(0,0);
+  const pages={methode:()=>{nav('methode');view.innerHTML=`<article class="art read"><div class="body">${D.methode}</div></article>`},colofon:()=>{nav('');view.innerHTML=`<article class="art read"><div class="body">${D.colofon}${C().uitgever?`<p><b>Uitgever:</b> ${esc(C().uitgever)}</p>`:''}${C().contact?`<p><b>Contact en correcties:</b> ${esc(C().contact)}</p>`:''}</div></article>`},correcties:()=>{nav('');corrections()},balans:()=>{nav('');balans()},archief:()=>{nav('');archive()},nl:()=>{nav('nl');home('nl')},int:()=>{nav('int');home('int')}};
+  (pages[h]||(()=>{nav('home');home()}))();
+}
+let last='';
+addEventListener('hashchange',()=>{if(location.hash==='#claims'){document.getElementById('claims')?.scrollIntoView({behavior:'smooth'});try{history.replaceState(null,'',last||'#home')}catch(e){}return}last=location.hash;route()});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
+}
+</script>
+</body>
+</html>

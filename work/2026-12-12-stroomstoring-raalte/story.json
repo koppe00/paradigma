@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-12-stroomstoring-raalte",
+ "regio": "NL",
+ "titel": "Stroomstoring Raalte en omgeving na ruim 40 uur opgelost; 22.000 huishoudens getroffen",
+ "gangbare_framing": "Het verhaal wordt gebracht als een plotselinge, langdurige stroomstoring na brand door kortsluiting in een (recent uitgebreid) stroomstation in Raalte, met een herstel dat steeds werd uitgesteld. In de eerste fase domineert de crisisaanpak (NL-Alert, uitgevallen zendmasten, treinen die niet reden, verpleeghuis als prioriteit); daarna verschuift de framing naar veerkracht van de gemeenschap ('tap werkt en lampen staan aan', buren die voor elkaar koken) en naar lessen voor Enexis, dat het noodstation uit Noord-Brabant moest halen. Enexis spreekt van 'toevalligheid en pech' en sluit overbelasting uit; de discussie over netcongestie en de kwetsbaarheid van het stroomnet hangt op de achtergrond. De burgemeester kondigt een evaluatie aan.",
+ "kernclaims": [
+  "Op vrijdag 11 december 2026 rond 04:00 ontstond brand na kortsluiting in een stroomstation in Raalte; ca. 22.000 huishoudens in Raalte, Heino, Heeten, Lemelerveld en Wesepe zaten zonder stroom (DutchNews/RTV Oost, NOS).",
+  "Bronnen verschillen over het type station: 'hoogspanningsstation' (DutchNews/RTV Oost), 'middenspanningsstation' (Hart van Nederland/Enexis), 'elektrakast' (NOS-kop) — te verifiëren.",
+  "Enexis: oorzaak van de kortsluiting nog onbekend; overbelasting onwaarschijnlijk omdat de brand midden in de nacht ontstond; 'We gaan nu uit van toevalligheid en pech'. Het station was recent opgeleverd/uitgebreid; verband met capaciteitsuitbreiding 'te vroeg om te zeggen'.",
+  "Deel van het spanningsstation is 'onherstelbaar beschadigd' (NOS-kop 11 dec).",
+  "Volledig herstel op zaterdag 12 december om 22:15, na ruim 40 uur; de verwachte hersteltijd werd ongeveer tien keer uitgesteld (NOS).",
+  "Enexis plaatste 32 noodaggregaten en een noodstation dat uit Noord-Brabant kwam; Enexis gaat noodunits ook in het noorden stationeren en onderzoekt of er genoeg zijn (Rutger van Leeuwen, Enexis).",
+  "Mobiele netwerken vielen deels uit: KPN 15 masten, VodafoneZiggo 4 masten, Odido masten na uitputting noodstroom; hulpdiensten bleven volgens woordvoerder bereikbaar (ANP).",
+  "Treinverkeer Zwolle–Nijverdal lag vrijdagochtend stil (DutchNews).",
+  "Burgemeester Zuidema kondigt een evaluatie aan."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+   "url": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Nog 4000 aansluitingen Raalte zonder stroom, deel spanningsstation 'onherstelbaar beschadigd'",
+   "url": "https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Raalte zonder stroom: 'Een noodpakket is misschien niet zo'n slecht idee'",
+   "url": "https://nos.nl/artikel/2643332-raalte-zonder-stroom-een-noodpakket-is-misschien-niet-zo-n-slecht-idee",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "DutchNews.nl",
+   "titel": "Substation fire leaves 22,000 Overijssel homes without power",
+   "url": "https://www.dutchnews.nl/2026/12/substation-fire-leaves-22000-overijssel-homes-without-power/",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "Hart van Nederland",
+   "titel": "Kortsluiting oorzaak van stroomstoring Raalte",
+   "url": "https://www.hartvannederland.nl/tech/storing/artikelen/kortsluiting-oorzaak-van-stroomstoring-raalte-rond-1400-uur-opgelost",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "Welingelichte Kringen (ANP)",
+   "titel": "Zendmasten uitgevallen door stroomstoring in Raalte",
+   "url": "https://www.welingelichtekringen.nl/samenleving/zendmasten-uitgevallen-door-stroomstoring-in-raalte",
+   "datum": "2026-12-11"
+  }
+ ],
+ "genoemde_actoren": [
+  "Enexis (woordvoerder; Rutger van Leeuwen, directeur)",
+  "Rob Zuidema (burgemeester Raalte)",
+  "Veiligheidsregio IJsselland",
+  "KPN, VodafoneZiggo, Odido",
+  "ProRail",
+  "Inwoners/ondernemers Raalte (in sfeerstukken)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Onafhankelijke netexperts of toezichthouder (ACM, Staatstoezicht) over de vraag waarom een nieuw station uitbrandt en waarom redundantie ontbrak.",
+  "TenneT/landelijke netbeheerders over de beschikbaarheid van noodstations landelijk.",
+  "Kwetsbare groepen (thuiszorg, mensen met medische apparatuur) en zorginstellingen.",
+  "Telecomtoezicht (RDI) over noodstroom van zendmasten en bereikbaarheid 112.",
+  "Leverancier/aannemer van het recent opgeleverde station."
+ ]
+}

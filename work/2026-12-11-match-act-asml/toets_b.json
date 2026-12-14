@@ -1,0 +1,107 @@
+{
+  "id": 4,
+  "oordeel": "Klopt, maar mist context",
+  "oordeel_uitleg": "Dat de MATCH Act door een gesneuvelde procedurestemming nog niet is aangenomen klopt, maar dat het slechts uitstel is van een wet met brede steun, dat Democraten vooral om de Iran-oorlog dwarslagen en dat onderhoud niet verboden maar vergunningplichtig wordt, kwam vaak niet mee.",
+  "claims": [
+    {
+      "claim": "Het Amerikaanse Huis van Afgevaardigden stemde tegen de defensiewet, waardoor de MATCH Act onverwacht nog niet is aangenomen.",
+      "media": ["NOS", "AD", "NRC", "EUobserver", "NL Times", "AFP (via Gulf News)"],
+      "oordeel": "klopt",
+      "toelichting": "Roll Call 351 bevestigt dat op 10 december de procedureregel (H. Res. 1691) voor behandeling van de NDAA en een aparte FISA-wet met 197 tegen 224 werd verworpen. Strikt genomen sneuvelde de regel voor het debat, niet de wet zelf; het is uitstel, geen afwijzing. NRC zette dat 'slechts uitgesteld' in de kop.",
+      "bronnen": [
+        {"titel": "Clerk of the House: Roll Call 351 (10-12-2026)", "url": "https://clerk.house.gov/Votes/2026351"}
+      ]
+    },
+    {
+      "claim": "Enkele Republikeinen stemden tegen vanwege verlenging van een afluisterwet; de Democraten waren tegen de begroting vanwege hogere kosten.",
+      "media": ["NOS", "EUobserver", "NL Times"],
+      "oordeel": "mist context",
+      "toelichting": "De aantallen kloppen: 14 Republikeinen en alle 210 Democraten stemden tegen; het FISA 702-motief van de Republikeinse rebellen bevestigt het Brennan Center. Volgens AFP waren de Democraten behalve tegen het 'enormous price tag' vooral tegen het ontbreken van beperkingen op de oorlog met Iran (citaat Adam Smith). Dat hoofdmotief ontbreekt in de Nederlandse berichtgeving; ook is de NDAA een autorisatiewet, geen begroting.",
+      "bronnen": [
+        {"titel": "Clerk of the House: Roll Call 351", "url": "https://clerk.house.gov/Votes/2026351"},
+        {"titel": "AFP via Gulf News: US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war", "url": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606"},
+        {"titel": "Brennan Center: NDAA 702 two-pager (7-12-2026)", "url": "https://www.brennancenter.org/media/16557/download/ndaa-702-two-pager-12-7-26.pdf"}
+      ]
+    },
+    {
+      "claim": "De MATCH Act verbiedt ASML ook oudere DUV-machines naar China te exporteren en al geleverde machines daar te onderhouden.",
+      "media": ["NL Times"],
+      "oordeel": "overdreven",
+      "toelichting": "Volgens Reuters (via TrendForce) behoudt de herziene versie een beperking op DUV-immersiemachines, niet op alle oudere DUV. Voor onderhoud komt volgens minister Sjoerdsma, Tom's Hardware en Reuters een vergunningplicht zonder automatische weigering: 'niet meer verboden, maar vereist een vergunning'. Een samenvatting van de commissietekst wijst wel op een weigerbeleid; de eindtekst is niet gelezen. 'Verbod' gaat verder dan de bronnen toelaten.",
+      "bronnen": [
+        {"titel": "Omroep Brabant: Minister Sjoerdsma is vrijwel zeker dat wet tegen ASML wordt aangenomen (9-12-2026)", "url": "https://www.omroepbrabant.nl/nieuws/6038121/minister-sjoerdsma-is-vrijwel-zeker-dat-wet-tegen-asml-wordt-aangenomen"},
+        {"titel": "TrendForce: U.S. reportedly considers softening proposed China chip tool bill (17-4-2026)", "url": "https://www.trendforce.com/news/2026/04/17/news-u-s-reportedly-considers-softening-proposed-china-chip-tool-bill-but-still-includes-curbs-on-asml-duv/"},
+        {"titel": "Tom's Hardware: US lawmakers amend new restrictions on Chinese chipmakers", "url": "https://www.tomshardware.com/tech-industry/semiconductors/us-lawmakers-amend-new-restrictions-on-chinese-chipmakers-match-acts-blanket-restrictions-removed-from-select-chipmaking-tools"},
+        {"titel": "MATCH Act, amendment in the nature of a substitute (22-4-2026)", "url": "https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf"}
+      ]
+    },
+    {
+      "claim": "De wet verplicht bondgenoten als Nederland en Japan tot vergelijkbare beperkingen, op straffe van Amerikaanse maatregelen.",
+      "media": ["NOS", "NL Times"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Het drukmechanisme klopt: volgens de commissietekst moet de Amerikaanse regering na 240 (plus maximaal 60) dagen eigen controles of jurisdictie opleggen als een land niet meegaat. Formeel verplicht de wet dus de VS, niet de bondgenoten. Onvermeld blijft dat de wet na vijf jaar vervalt en bestaande fabs van niet-Chinese bedrijven buiten schot laat.",
+      "bronnen": [
+        {"titel": "MATCH Act, amendment in the nature of a substitute (22-4-2026)", "url": "https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf"},
+        {"titel": "Aanhangsel Handelingen TK 2025-2026, nr. 1903", "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1903.pdf"}
+      ]
+    },
+    {
+      "claim": "China is dit jaar goed voor ongeveer 20 procent van de omzet van ASML; zonder China loopt ASML jaarlijks miljarden mis.",
+      "media": ["EUobserver", "NOS (voorbeschouwing)"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "IO+ noemt 'ongeveer een vijfde'; in het derde kwartaal was China 23% van de systeemverkopen (Q2: 14%), bij een kwartaalomzet van €11,7 mrd. Het kabinet bevestigt het cijfer niet. De orde van grootte klopt, het precieze jaarpercentage is niet uit een primaire bron vastgesteld.",
+      "bronnen": [
+        {"titel": "IO+: Amerikaanse wet die ASML raakt mogelijk uitgesteld tot 2027", "url": "https://ioplus.nl/nl/posts/amerikaanse-wet-die-asml-raakt-mogelijk-uitgesteld-tot-2027"},
+        {"titel": "Aanhangsel Handelingen TK 2025-2026, nr. 1903", "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-1903.pdf"}
+      ]
+    },
+    {
+      "claim": "JPMorgan schat dat ASML in 2028 10 procent omzet verliest als China wegvalt.",
+      "media": ["NL Times"],
+      "oordeel": "niet te controleren",
+      "toelichting": "De JPMorgan-notitie is niet gevonden; NL Times is de enige vindplaats. Aannames en scenario achter het cijfer zijn onbekend.",
+      "bronnen": []
+    },
+    {
+      "claim": "De wet kreeg steun na berichten over een affaire van Nvidia-topman Jensen Huang met een mogelijke Chinese spion.",
+      "media": ["NL Times"],
+      "oordeel": "mist context",
+      "toelichting": "Huang erkende ontrouw; het Nvidia-bestuur spreekt alleen van 'the target of a foreign intelligence effort' en ziet 'no reason to believe' dat iets is gecompromitteerd, dus een spion is niet bevestigd. De koppeling met de wet komt onder meer van premier Jetten zelf, die belang heeft bij dat frame. De MATCH Act was al in april tweepartijdig ingediend.",
+      "bronnen": [
+        {"titel": "Nvidia: Statement from NVIDIA Board of Directors (8-11-2026)", "url": "https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx"},
+        {"titel": "Reuters via Euronext: Dutch PM to discuss MATCH Act chipmaking export controls with Trump at G20 (27-11-2026)", "url": "https://live.euronext.com/en/financial-news/dutch-pm-discuss-match-act-chipmaking-export-controls-trump-g20"}
+      ]
+    },
+    {
+      "claim": "Minister Sjoerdsma lobbyde in Washington tegen de wet; Nederland heeft al de strengste exportcontrole en komt met Europese partners in actie.",
+      "media": ["NOS", "Trouw", "Het Financieele Dagblad", "NRC"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "De lobbyreis is bevestigd (Omroep Brabant, IO+). 'Strengste exportcontrole' is een zelfbeoordeling die nergens is vergeleken. De EU staat retorisch achter Nederland (Šefčovič: 'agreed, not imposed'), maar concrete EU-maatregelen zijn niet aangekondigd. Twee dagen voor de stemming schatte Sjoerdsma zelf de kans op aanname op meer dan 90 procent.",
+      "bronnen": [
+        {"titel": "Omroep Brabant: Minister Sjoerdsma is vrijwel zeker dat wet tegen ASML wordt aangenomen", "url": "https://www.omroepbrabant.nl/nieuws/6038121/minister-sjoerdsma-is-vrijwel-zeker-dat-wet-tegen-asml-wordt-aangenomen"},
+        {"titel": "Bits&Chips: EU backs Dutch opposition to US MATCH Act (1-12-2026)", "url": "https://bits-chips.com/article/eu-backs-dutch-opposition-to-us-match-act/"}
+      ]
+    }
+  ],
+  "andere_kant": [
+    {"wie": "Indieners en voorstanders in het Congres (Baumgartner, Moolenaar e.a.)", "belang": "Veiligheidspolitiek; Amerikaanse machinebouwers willen gelijke regels voor concurrenten", "argument": "Zolang bondgenoten DUV-immersiemachines leveren en onderhouden, worden Amerikaanse exportcontroles ondergraven; brede tweepartijdige steun.", "onderbouwing": "aannemelijk"},
+    {"wie": "Senator Ruben Gallego (D)", "belang": "Deelt het doel, kritisch op de middelen", "argument": "De wet is te breed, maar er is volgend jaar ook genoeg steun; uitstel is geen afstel.", "onderbouwing": "aannemelijk"},
+    {"wie": "Nederlands kabinet en ASML", "belang": "Omzet, werkgelegenheid, beleidsruimte", "argument": "Extraterritoriale werking tast soevereiniteit aan en versnelt de Chinese innovatie.", "onderbouwing": "aannemelijk"},
+    {"wie": "R Street (Mark Dalton)", "belang": "Libertaire vrijhandelsdenktank", "argument": "De MATCH Act is industriebeleid vermomd als veiligheid; exportcontroles hebben de Chinese inhaalslag juist aangejaagd. Dat Micron de drijvende kracht is, is niet aangetoond.", "onderbouwing": "aannemelijk"},
+    {"wie": "Brennan Center en Republikeinse privacyhaviken", "belang": "Burgerrechten", "argument": "De meegekoppelde FISA 702-verlenging bevat geen enkele beperking op backdoor searches; er is geen haast.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "China (MOFCOM)", "belang": "Directe belanghebbende, staatsbron", "argument": "De VS plaatsen eigen recht boven internationale regels; China zal tegenmaatregelen nemen.", "onderbouwing": "speculatief"}
+  ],
+  "open_vragen": [
+    "Wat staat letterlijk in de MATCH-paragrafen van de definitieve NDAA: vergunningplicht met beoordeling per geval of met vermoeden van weigering voor onderhoud?",
+    "Wat besloot de Rules Committee op 14 december, en volgt er nog vóór januari een stemming?",
+    "Sprak Jetten Trump op de G20 in Miami, en met welke uitkomst?",
+    "Waarop baseert JPMorgan de schatting van 10 procent omzetverlies?",
+    "Wat is de positie van Japan (METI, Tokyo Electron)?"
+  ],
+  "getoetste_media": ["NOS", "NOS (voorbeschouwing)", "AD", "de Volkskrant", "NRC", "Trouw", "Het Financieele Dagblad", "NL Times", "EUobserver", "AFP (via Gulf News)"],
+  "goed_gebracht": [
+    {"medium": "NRC", "waarom": "Zette in de kop dat de MATCH Act 'slechts uitgesteld' is, ondanks de lobby, en bracht opluchting als voorlopig."},
+    {"medium": "AD", "waarom": "Feitelijke kop en lead over het niet in stemming brengen door onenigheid over de begroting."},
+    {"medium": "AFP (via Gulf News)", "waarom": "Noemde de werkelijke Democratische motieven, kosten en de Iran-oorlog, in de kop."}
+  ]
+}

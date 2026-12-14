@@ -1,0 +1,222 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Wetsvoorstel VS met grote gevolgen voor ASML onverwacht nog niet aangenomen",
+  "lead": "Enkele Republikeinen stemden met de Democraten tegen de defensiebegroting.",
+  "datum": "2026-12-10 22:39 GMT",
+  "url": "https://nos.nl/artikel/2643277-wetsvoorstel-vs-met-grote-gevolgen-voor-asml-onverwacht-nog-niet-aangenomen",
+  "route": "Uit dossier_4 (lead niet letterlijk vastgelegd). Aanvulronde: kop en eerste zin zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML wetsvoorstel MATCH Act'"
+ },
+ {
+  "medium": "NOS (voorbeschouwing)",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Waarom een Amerikaans wetsvoorstel de Nederlandse chipmachinemaker ASML pijn doet",
+  "lead": "ASML loopt jaarlijks miljarden euro's mis als het geen zaken meer kan doen in China.",
+  "datum": "2026-12-10 17:41",
+  "url": "https://nos.nl/artikel/2643209-waarom-een-amerikaans-wetsvoorstel-de-nederlandse-chipmachinemaker-asml-pijn-doet",
+  "route": "WebFetch op feeds.nos.nl/nosnieuwseconomie (run 4). In dezelfde feed: 'Beurzen omlaag, Nvidia op niveau van voor terugkeer Huang' (11-12 09:41, https://nos.nl/l/2643290) noemt MATCH Act/ASML alleen in de tekst. Aanvulronde: letterlijke eerste zin zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12) (pubDate daar 10-12 08:41 GMT)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_4: gericht gezocht, niet gevonden. Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('MATCH Act ASML NDAA stemming uitgesteld Sjoerdsma', 'ASML Amerikaanse wet nog niet aangenomen defensiebegroting Huis van Afgevaardigden') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'ASML Match Act site:nu.nl' nieuwste item 09-12 ('Minister Sjoerdsma vreest dat Amerikaanse beperking ASML niet te stoppen is'); niets uit 10-14 december. Eerder: 'Omzet ASML mogelijk 10 procent lager door Match Act' (30-11)."
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_4: gericht gezocht, niet gevonden. Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('MATCH Act ASML NDAA stemming uitgesteld Sjoerdsma', 'ASML Amerikaanse wet nog niet aangenomen defensiebegroting Huis van Afgevaardigden') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'ASML Match Act RTL Nieuws': RTL-items alleen van 28-11, 30-11 en 8-12; niets uit 10-14 december."
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_4: gericht gezocht, niet gevonden. Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('MATCH Act ASML NDAA stemming uitgesteld Sjoerdsma', 'ASML Amerikaanse wet nog niet aangenomen defensiebegroting Huis van Afgevaardigden') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'ASML Match Act site:telegraaf.nl' gaf lege feed."
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": true,
+  "kop": "Anti-ASML-wet niet in stemming gebracht door onenigheid over begroting in de VS",
+  "lead": "De veelbesproken Match Act is door het Amerikaanse Congres onverwacht nog niet aangenomen.",
+  "datum": "2026-12-11 01:55 GMT",
+  "url": "https://www.ad.nl/buitenland/anti-asml-wet-niet-in-stemming-gebracht-door-onenigheid-over-begroting-in-de-vs~a67bd11d/",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML wetsvoorstel MATCH Act': kop en eerste zin zelf gezien. DPG-regio ook: Brabants Dagblad 09-12 'Sjoerdsma vrijwel zeker dat wet tegen ASML wordt aangenomen: '90 procent kans'' (vóór de stemming)"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": true,
+  "kop": "Strijd om ASML en Internationaal Strafhof toont kwetsbaarheid van middenmachten",
+  "lead": "In theorie kunnen 'middenmachten' gezamenlijk weerstand bieden aan de wil van grootmachten als de VS en China.",
+  "datum": "2026-12-12 22:00 GMT",
+  "url": "https://www.volkskrant.nl/buitenland/strijd-om-asml-en-internationaal-strafhof-toont-kwetsbaarheid-van-middenmachten~b3f2e3cb/",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML Match Act site:volkskrant.nl': kop en eerste zin zelf gezien. Let op: analyse, geen nieuwsbericht over de stemming zelf; geen Volkskrant-nieuwsstuk over het uitstel gevonden. Ook 13/14-12: 'Jetten denkt dat echte G20-top in wandelgangen plaatsvindt, bijvoorbeeld over Match Act' (G20-liveblog)"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "Alle moeite van Sjoerdsma om ASML uit de wind te houden ten spijt, de Amerikaanse Match Act is slechts uitgesteld",
+  "lead": "Geopolitiek: Voorlopig kunnen ASML en Nederland opgelucht ademhalen. ('Geopolitiek' is rubriekslabel)",
+  "datum": "2026-12-11 07:04 GMT",
+  "url": "https://www.nrc.nl/nieuws/2026/12/11/alle-moeite-van-sjoerdsma-om-asml-uit-de-wind-te-houden-ten-spijt-de-amerikaanse-match-act-is-slechts-uitgesteld-a4943440",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML Amerikaanse wet uitgesteld': kop en eerste zin zelf gezien. Ook nieuwsbericht 11-12 01:12 GMT: 'Het wetsvoorstel over defensie, waarin de 'Match Act' is opgenomen, komt vooralsnog niet door het Amerikaanse Congres' (lead afgekapt: 'Het Amerikaanse Huis van Afgevaardigden heeft nog niet ingestemd met het jaarlijkse wetsvoorstel over defensie…'; https://www.nrc.nl/nieuws/2026/12/11/amerikaans-wetsvoorstel-over-defensie-waarin-match-act-is-opgenomen-komt-vooralsnog-niet-door-congres-a4943585)"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "In Washington probeert minister Sjoerdsma het Nederlandse exportbeleid te redden",
+  "lead": "Twee dagen liep minister Sjoerd Sjoerdsma van Buitenlandse Handel door de gangen van het Amerikaanse Capitool op zoek naar een wonder. (zin in feed-weergave ingekort/gereconstrueerd door fetch-model; beschrijving afgekapt)",
+  "datum": "2026-12-10 20:15 GMT",
+  "url": "https://www.trouw.nl/economie/in-washington-probeert-minister-sjoerdsma-het-nederlandse-exportbeleid-te-redden~ba4fad26/",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML Match Act site:trouw.nl'. Let op: reportage over lobby, vóór/rond de stemming; geen Trouw-stuk over het uitstel zelf gezien. Ook: opinie 'ASML is te groot voor Nederland' (10-12), en 14-12 'Live G20: Jetten, Merz en Macron trekken in Miami samen op tegen Match Act'"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": true,
+  "kop": "Minister Sjoerdsma blijft hopen op het 'Wonder van Washington'",
+  "lead": "Zelden stonden Haagse zorgen zo centraal op Capitol Hill. (beschrijving afgekapt)",
+  "datum": "2026-12-10 22:59 GMT",
+  "url": "https://fd.nl/politiek/1622068/minister-sjoerdsma-blijft-hopen-op-het-wonder-van-washington",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), query 'ASML Match Act site:fd.nl': kop en eerste zin zelf gezien. Let op: lobby-invalshoek, gepubliceerd rond de stemming; geen FD-stuk over het uitstel zelf gezien"
+ },
+ {
+  "medium": "ANP (via Welingelichte Kringen)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Sjoerdsma is vrijwel zeker dat wet tegen ASML wordt aangenomen (kop afgeleid uit URL-slug)",
+  "lead": "",
+  "datum": "onbekend (vermoedelijk 2026-12-09, gelijk aan Omroep Brabant-stuk; niet gecontroleerd)",
+  "url": "https://www.welingelichtekringen.nl/economie/sjoerdsma-is-vrijwel-zeker-dat-wet-tegen-asml-wordt-aangenomen-KZAHf9",
+  "route": "WebSearch run 4; niet gelezen (WebFetch-limiet). Vóór de stemming; geen ANP-stuk over de stemming zelf gevonden. Aanvulronde (Bing News RSS, 'ANP on MSN'): 'Jetten: we doen alles om stemming Match Act uitgesteld te krijgen' (10-12 02:17 GMT, https://www.msn.com/nl-nl/nieuws/other/jetten-we-doen-alles-om-stemming-match-act-uitgesteld-te-krijgen/ar-AA2jgp2X); 'Jetten, Merz en Macron trekken in Miami samen op tegen Match Act' (14-12 06:24 GMT, lead: 'MIAMI (ANP) - Nederland, Frankrijk en Duitsland trekken tijdens de G20 in Miami samen op tegen het wetsvoorstel…', afgekapt). Nog steeds geen ANP-stuk over de stemming zelf gezien"
+ },
+ {
+  "medium": "Omroep Brabant",
+  "soort": "regionale publieke omroep, aanvullend",
+  "gevonden": true,
+  "kop": "Minister Sjoerdsma is vrijwel zeker dat wet tegen ASML wordt aangenomen",
+  "lead": "",
+  "datum": "2026-12-09",
+  "url": "https://www.omroepbrabant.nl/nieuws/6038121/minister-sjoerdsma-is-vrijwel-zeker-dat-wet-tegen-asml-wordt-aangenomen",
+  "route": "Uit dossier_4 (vóór periode 10-14, ter context)"
+ },
+ {
+  "medium": "NL Times",
+  "soort": "Engelstalig online nieuws (NL)",
+  "gevonden": true,
+  "kop": "Unexpected hope: U.S. Congress delays bill that will further restrict ASML exports",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://nltimes.nl/node/93799",
+  "route": "Uit dossier_4; opnieuw gevonden via WebSearch"
+ },
+ {
+  "medium": "IO+ (ioplus.nl)",
+  "soort": "Nederlands tech/innovatiemedium, aanvullend",
+  "gevonden": true,
+  "kop": "Amerikaanse wet die ASML raakt mogelijk uitgesteld tot 2027 (kop afgeleid uit URL-slug)",
+  "lead": "",
+  "datum": "onbekend (niet gecontroleerd)",
+  "url": "https://ioplus.nl/nl/posts/amerikaanse-wet-die-asml-raakt-mogelijk-uitgesteld-tot-2027",
+  "route": "WebSearch run 4; niet gelezen (WebFetch-limiet), datum onbekend"
+ },
+ {
+  "medium": "EUobserver",
+  "soort": "Europees nieuwsmedium",
+  "gevonden": true,
+  "kop": "US chip restrictions on ASML, Europe's most valuable company, stall after Republican revolt on defence bill",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill/",
+  "route": "Uit dossier_4"
+ },
+ {
+  "medium": "AFP (via Gulf News)",
+  "soort": "internationaal persbureau",
+  "gevonden": true,
+  "kop": "US House blocks $1.15 trillion defence bill amid dispute over Trump's Iran war",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://gulfnews.com/world/americas/us-house-blocks-115-trillion-defence-bill-amid-dispute-over-trumps-iran-war-1.500779606",
+  "route": "Uit dossier_4 (noemt chipcontroles, niet ASML)"
+ },
+ {
+  "medium": "Stars and Stripes",
+  "soort": "Amerikaans (militair) nieuwsmedium",
+  "gevonden": true,
+  "kop": "House defense policy bill in jeopardy (kop afgeleid uit URL-slug)",
+  "lead": "",
+  "datum": "2026-12-10",
+  "url": "https://stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html",
+  "route": "WebSearch run 4; niet gelezen; datum uit URL"
+ },
+ {
+  "medium": "Gulf Daily News (Bahrein)",
+  "soort": "Arabisch (Engelstalig) dagblad",
+  "gevonden": true,
+  "kop": "Vital bills stalled in US House",
+  "lead": "",
+  "datum": "onbekend",
+  "url": "https://www.gdnonline.com/Details/1415581/Vital-bills-stalled-in-US-House",
+  "route": "WebSearch run 4; niet gelezen, datum en bron (vermoedelijk persbureau) onbekend"
+ },
+ {
+  "medium": "Reuters",
+  "soort": "internationaal persbureau",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "https://live.euronext.com/en/financial-news/dutch-pm-discuss-match-act-chipmaking-export-controls-trump-g20",
+  "route": "Geen Reuters-stuk over de stemming van 10-12 gevonden (WebSearch met 'Reuters' in query). Alleen contextstuk 27-11 uit dossier_4: 'Dutch PM to discuss MATCH Act chipmaking export controls with Trump at G20' (buiten periode)"
+ },
+ {
+  "medium": "AP / BBC / Deutsche Welle / Al Jazeera",
+  "soort": "internationaal",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Niet in WebSearch-resultaten; geen verdere route mogelijk (WebFetch-limiet)"
+ },
+ {
+  "medium": "Business AM",
+  "soort": "Belgische zakenkrant",
+  "gevonden": false,
+  "kop": "Le Congrès américain bloque le MATCH Act",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Uit dossier_4: gevonden maar niet leesbaar (serverfout)"
+ },
+ {
+  "medium": "Amerikaanse niche-/AI-sites (aiweekly.co, fourweekmba, neoteo, cryptobriefing, letsdatascience)",
+  "soort": "online tech/AI-nieuws, aanvullend",
+  "gevonden": true,
+  "kop": "o.a. 'House Blocks NDAA 224-197, Stalling Chip Export Bundle' (aiweekly.co); 'House Stalls NDAA Chip Curbs 197-224; 14 Republicans Defect' (fourweekmba); 'Congressional gridlock stalls bipartisan AI chip export bills tied to defense package' (cryptobriefing)",
+  "lead": "",
+  "datum": "onbekend (vermoedelijk 10-11 december)",
+  "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle",
+  "route": "WebSearch run 4 (alleen titels gezien, niet gelezen)"
+ }
+]

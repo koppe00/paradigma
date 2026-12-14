@@ -1,0 +1,172 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Kabinet wil tijdelijke huurcontracten toch weer meer mogelijk maken",
+  "lead": "De politiek besloot drie jaar geleden om af te stappen van tijdelijke huurcontracten, maar daar komt langzaam… (afgekapt in feed)",
+  "datum": "2026-12-11 08:49 GMT",
+  "url": "https://nos.nl/artikel/2643374-kabinet-wil-tijdelijke-huurcontracten-toch-weer-meer-mogelijk-maken",
+  "route": "Uit dossier_3 (lead daar niet letterlijk vastgelegd; WebFetch in run 4 niet meer beschikbaar). Item stond niet in NOS binnenland-feed van 14-12 (feed begint 12-12). Aanvulronde: kop en (afgekapte) lead zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12), query 'tijdelijke huurcontracten kabinet'"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": true,
+  "kop": "Kabinet past regels voor tijdelijke huur aan en komt met studentencontract",
+  "lead": "Het kabinet wil de regels voor huurcontracten aanpassen.",
+  "datum": "2026-12-11 08:47 GMT",
+  "url": "https://www.nu.nl/economie/6419571/kabinet-past-regels-voor-tijdelijke-huur-aan-en-komt-met-studentencontract.html",
+  "route": "Bing News RSS via WebFetch (aanvulronde 14-12), queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt': kop en eerste zin zelf gezien"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": true,
+  "kop": "Tijdelijke huurcontracten mogen straks vaker, 'short stay' wordt aan banden gelegd",
+  "lead": "",
+  "datum": "2026-12-10",
+  "url": "https://www.rtl.nl/nieuws/politiek/artikel/5669941/tijdelijke-huurcontracten-short-stay",
+  "route": "Uit dossier_3: gelezen via overname op dossierarbeidsmigranten.nl (https://dossierarbeidsmigranten.nl/tijdelijke-huurcontracten-mogen-straks-vaker-short-stay-wordt-aan-banden-gelegd/); bron 'volgens ingewijden', een dag vóór de ministerraad. rtl.nl zelf geblokkeerd Aanvulronde: niet opnieuw gezien in Bing News RSS (ongefilterde queries); bestaande regel ongewijzigd."
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:telegraaf.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:ad.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:volkskrant.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:nrc.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:trouw.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Dossier_3: niet in zoekindex (o.a. query 'nu.nl tijdelijke huurcontracten tijdelijke plekken studenten'). Run 4: RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('tijdelijke huurcontracten weer toegestaan Boekholt studenten shortstay 30 nachten', 'Woonbond reactie tijdelijke huurcontracten kabinet december 2026') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Aanvulronde 14-12: Bing News RSS 'tijdelijke huurcontracten site:fd.nl' gaf niets uit 10-14 december (alleen oudere stukken); ook niet in ongefilterde queries 'tijdelijke huurcontracten kabinet' en 'tijdelijke huur Boekholt'."
+ },
+ {
+  "medium": "ANP (via Dagblad070)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Kabinet wil dat tijdelijke huur kan op tijdelijke plekken",
+  "lead": "DEN HAAG (ANP) - Tijdelijke huurcontracten moeten mogelijk worden op plekken waar woningen tijdelijk beschikbaar zijn, vindt het kabinet.",
+  "datum": "2026-12-11 16:34",
+  "url": "https://dagblad070.nl/landelijk/kabinet-wil-dat-tijdelijke-huur-kan-op-tijdelijke-plekken",
+  "route": "Uit dossier_3 (inhoud: short stay 'maximum van 30 dagen'; VVD-context; citaat minister 'Daarom kies ik voor stabiliteit en continuïteit.'; lead niet letterlijk vastgelegd). Aanvulronde: kop en eerste zin zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12) ('ANP on MSN', 11-12 05:49 GMT, https://www.msn.com/nl-nl/nieuws/Binnenland/kabinet-wil-dat-tijdelijke-huur-kan-op-tijdelijke-plekken/ar-AA2jm1ot)"
+ },
+ {
+  "medium": "Gemeente.nu",
+  "soort": "vakmedium openbaar bestuur, aanvullend",
+  "gevonden": true,
+  "kop": "Meer mogelijkheden voor tijdelijke verhuur",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://www.gemeente.nu/ruimte-milieu/wonen/meer-mogelijkheden-voor-tijdelijke-verhuur/",
+  "route": "Uit dossier_3"
+ },
+ {
+  "medium": "Bouwen & Uitvoering",
+  "soort": "vakmedium bouw, aanvullend",
+  "gevonden": true,
+  "kop": "Door woningnood meer ruimte voor tijdelijke huurcontracten",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://bouwenuitvoering.nl/politiek_en_economie/tijdelijke-huurcontracten/",
+  "route": "Uit dossier_3"
+ },
+ {
+  "medium": "Vastgoedinsider",
+  "soort": "vakmedium vastgoed, aanvullend",
+  "gevonden": true,
+  "kop": "Kabinet maakt tijdelijke verhuur weer meer mogelijk: contract voor de duur van de studie en vergunning voor locaties zonder woonbestemming (kop afgeleid uit URL-slug)",
+  "lead": "",
+  "datum": "2026-12-12",
+  "url": "https://vastgoedinsider.nl/kabinet-maakt-tijdelijke-verhuur-weer-meer-mogelijk-contract-voor-de-duur-van-de-studie-en-vergunning-voor-locaties-zonder-woonbestemming/",
+  "route": "Uit dossier_3 (run 2)"
+ },
+ {
+  "medium": "Nationale Onderwijsgids",
+  "soort": "onderwijsplatform, aanvullend",
+  "gevonden": true,
+  "kop": "Kabinet versoepelt regels voor tijdelijke huur en introduceert nieuw studentencontract",
+  "lead": "",
+  "datum": "2026-12-14",
+  "url": "https://www.nationaleonderwijsgids.nl/hbo/kabinet-versoepelt-regels-voor-tijdelijke-huur-en-introduceert-nieuw-studentencontract/",
+  "route": "Uit dossier_3"
+ },
+ {
+  "medium": "DUB (Universiteit Utrecht, onafhankelijk nieuwsmedium)",
+  "soort": "universiteitsmedium, aanvullend",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "https://dub.uu.nl/en/news/government-wants-more-short-term-rental-contracts-students",
+  "route": "WebSearch run 4 toonde deze URL (titel in index: 'Amending the rules'); datum en kop niet te controleren (WebFetch-limiet), mogelijk ouder stuk (vgl. Cursor TU/e april 2026). Niet meegeteld"
+ },
+ {
+  "medium": "De Dagelijkse Standaard",
+  "soort": "alternatief, rechts-liberaal (opinie; apart, telt niet als gevestigd)",
+  "gevonden": true,
+  "kop": "Haags fiasco: Boekholt (D66) draait op tijdelijke huur (metatitel)",
+  "lead": "",
+  "datum": "2026-12-12",
+  "url": "https://www.dagelijksestandaard.nl/politiek/boekholt-d66-krabbelt-terug-tijdelijke-huur-laat-starters-verhuurders-in-de-kou",
+  "route": "Uit dossier_3"
+ },
+ {
+  "medium": "Internationaal",
+  "soort": "internationaal",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Binnenlands beleidsbericht; geen internationale berichtgeving gezocht of gevonden"
+ }
+]

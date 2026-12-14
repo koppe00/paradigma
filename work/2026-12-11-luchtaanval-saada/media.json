@@ -1,0 +1,212 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+  "lead": "(dossier:) zeker 55 doden en minstens 27 gewonden, gemeld door een woordvoerder van het door de Houthi's geleide ministerie van Volksgezondheid; 'zou een van de dodelijkste aanvallen sinds het begin van de oorlog in Jemen zijn'",
+  "datum": "2026-12-12 20:53",
+  "url": "https://nos.nl/artikel/2643550-zeker-55-doden-bij-saudische-luchtaanval-op-gevangenis-in-jemen",
+  "route": "overgenomen uit dossier_9 (zelf gelezen in run 3)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: Bing News RSS 'Jemen gevangenis luchtaanval site:nu.nl' gaf geen items uit 10-14 dec; ook niet in algemene Bing-feeds (3 zoekvarianten)"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: geen RTL-item in Bing News RSS (4 zoekvarianten, cc=nl)"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: geen Telegraaf-item in Bing News RSS (4 zoekvarianten, cc=nl)"
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: Bing News RSS 'Jemen gevangenis luchtaanval site:ad.nl' gaf geen items uit 10-14 dec"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: in Bing News RSS 'Houthi Saudische luchtaanval gevangenis doden' (cc=nl) geen Volkskrant-stuk over de gevangenis, wel een verwant maar ánder incident: 'Houthi's melden zeker zeven doden bij Saoedische aanval op ziekenhuis' (14-12 01:41 GMT, https://www.volkskrant.nl/buitenland/houthi-s-melden-zeker-zeven-doden-bij-saoedische-aanval-op-ziekenhuis~b6440ed1/; description: ziekenhuis in provincie Hodeidah, 7 doden, 9 gewonden)"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "57 doden na luchtaanval op door Houthi's beheerde gevangenis in het noorden van Jemen",
+  "lead": "(parafrase van Bing RSS-description, niet letterlijk) Bij een luchtaanval op een door de Houthi's beheerde gevangenis in Saada kwamen minstens 57 mensen om, volgens gezondheidsautoriteiten van de Houthi's. Let op: 57, niet 55; kop noemt geen dader.",
+  "datum": "2026-12-12 20:26 GMT (URL 13-12)",
+  "url": "https://www.nrc.nl/nieuws/2026/12/13/57-doden-na-luchtaanval-op-door-houthis-beheerde-ngevangenis-in-het-noorden-van-jemen-a4943676",
+  "route": "Bing News RSS 'Jemen gevangenis luchtaanval Saada' (cc=nl), WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route geblokkeerd; aanvulronde 14-12: Bing News RSS 'Jemen gevangenis luchtaanval site:trouw.nl' gaf geen items uit 10-14 dec (alleen 'In Jemen laait de oorlog op ...' van 7-9-2026)"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "fd.nl via proxy geweigerd; WebSearch zonder treffer"
+ },
+ {
+  "medium": "ANP",
+  "soort": "persbureau",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "eerdere route zonder treffer; aanvulronde 14-12: geen 'ANP on MSN'-item in Bing News RSS. Wel Drimble 'Doden bij Saudische luchtaanval op gevangenis in Jemen' (13-12 16:06 GMT; description: volgens door Houthi's geleid ministerie 55 doden, minstens 27 gewonden) – mogelijk ANP-kopij, niet bevestigd"
+ },
+ {
+  "medium": "Reuters",
+  "soort": "persbureau (via The Spokesman-Review; ook The Star MY, ThePrint, Devdiscourse)",
+  "gevonden": true,
+  "kop": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+  "lead": "(dossier:) 'at least 55 people were killed and 27 injured' volgens Saba; Reuters 'was unable to independently verify the report'; locatie geverifieerd met satellietbeelden",
+  "datum": "2026-12-12",
+  "url": "https://www.spokesman.com/stories/2026/dec/12/dozens-killed-in-saudi-strike-on-detention-facilit/",
+  "route": "overgenomen uit dossier_9 (zelf gelezen in run 3); zelfde kop in run 4 WebSearch via thestar.com.my (13-12) en theprint.in"
+ },
+ {
+  "medium": "AFP",
+  "soort": "persbureau (via The New Arab)",
+  "gevonden": true,
+  "kop": "Houthis say 55 killed in prison strike in Yemen",
+  "lead": "(dossier:) Saba citeert een beveiligingsbron: 'Fifty-five bodies were recovered and 27 wounded were treated'",
+  "datum": "2026-12-12",
+  "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+  "route": "overgenomen uit dossier_9 (zelf gelezen in run 3)"
+ },
+ {
+  "medium": "AFP (vermoedelijk)",
+  "soort": "persbureau (via Dhaka Tribune / Free Malaysia Today)",
+  "gevonden": true,
+  "kop": "Yemen's Houthis say more than 50 killed in prison strike",
+  "lead": "(niet gelezen)",
+  "datum": "2026-12-12",
+  "url": "https://www.dhakatribune.com/world/middle-east/427347/yemen%E2%80%99s-houthis-say-more-than-50-killed-in-prison",
+  "route": "WebSearch run 4 (Dhaka Tribune) en stories.json (Free Malaysia Today); persbureau niet geverifieerd"
+ },
+ {
+  "medium": "AP",
+  "soort": "persbureau (via ITV News, roundup)",
+  "gevonden": true,
+  "kop": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news",
+  "lead": "(niet gelezen: WebFetch-limiet bereikt; dossier run 2: AP meldt 57 doden, eerste Houthi-cijfer 32, 'couldn't independently verify', 'Saudi authorities didn't respond')",
+  "datum": "2026-12-12",
+  "url": "https://www.itv.com/news/2026-12-12/death-toll-climbs-from-strike-on-yemen-prison-baby-born-after-mothers-death-in-gaza",
+  "route": "WebSearch run 4 (kop uit zoekresultaat); AP-toeschrijving op basis van dossier_9 en vorm van ITV-roundup, niet zelf bevestigd"
+ },
+ {
+  "medium": "Times of Israel",
+  "soort": "Israëlische krant met persbureaumateriaal (ander perspectief)",
+  "gevonden": true,
+  "kop": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
+  "lead": "(dossier:) 55 doden, 27 gewonden volgens Saba; vijf Houthi-vergeldingsoperaties; 'There was no immediate comment from Saudi Arabia'",
+  "datum": "2026-12-13 00:14",
+  "url": "https://www.timesofisrael.com/houthis-claim-strikes-on-key-saudi-oil-sites-after-deadly-bombing-of-yemen-prison/",
+  "route": "overgenomen uit dossier_9 (zelf gelezen in run 3)"
+ },
+ {
+  "medium": "SBS News (Korea)",
+  "soort": "Zuid-Koreaanse omroep met persbureaukopij",
+  "gevonden": true,
+  "kop": "Houthis Claim At Least 9 Dead, Including 6 Children, in Saudi Airstrikes",
+  "lead": "(dossier:) dodental gevangenisaanval 'opgelopen tot 57' (eerder 32); 'Saudi authorities have not responded to these claims'",
+  "datum": "2026-12-14",
+  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890933",
+  "route": "overgenomen uit dossier_9 (zelf gelezen in run 3)"
+ },
+ {
+  "medium": "Al-Monitor",
+  "soort": "regionaal nieuwsmedium Midden-Oosten",
+  "gevonden": true,
+  "kop": "(uit URL) Houthi-run news agency reports 55 killed in Saudi strikes in Yemen",
+  "lead": "(niet gelezen: WebFetch-limiet bereikt)",
+  "datum": "2026-12 (vermoedelijk 12-12)",
+  "url": "https://al-monitor.com/originals/2026/12/houthi-run-news-agency-reports-55-killed-saudi-strikes-yemen",
+  "route": "WebSearch run 4; kop afgeleid uit URL-slug, niet exact gezien"
+ },
+ {
+  "medium": "China Daily Hong Kong",
+  "soort": "Chinese staatskrant (ander perspectief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "2026-12-12 17:58 (uit zoekresultaat)",
+  "url": "https://www.chinadailyhk.com/article/644171",
+  "route": "WebSearch run 4 toonde alleen 'Published: 17:58, December 12, 2026'; WebFetch mislukte (gebruikslimiet), kop niet gezien"
+ },
+ {
+  "medium": "Al Jazeera",
+  "soort": "internationale omroep (Qatar)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "WebSearch 'Saudi airstrike Saada prison 55 killed Houthis Al Jazeera OR BBC OR AP December 2026' gaf alleen Al Jazeera van 9-12 ('Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike') en 7-9; geen Al Jazeera-stuk over de gevangenisaanval van 11/12-12 gevonden"
+ },
+ {
+  "medium": "BBC",
+  "soort": "internationale publieke omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "zelfde WebSearch, geen BBC-treffer"
+ },
+ {
+  "medium": "Belga (via MSN België)",
+  "soort": "Belgisch persbureau (regio, Nederlandstalig)",
+  "gevonden": true,
+  "kop": "Oorlog Midden-Oosten - Houthi's: \"Meer dan 50 doden bij luchtaanvallen op gevangenis in Jemen\"",
+  "lead": "(parafrase van Bing RSS-description) Luchtaanvallen op een gevangenis in Saada, toegeschreven aan Saoedi-Arabië, eisten vrijdag minstens 51 doden.",
+  "datum": "2026-12-12 03:23 GMT",
+  "url": "https://www.msn.com/nl-be/nieuws/other/oorlog-midden-oosten-houthis-meer-dan-50-doden-bij-luchtaanvallen-op-gevangenis-in-jemen/ar-AA2jp0wU",
+  "route": "Bing News RSS 'Jemen gevangenis doden' (cc=nl), bron 'Belga News Agency on MSN', WebFetch 14-12"
+ }
+]

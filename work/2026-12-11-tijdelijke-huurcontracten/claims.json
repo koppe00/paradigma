@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-11-tijdelijke-huurcontracten",
+ "oordeel": "Klopt, maar mist context",
+ "oordeel_uitleg": "Wat het kabinet wil, is in koppen en leads juist weergegeven. Vrijwel niemand meldt dat het pakket minder tijdelijk is dan de eerdere plannen, dat het studentencontract volgens een weergave van de Kamerbrief formeel vast is, en dat de premisse over meer aanbod niet met cijfers is onderbouwd.",
+ "claims": [
+  {
+   "claim": "Het kabinet wil tijdelijke huurcontracten mogelijk maken op plekken die maar tijdelijk beschikbaar zijn, zoals omgebouwde scholen of kantoren, met vergunning van de gemeente.",
+   "media": [
+    "ANP",
+    "NOS",
+    "NU.nl",
+    "Gemeente.nu",
+    "Bouwen & Uitvoering"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Volgens het persbericht van 11 december kunnen gemeenten met een vergunning een locatiegebonden tijdelijk contract toestaan op plekken zonder woonbestemming. Het vaste contract blijft de norm. Hoeveel woningen dit oplevert, is nergens geraamd.",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid: Meer ruimte voor tijdelijke verhuur waar het knelt, vast huurcontract blijft norm",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm"
+    }
+   ]
+  },
+  {
+   "claim": "Tijdelijke huurcontracten mogen straks vaker; het kabinet wil ze toch weer meer mogelijk maken.",
+   "media": [
+    "NOS",
+    "RTL Nieuws",
+    "Bouwen & Uitvoering",
+    "Nationale Onderwijsgids"
+   ],
+   "oordeel": "mist context",
+   "toelichting": "Vergeleken met de huidige Wet vaste huurcontracten komt er meer ruimte. Vergeleken met de consultatieversie van juli 2026 en met de aangenomen motie-Van Leijen is het pakket juist minder tijdelijk. Volgens een weergave van de Kamerbrief (Vastgoedinsider) vervalt het tijdelijke contract voor arbeidsmigranten en komt er 'voorlopig' geen algemeen tijdelijk contract. RTL bracht het een dag vóór de ministerraad 'volgens ingewijden', en 'mogen straks' gaat voorbij aan het feit dat consultatie en behandeling in beide Kamers nog moeten volgen.",
+   "bronnen": [
+    {
+     "titel": "Vastgoedinsider: Kabinet maakt tijdelijke verhuur weer meer mogelijk",
+     "url": "https://vastgoedinsider.nl/kabinet-maakt-tijdelijke-verhuur-weer-meer-mogelijk-contract-voor-de-duur-van-de-studie-en-vergunning-voor-locaties-zonder-woonbestemming/"
+    },
+    {
+     "titel": "Rijksoverheid: Consultatie start voor wetsvoorstel passende huurcontracten (02-07-2026)",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/07/02/consultatie-start-voor-wetsvoorstel-passende-huurcontracten"
+    }
+   ]
+  },
+  {
+   "claim": "Studenten, ook internationale, krijgen een nieuw contract voor de duur van hun studie; de verhuurder kan opzeggen als de studie stopt.",
+   "media": [
+    "NU.nl",
+    "Nationale Onderwijsgids",
+    "Vastgoedinsider",
+    "NOS"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Het persbericht spreekt van één opzegbaar doelgroepcontract voor alle studenten. Volgens een weergave van de Kamerbrief (Vastgoedinsider, en 'vast' bij de Nationale Onderwijsgids) is het formeel een vast contract met een extra opzeggrond, en geen tijdelijk contract. De Kamerbrief zelf was niet bereikbaar. ANP schreef terecht dat het nog 'niet duidelijk' is wat de wijziging concreet betekent.",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid: Meer ruimte voor tijdelijke verhuur waar het knelt",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm"
+    },
+    {
+     "titel": "Nationale Onderwijsgids: Kabinet versoepelt regels voor tijdelijke huur en introduceert nieuw studentencontract",
+     "url": "https://www.nationaleonderwijsgids.nl/hbo/kabinet-versoepelt-regels-voor-tijdelijke-huur-en-introduceert-nieuw-studentencontract/"
+    }
+   ]
+  },
+  {
+   "claim": "Short stay wordt aan banden gelegd: maximaal 30 nachten (of dagen); dit plan kondigde minister Keijzer in 2024 al aan.",
+   "media": [
+    "RTL Nieuws",
+    "ANP",
+    "NOS",
+    "Gemeente.nu"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De grens van 30 nachten staat in het persbericht en zat al in de consultatieversie van juli 2026. Keijzer schreef '30 dagen'; de wettekst spreekt van nachten. Dat verschil is woordkeus. Keijzer kondigde de maatregel echter aan op 14 november 2025, niet in 2024 zoals de NOS schrijft. Die fout staat in de tekst van de NOS, niet in de kop.",
+   "bronnen": [
+    {
+     "titel": "Kamerbrief Keijzer 14-11-2025, Kamerstuk 29 861 nr. 171",
+     "url": "https://eerstekamer.nl/9370000/1/j4nvi0xeni9vr2l_j9vvkfvj6b325az/vmsmlhyqhwky/f=/vmsklho7uszp.pdf"
+    },
+    {
+     "titel": "Omgevingsweb: Wet passende huurovereenkomsten, het einde van short stay zoals we dat kennen",
+     "url": "https://omgevingsweb.nl/nieuws/wet-passende-huurovereenkomsten-het-einde-van-short-stay-zoals-we-dat-kennen/"
+    }
+   ]
+  },
+  {
+   "claim": "Onder het oude regime werden huurders elke twee jaar uit hun huis gezet; drie jaar geleden stapte de politiek af van tijdelijke contracten.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "overdreven",
+   "toelichting": "Tijdelijke contracten duurden maximaal twee jaar, dus huurders konden na twee jaar moeten vertrekken. Hoe vaak dat gebeurde, is niet bekend: er zijn geen cijfers. De Wet vaste huurcontracten geldt sinds 1 juli 2024, bijna tweeënhalf jaar.",
+   "bronnen": [
+    {
+     "titel": "NOS: Kabinet wil tijdelijke huurcontracten toch weer meer mogelijk maken",
+     "url": "https://nos.nl/artikel/2643374-kabinet-wil-tijdelijke-huurcontracten-toch-weer-meer-mogelijk-maken"
+    },
+    {
+     "titel": "Bouwen & Uitvoering: Door woningnood meer ruimte voor tijdelijke huurcontracten",
+     "url": "https://bouwenuitvoering.nl/politiek_en_economie/tijdelijke-huurcontracten/"
+    }
+   ]
+  },
+  {
+   "claim": "Verhuurders ontwijken de regels met short-stay-contracten die veel langer duren, en investeerders bouwen minder op tijdelijke locaties zonder tijdelijke contracten.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Beide mechanismen zijn aannemelijk, maar niet gekwantificeerd. Het Adviescollege Toetsing Regeldruk constateert dat de toelichting 'geen cijfers' bevat over het gebruik van short-stay-contracten. De minister schrijft voorwaardelijk dat investeerders 'dreigen af te haken'. Investeerders als The Social Hub dreigen daar zelf mee, maar dat is een uitspraak in eigen belang. Volgens een weergave van de Kamerbrief levert een algemeen tijdelijk studentencontract volgens SEO geen extra aanbod op.",
+   "bronnen": [
+    {
+     "titel": "ATR-advies wetsvoorstel passende huurcontracten (augustus 2026)",
+     "url": "https://adviescollegeregeldruk.nl/site/binaries/site-content/collections/documents/2026/08/12/atr-advies-wetsvoorstel-passende-huurcontracten/2026-u151-min-vro-wetsvoorstel-passende-huurcontracten-w-g.pdf"
+    },
+    {
+     "titel": "Bisnow: Student housing providers warn 30-day cap on short stays puts international students at risk",
+     "url": "https://www.bisnow.com/news/netherlands/student-housing/student-housing-providers-warn-30-day-cap-on-short-stays-puts-international-students-at-risk"
+    }
+   ]
+  },
+  {
+   "claim": "Het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie en daarna naar de Tweede en Eerste Kamer.",
+   "media": [
+    "NOS",
+    "Gemeente.nu"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Dit staat in het persbericht. Volgens een weergave van de Kamerbrief volgen daartussen nog een uitvoeringstoets en advies van de Raad van State. Een datum van inwerkingtreding is er niet.",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid: Meer ruimte voor tijdelijke verhuur waar het knelt",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/meer-ruimte-voor-tijdelijke-verhuur-waar-het-knelt-vast-huurcontract-blijft-norm"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Woonbond",
+   "belang": "Rechtszekerheid voor huurders",
+   "argument": "Terugkeer van tijdelijke contracten is 'onbegrijpelijk'. De wet moet eerst worden geëvalueerd, en meer aanbod is niet gegarandeerd; box 3 is het echte probleem.",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Adviescollege Toetsing Regeldruk",
+   "belang": "Onafhankelijke toetsing van regeldruk",
+   "argument": "Niet indienen tenzij de adviespunten worden verwerkt: er zijn geen cijfers, geen regeldrukanalyse en geen onderbouwing voor het ontbreken van overgangsrecht.",
+   "onderbouwing": "gedocumenteerd"
+  },
+  {
+   "wie": "Kences, Duwo en investeerders (The Social Hub, Greystar)",
+   "belang": "Studentenhuisvesting; deels commercieel",
+   "argument": "De 30-nachtengrens en het ontbreken van een kort contract maken huisvesting van internationale studenten moeilijker en investeringen minder aantrekkelijk.",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Vastgoed Belang (particuliere verhuurders)",
+   "belang": "Rendement en flexibiliteit voor verhuurders",
+   "argument": "Een generiek tijdelijk contract van 3 jaar of 2+2 is nodig. Box 3 is de hoofdoorzaak van uitponding, en de 30-nachtengrens verdringt expats naar de reguliere markt.",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "De Dagelijkse Standaard en Wynia's Week (rechts-liberaal)",
+   "belang": "Deregulering van de woningmarkt",
+   "argument": "Huurprijs- en contractregulering als geheel schrappen. Het afschaffen van tijdelijke contracten heeft het aanbod verkleind.",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "SP, GL-PvdA, Joop",
+   "belang": "Huurbescherming",
+   "argument": "Elke terugkeer van tijdelijke contracten holt de rechten van huurders uit en levert niet aantoonbaar woonruimte op.",
+   "onderbouwing": "speculatief"
+  }
+ ],
+ "open_vragen": [
+  "Wat staat er letterlijk in de Kamerbrief van 11 december: is het studentencontract formeel vast met een opzeggrond?",
+  "Welke SEO-berekening haalt de minister aan, en wat zegt die precies?",
+  "Komt er overgangsrecht voor bestaande short-stay-contracten, en gaat het kabinet in op het ATR-advies?",
+  "Hoe groot is het misbruik van short stay, en wat leveren locatiegebonden tijdelijke contracten op?",
+  "Hoe reageren Woonbond, studentenorganisaties, verhuurders en de VNG op het besluit?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "RTL Nieuws",
+  "ANP",
+  "Gemeente.nu",
+  "Bouwen & Uitvoering",
+  "Vastgoedinsider",
+  "Nationale Onderwijsgids"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "ANP",
+   "waarom": "Bracht het besluit feitelijk en meldde dat nog niet duidelijk is wat de wijziging voor studenten concreet betekent."
+  },
+  {
+   "medium": "NU.nl",
+   "waarom": "Neutrale kop en lead die het voorstel als aanpassing van regels brengen, zonder koerswijziging te suggereren."
+  },
+  {
+   "medium": "Vastgoedinsider",
+   "waarom": "Het enige medium dat de inhoud van de Kamerbrief weergaf, inclusief het geschrapte arbeidsmigrantencontract."
+  }
+ ],
+ "toetsing": {
+  "a": "Klopt, maar mist context",
+  "b": "Klopt, maar mist context",
+  "eind": "Klopt, maar mist context"
+ },
+ "motivering": ""
+}

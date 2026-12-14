@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-12-stroomstoring-raalte",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "Koppen en leads over de brand, de omvang en het herstel na ruim 40 uur kloppen, en de media meldden onderweg ook in koppen hoeveel aansluitingen nog zonder stroom zaten; de afwijkingen zijn klein: 'huishoudens' waar het om aansluitingen gaat, een wisselende typering van het station en Enexis' 'pech'-uitleg als citaat in een kop terwijl de oorzaak nog onbekend is.",
+ "claims": [
+  {
+   "claim": "Vrijdagnacht rond 04:00 ontstond brand na kortsluiting in een stroomstation in Raalte; ruim 20.000 tot 22.000 huishoudens zaten zonder stroom.",
+   "media": [
+    "NOS",
+    "AD (incl. De Stentor/Gelderlander)",
+    "NL Times",
+    "DutchNews.nl"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Volgens het persbericht van Enexis ontstond rond 04:00 brand na kortsluiting en raakten ongeveer 22.000 klanten zonder stroom; de veiligheidsregio noemde 03:54. Enexis spreekt van klanten (aansluitingen, ook bedrijven), niet van huishoudens. De kern klopt; 'huishoudens' is een kleine onnauwkeurigheid.",
+   "bronnen": [
+    {
+     "titel": "Enexis: Stroomonderbreking Raalte",
+     "url": "https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte"
+    },
+    {
+     "titel": "NL Times: Fire at Raalte substation leaves 20,000 Overijssel households without power",
+     "url": "https://nltimes.nl/node/93798"
+    }
+   ]
+  },
+  {
+   "claim": "Het ging om een 'high-voltage substation' (hoogspanningsstation), in vroege koppen een 'elektrakast'.",
+   "media": [
+    "DutchNews.nl",
+    "NL Times",
+    "NOS",
+    "Hart van Nederland"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Op het terrein aan de Westdorplaan staan een 110/10 kV-station van TenneT en een middenspanningsstation van Enexis; volgens Enexis ging het mis in het middenspanningsdeel. 'High-voltage substation' beschrijft de locatie maar suggereert betrokkenheid van het hoogspanningsnet; 'elektrakast' (vroege koppen van NOS en Hart van Nederland) bagatelliseert. De latere NOS-lead ('elektriciteitsstation') en NPO Radio 1 ('middenspanningsstation') zijn juist.",
+   "bronnen": [
+    {
+     "titel": "TenneT TSO, brief aan B&W Raalte (28-04-2022)",
+     "url": "https://raalte.bestuurlijkeinformatie.nl/Document/View/80e651ab-4761-44be-89dc-6fff810ce2c6"
+    },
+    {
+     "titel": "Hart van Nederland: Kortsluiting oorzaak van stroomstoring Raalte",
+     "url": "https://www.hartvannederland.nl/tech/storing/artikelen/kortsluiting-oorzaak-van-stroomstoring-raalte-rond-1400-uur-opgelost"
+    }
+   ]
+  },
+  {
+   "claim": "Na ruim 40 uur (RTL: bijna 43 uur) hebben alle huishoudens in Raalte en omgeving weer stroom.",
+   "media": [
+    "NOS",
+    "NU.nl",
+    "RTL Nieuws",
+    "Trouw",
+    "De Stentor"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Volgens Enexis en de NOS heeft sinds zaterdag 22:15 iedereen weer stroom, ruim 42 uur na het begin; RTL's 'bijna 43 uur' is iets ruim geteld. De lange duur gold voor een staart: vrijdagavond had ongeveer 18.000 van de 22.000 weer stroom, zaterdag 07:00 zaten nog circa 3.000 zonder. Die afbouw stond wel in koppen van gevestigde media (NOS: nog 4000 aansluitingen; Tubantia: nog 3000; RTL: nog 2500 adressen; Trouw: de laatste 186 aansluitingen, vooral op een bedrijventerrein), zodat de context in de berichtgeving niet ontbrak, al wekt 'alle huishoudens' los gelezen de indruk dat iedereen 40 uur zonder zat.",
+   "bronnen": [
+    {
+     "titel": "NOS: Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+     "url": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld"
+    },
+    {
+     "titel": "NOS: Nog 4000 aansluitingen Raalte zonder stroom, deel spanningsstation 'onherstelbaar beschadigd'",
+     "url": "https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd"
+    },
+    {
+     "titel": "Enexis: Stroomonderbreking Raalte",
+     "url": "https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte"
+    },
+    {
+     "titel": "Hart van Nederland: Politie onderzoekt stroomstoring Raalte, nog geen aanwijzingen voor opzet",
+     "url": "https://www.hartvannederland.nl/tech/storing/artikelen/raalte-6000-huishoudens-pas-rond-middernacht-weer-stroom"
+    }
+   ]
+  },
+  {
+   "claim": "Kortsluiting was de oorzaak; volgens Enexis ging het om 'toevalligheid en pech' en is overbelasting onwaarschijnlijk.",
+   "media": [
+    "Hart van Nederland"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Kortsluiting als directe aanleiding staat in het persbericht, maar wat die kortsluiting veroorzaakte is op 14 december nog onbekend; Enexis onderzoekt het. De 'pech'-lezing komt alleen van woordvoerders van de belanghebbende netbeheerder en staat niet in het eigen persbericht; een verband met de recente uitbreiding is volgens Enexis zelf 'te vroeg' om te beoordelen. De kop brengt het wel als toegeschreven citaat; De Stentor zette juist in de kop dat het onderzoek naar de oorzaak nog loopt.",
+   "bronnen": [
+    {
+     "titel": "Hart van Nederland: Kortsluiting oorzaak van stroomstoring Raalte: 'Toevalligheid en pech'",
+     "url": "https://www.hartvannederland.nl/tech/storing/artikelen/kortsluiting-oorzaak-van-stroomstoring-raalte-rond-1400-uur-opgelost"
+    },
+    {
+     "titel": "Enexis: Stroomonderbreking Raalte",
+     "url": "https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte"
+    }
+   ]
+  },
+  {
+   "claim": "Het stroomstation was 'recently completed' (onlangs opgeleverd).",
+   "media": [
+    "DutchNews.nl"
+   ],
+   "oordeel": "onjuist",
+   "toelichting": "Het station bestaat al langer: TenneT renoveerde het 110 kV-deel in 2022-2023 en Enexis breidde het middenspanningsdeel uit. Enexis zei tegen Hart van Nederland dat het 'niet nieuw' is maar 'onlangs uitgebreid met meer capaciteit'. De bewering staat in de tekst van DutchNews, niet in kop of lead.",
+   "bronnen": [
+    {
+     "titel": "TenneT TSO, brief aan B&W Raalte (28-04-2022)",
+     "url": "https://raalte.bestuurlijkeinformatie.nl/Document/View/80e651ab-4761-44be-89dc-6fff810ce2c6"
+    },
+    {
+     "titel": "DutchNews.nl: Substation fire leaves 22,000 Overijssel homes without power",
+     "url": "https://www.dutchnews.nl/2026/12/substation-fire-leaves-22000-overijssel-homes-without-power/"
+    }
+   ]
+  },
+  {
+   "claim": "Een deel van het spanningsstation is 'onherstelbaar beschadigd'; een noodstation moest uit Noord-Brabant komen, met 32 noodaggregaten.",
+   "media": [
+    "NOS",
+    "DutchNews.nl",
+    "Hart van Nederland"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Enexis-medewerkers zeggen dit zelf in de NOS (Slootweg; directeur Van Leeuwen: de noodunit 'moest uit Noord-Brabant komen'), en het persbericht meldt dat het beschadigde deel vervangen moet worden en de noodcontainer voorlopig blijft staan. Dit zijn uitspraken tegen het eigen belang in. Hoeveel noodunits Enexis heeft en waar die komen te staan, is niet bekend.",
+   "bronnen": [
+    {
+     "titel": "NOS: Nog 4000 aansluitingen Raalte zonder stroom, deel spanningsstation 'onherstelbaar beschadigd'",
+     "url": "https://nos.nl/artikel/2643354-nog-4000-aansluitingen-raalte-zonder-stroom-deel-spanningsstation-onherstelbaar-beschadigd"
+    },
+    {
+     "titel": "NOS: Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+     "url": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld"
+    },
+    {
+     "titel": "Enexis: Stroomonderbreking Raalte",
+     "url": "https://www.enexis.nl/nieuws/2026/12/stroomonderbreking-raalte"
+    }
+   ]
+  },
+  {
+   "claim": "Zendmasten van KPN, VodafoneZiggo en Odido vielen uit door de stroomstoring; hulpdiensten bleven bereikbaar.",
+   "media": [
+    "ANP (via Welingelichte Kringen)"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "ANP meldt 15 KPN-masten en 4 van VodafoneZiggo; bij Odido raakte de noodstroom op. Dat hulpdiensten bereikbaar bleven, wordt afgezwakt door de NL-Alert die Hart van Nederland aanhaalt: '112 is weer overal bereikbaar', wat betekent dat 112 tijdelijk niet overal bereikbaar was. Hoe lang en waar is onbekend; er is geen landelijke norm voor noodstroom van zendmasten.",
+   "bronnen": [
+    {
+     "titel": "ANP via Welingelichte Kringen: Zendmasten uitgevallen door stroomstoring in Raalte",
+     "url": "https://www.welingelichtekringen.nl/samenleving/zendmasten-uitgevallen-door-stroomstoring-in-raalte"
+    },
+    {
+     "titel": "Hart van Nederland: Politie onderzoekt stroomstoring Raalte, nog geen aanwijzingen voor opzet",
+     "url": "https://www.hartvannederland.nl/tech/storing/artikelen/raalte-6000-huishoudens-pas-rond-middernacht-weer-stroom"
+    }
+   ]
+  },
+  {
+   "claim": "De burgemeester roept inwoners op naar elkaar om te kijken en kondigt een evaluatie aan.",
+   "media": [
+    "Trouw",
+    "NOS"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Zuidema's oproep en de aangekondigde evaluatie staan in Trouw en de NOS. Elders (TPO via RTV Oost) noemde hij het een 'wake-upcall', scherper dan 'leerzaam' in de NOS. Een evaluatiedocument van gemeente of veiligheidsregio is nog niet gevonden.",
+   "bronnen": [
+    {
+     "titel": "NOS: Stroomvoorziening in Raalte en omgeving na ruim 40 uur volledig hersteld",
+     "url": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Enexis (netbeheerder)",
+   "belang": "Aansprakelijkheid, reputatie en steun voor investeringen",
+   "argument": "Toevalligheid en 'domme pech', geen aanwijzingen voor overbelasting of opzet; de noodvoorziening is 'net zo stabiel' als normaal. Wel erkent Enexis dat het noodstation ingewikkelder was dan verwacht en dat de noodunit uit Brabant moest komen.",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "Burgemeester Zuidema (Raalte)",
+   "belang": "Bestuurlijke verantwoording en gemeenschapsgevoel",
+   "argument": "Eerst 'leerzaam' en 'naar elkaar omgezien', later een 'wake-upcall'; kondigt een evaluatie aan.",
+   "onderbouwing": "gedocumenteerd"
+  },
+  {
+   "wie": "NIPV en CSR",
+   "belang": "Crisisbeheersing en veiligheid",
+   "argument": "Geen landelijke norm voor noodstroom van zendmasten; batterijen houden het vaak maar een paar uur vol, en kwetsbare groepen buiten instellingen zijn slecht in beeld.",
+   "onderbouwing": "gedocumenteerd"
+  },
+  {
+   "wie": "De Dagelijkse Standaard",
+   "belang": "Bereik; kritische lijn op energiebeleid",
+   "argument": "Vergoeding volgens ACM-staffel (circa €195 bij ruim 40 uur, afhankelijk van de telmethode) dekt geen bedorven voedsel of kapotte apparaten; gevestigde media missen dit punt.",
+   "onderbouwing": "gedocumenteerd"
+  },
+  {
+   "wie": "Critici van het energietransitiebeleid (DDS-kop, Wynia's Week, PVV-Kamervragen)",
+   "belang": "Politieke kritiek op elektrificatie en gasbeleid",
+   "argument": "Transitie maakt het net kwetsbaarder. Voor het laagspanningsnet erkent het kabinet een stijgend storingsrisico, maar voor Raalte (middenspanning, brand, oorzaak onbekend) is een verband niet aangetoond.",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "Het Nieuws Maar Dan Anders",
+   "belang": "Bereik in alternatief segment",
+   "argument": "Suggereert een doofpot en verborgen agenda achter de storing; geen onderbouwing.",
+   "onderbouwing": "speculatief"
+  }
+ ],
+ "open_vragen": [
+  "Wat is de technische oorzaak van de kortsluiting, en ontstond die in het recent uitgebreide deel van het station?",
+  "Hoe waren de 22.000 aansluitingen precies verdeeld naar uitvalduur, en waarom konden circa 4.000 niet via een ander voedingspunt worden omgeschakeld?",
+  "Hoe lang was 112 waar onbereikbaar, en wat doen providers en RDI met noodstroom voor zendmasten?",
+  "Wat is de uitkomst van het politieonderzoek dat opzet moet uitsluiten?",
+  "Worden de evaluaties van Enexis en van gemeente of veiligheidsregio openbaar?",
+  "Hoeveel noodunits heeft Enexis beschikbaar en waar komen ze te staan?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "RTL Nieuws",
+  "AD (incl. De Stentor/Gelderlander)",
+  "Trouw",
+  "ANP (via Welingelichte Kringen)",
+  "Hart van Nederland",
+  "NL Times",
+  "DutchNews.nl"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "NOS",
+   "waarom": "Bracht in de koppen de juiste duur en het resterende aantal aansluitingen, noemde het station later correct een elektriciteitsstation en meldde dat de eindtijd zo'n tien keer werd bijgesteld."
+  },
+  {
+   "medium": "NU.nl",
+   "waarom": "Bracht het herstel feitelijk, met bevestiging van Enexis in de lead."
+  },
+  {
+   "medium": "Trouw",
+   "waarom": "Toegeschreven weergave van de oproep van de burgemeester en meldde dat de laatste 186 aansluitingen vooral op een bedrijventerrein lagen."
+  },
+  {
+   "medium": "De Stentor",
+   "waarom": "Zette in de kop dat het onderzoek naar de oorzaak nog loopt."
+  },
+  {
+   "medium": "ANP (via Welingelichte Kringen)",
+   "waarom": "Concreet en feitelijk over uitgevallen zendmasten per provider."
+  }
+ ],
+ "toetsing": {
+  "a": "Klopt grotendeels",
+  "b": "Klopt, maar mist context",
+  "eind": "Klopt grotendeels"
+ },
+ "motivering": "De kernbeweringen in koppen en leads kloppen, en de context die toetser B mist (dat de 40 uur alleen gold voor een staart van enkele duizenden aansluitingen, en dat de oorzaak nog onbekend is) stond wel in de berichtgeving: NOS, RTL, Tubantia en Trouw meldden de afbouw in hun koppen, en De Stentor zette in de kop dat het onderzoek nog loopt. B woog terecht dat de combinatie '22.000' en 'ruim 40 uur' los gelezen een groter beeld geeft, maar dat verandert het beeld van de berichtgeving als geheel niet wezenlijk; bij twijfel kies ik het minder zware oordeel."
+}

@@ -1,0 +1,182 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep (online)",
+  "gevonden": true,
+  "kop": "Kamerleden ontevreden over 'kat-en-muisspel' op sociale media: 'Word er beetje chagrijnig van'",
+  "lead": "(parafrase van Bing RSS-description, 14-12 gezien) TikTok, Snapchat en Meta spraken in de Tweede Kamer over manieren om kinderen beter te beschermen tegen schadelijke content.",
+  "datum": "2026-12-09 05:49 GMT",
+  "url": "https://nos.nl/artikel/2643039-kamerleden-ontevreden-over-kat-en-muisspel-op-sociale-media-word-er-beetje-chagrijnig-van",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen); buiten periode 10-14 dec (enige gevonden verslag van het gesprek zelf); kop en description bevestigd via Bing News RSS 14-12"
+ },
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep (video)",
+  "gevonden": true,
+  "kop": "Jonna en Francesca maken zich zorgen over vape-dealers op Snapchat",
+  "lead": "(dossier citeert:) 'nieuw onderzoek van het LUMC': het is 'nog altijd makkelijk (...) voor jongeren om nicotineproducten op Snapchat te kopen'",
+  "datum": "2026-12-09 14:50 (aangepast 21:38)",
+  "url": "https://nos.nl/l/2643103",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; nu.nl RSS: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; rtl.nl: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; telegraaf.nl/rss: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; ad.nl RSS: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; volkskrant.nl RSS: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; nrc.nl/rss: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "run 4: WebSearch op 'Snapchat TikTok Meta Kamer rondetafelgesprek kinderen 9 december', op citaten ('kat-en-muisspel', Rajkowski 'chagrijnig'), op 'Meta Haveman ... lappendeken' en op het LUMC-onderzoek: alleen Tweede Kamer-documenten, NOS en oudere berichten; run 3 (dossier): zes gerichte zoekpogingen incl. op NU.nl, Telegraaf, RTL en AD zonder resultaat; trouw.nl RSS: WebFetch van RSS/site geblokkeerd (SITE_BLOCKED); curl via proxy geweigerd (403); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "fd.nl via proxy geweigerd; WebSearch zonder treffer; aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "ANP",
+  "soort": "persbureau",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "geen ANP-bericht over het rondetafelgesprek van 9 december gevonden (WebSearch, ook via welingelichtekringen); wel oudere ANP-berichten over eerdere sessies (zie context-items); aanvulronde 14-12: Bing News RSS (5 zoekvarianten, cc=nl: 'Kamerleden Snapchat TikTok Meta kinderen', 'Tweede Kamer rondetafelgesprek sociale media algoritmes kinderen', 'Snapchat Meta TikTok Tweede Kamer rondetafel', 'Rajkowski sociale media kinderen', 'Snapchat dealers jongeren LUMC nicotine') gaf voor 8-14 dec alleen NOS, actueel365.nl en Nederlands Dagblad (8-12, vooraankondiging) – geen item van dit medium"
+ },
+ {
+  "medium": "Nederlands Dagblad",
+  "soort": "krant (christelijk)",
+  "gevonden": false,
+  "kop": "Pro wil verslavende algoritmen verbieden. 'We moeten niet schromen om voorop te willen lopen'",
+  "lead": "",
+  "datum": "onbekend",
+  "url": "https://www.nd.nl/nieuws/politiek/1337302/pro-wil-verslavende-algoritmen-verbieden-we-moeten-niet-schro",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen); alleen kop bekend, site blokkeert via robots.txt; onduidelijk of het over 9 december gaat"
+ },
+ {
+  "medium": "Spreekbuis.nl",
+  "soort": "vakmedium jeugd en media",
+  "gevonden": true,
+  "kop": "Tweede Kamer verdiept zich in bescherming kinderen op sociale media",
+  "lead": "(dossier: vooraankondiging zonder citaten of cijfers; noemt Meta, Snap, Google, TikTok, UNICEF en Trimbos en het debat van 16 december met Aerdts)",
+  "datum": "2026-12-08 (vóór periode)",
+  "url": "https://www.spreekbuis.nl/tweede-kamer-verdiept-zich-in-bescherming-kinderen-op-sociale-media/",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "Tweede Kamer (Kamernieuws)",
+  "soort": "primaire bron (geen medium)",
+  "gevonden": true,
+  "kop": "Hoe kunnen kinderen op sociale media worden beschermd?",
+  "lead": "(niet gelezen)",
+  "datum": "2026-12-08",
+  "url": "https://www.tweedekamer.nl/nieuws/kamernieuws/hoe-kunnen-kinderen-op-sociale-media-worden-beschermd",
+  "route": "uit stories.json; ook in WebSearch run 4"
+ },
+ {
+  "medium": "ANP (via ZeelandNet)",
+  "soort": "persbureau (context, onderwerp)",
+  "gevonden": true,
+  "kop": "Zorgen bij kabinet over grondrechten bij Europese internetregels",
+  "lead": "(dossier citeert Aerdts:) 'We willen kinderen beschermen, zonder hun grondrechten onnodig te beperken.'",
+  "datum": "2026-10-30 (buiten periode, context)",
+  "url": "https://www.zeelandnet.nl/nieuws/zorgen-bij-kabinet-over-grondrechten-bij-europese-internetregels",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "Pointer (KRO-NCRV)",
+  "soort": "onderzoeksjournalistiek omroep (context)",
+  "gevonden": true,
+  "kop": "CDA geschokt door onderzoek Pointer naar Snapchatdealers: 'Als platforms verantwoordelijkheid niet nemen, moet overheid ingrijpen'",
+  "lead": "(niet opnieuw gelezen)",
+  "datum": "2026-06-15 (buiten periode, context)",
+  "url": "https://pointer.kro-ncrv.nl/cda-geschokt-onderzoek-pointer-snapchatdealers-platforms-verantwoordelijkheid-nemen-overheid-ingrijpen",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "Binnenlands Bestuur",
+  "soort": "vakblad openbaar bestuur (context)",
+  "gevonden": true,
+  "kop": "Twee werelden aan één rondetafel in politiek Den Haag",
+  "lead": "(dossier: over eerdere sessie maart 2026 met dezelfde lobbyisten)",
+  "datum": "2026-03-05 (buiten periode, context)",
+  "url": "https://www.binnenlandsbestuur.nl/digitaal/twee-werelden-aan-een-rondetafel-in-den-haag",
+  "route": "overgenomen uit dossier_10 (niet opnieuw gelezen); ook in WebSearch run 4"
+ },
+ {
+  "medium": "ANP (via Welingelichte Kringen)",
+  "soort": "persbureau (context)",
+  "gevonden": true,
+  "kop": "Kamer niet gerustgesteld na uitleg sociale media over algoritmes",
+  "lead": "(niet gelezen)",
+  "datum": "2026-03-04 (buiten periode, context)",
+  "url": "https://www.welingelichtekringen.nl/samenleving/kamer-niet-gerustgesteld-na-uitleg-sociale-media-over-algoritmes",
+  "route": "uit stories.json / dossier_10"
+ }
+]

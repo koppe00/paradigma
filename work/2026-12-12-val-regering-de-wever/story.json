@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-12-val-regering-de-wever",
+ "regio": "Internationaal",
+ "titel": "Belgische regering-De Wever gevallen over begroting; koning aanvaardt ontslag, verkiezingen waarschijnlijk",
+ "gangbare_framing": "Het wordt gebracht als het definitieve einde van de Arizona-coalitie na weken begrotingscrisis: na een mislukte laatste onderhandelingsronde aanvaardde koning Filip op zaterdag 12 december het ontslag van premier Bart De Wever (N-VA), die al op 2 november zijn ontslag had aangeboden. De kern is de onenigheid over ruim 10 miljard euro besparingen om aan de Europese begrotingsregels te voldoen: Vooruit wilde hogere belastingen voor vermogenden, MR wees het laatste voorstel ook af. De Wever zegt dat 'politieke wil' ontbrak voor een evenwichtig compromis. Media (VRT via NOS) lezen in het paleiscommuniqué dat nieuwe verkiezingen waarschijnlijk zijn; internationale media als Al Jazeera spreken van een 'collapse' en noemen de vakbondsprotesten tegen bezuinigingen op zorg en btw-verhoging.",
+ "kernclaims": [
+  "Koning Filip aanvaardde op 12 december 2026 het ontslag van premier De Wever; de regering is in lopende zaken (NOS, Al Jazeera).",
+  "De Wever bood op 2 november al zijn ontslag aan; de koning hield dat aan en gaf meerdere keren uitstel (NOS; Al Jazeera noemt een deadline van 31 december).",
+  "Er moet minstens 10 miljard euro worden bespaard (tot 2029) om aan EU-begrotingsregels te voldoen; tekort boven 5% bbp; België zit sinds juli 2024 in een buitensporigtekortprocedure (NOS, Al Jazeera, Latin Times).",
+  "De vijfpartijencoalitie: N-VA, MR, Les Engagés, CD&V, Vooruit; Vooruit eiste hogere belastingen op vermogenden, MR wees het laatste voorstel ook af (NOS, Latin Times).",
+  "De Wever (videoboodschap): 'politieke wil' ontbrak voor een redelijk, evenwichtig compromis; diepe crises zijn vaak een kantelpunt (NOS).",
+  "VRT-journalist Ivan De Vadder: het paleiscommuniqué wijst op het einde van de regering en waarschijnlijk nieuwe verkiezingen (NOS) — formeel zijn er (nog) geen verkiezingen uitgeschreven.",
+  "Overwogen maatregelen waren o.a. bezuinigingen op gezondheidszorg en een btw-verhoging; er waren nationale stakingen en grote protesten (Al Jazeera)."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+   "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Belgische premier De Wever gaat weer ontslag aanbieden aan koning",
+   "url": "https://nos.nl/artikel/2643470-belgische-premier-de-wever-gaat-weer-ontslag-aanbieden-aan-koning",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "Al Jazeera",
+   "titel": "Belgian government collapses as king accepts prime minister's resignation",
+   "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "ABC News (Australië)",
+   "titel": "Belgian prime minister Bart De Wever resigns after failing to break budget deadlock",
+   "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+   "datum": "2026-12-13"
+  },
+  {
+   "medium": "VRT NWS (context)",
+   "titel": "Prime Minister De Wever offers resignation to King Filip",
+   "url": "https://www.vrt.be/vrtnws/en/2026/11/02/prime-minister-de-wever-offers-resignation-to-king-filip/",
+   "datum": "2026-11-02"
+  },
+  {
+   "medium": "Latin Times (context)",
+   "titel": "Belgium: De Wever resigns amid coalition budget deadlock",
+   "url": "https://www.latintimes.com/belgium-de-wever-resigns-coalition-budget-deadlock-600898",
+   "datum": "2026-11-04"
+  }
+ ],
+ "genoemde_actoren": [
+  "Bart De Wever (premier, N-VA)",
+  "Koning Filip / Koninklijk Paleis (communiqué)",
+  "Ivan De Vadder (VRT)",
+  "Vooruit en MR (als partijen)",
+  "Vakbonden (als groep)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Vooruit-voorzitter en MR-voorzitter zelf met hun lezing van het mislukken.",
+  "Franstalige partijen en oppositie (PS, Vlaams Belang, PVDA) over verkiezingen en een alternatieve meerderheid.",
+  "Europese Commissie over gevolgen voor de buitensporigtekortprocedure.",
+  "Economen/Planbureau over de begrotingsruimte en de gevolgen van een regering in lopende zaken.",
+  "Gevolgen voor Nederland (grensarbeiders, Benelux-samenwerking) komen niet aan bod."
+ ]
+}

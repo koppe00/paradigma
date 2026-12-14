@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-11-luchtaanval-saada",
+ "oordeel": "Overdreven gebracht",
+ "oordeel_uitleg": "Persbureaus zetten 'volgens de Houthi's' netjes in de kop, maar de NOS bracht 'Zeker 55 doden bij Saudische luchtaanval' als vaststaand feit, terwijl het dodental en de dader alleen van de Houthi's komen.",
+ "claims": [
+  {
+   "claim": "Een luchtaanval verwoestte op vrijdag 11 december een gevangenis of detentiecentrum in Saada, Noord-Jemen.",
+   "media": [
+    "NOS",
+    "NRC",
+    "Reuters",
+    "AFP",
+    "AP",
+    "Times of Israel",
+    "Belga (via MSN België)"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Reuters verifieerde de locatie met satellietbeelden: op 12 december is schade zichtbaar die op 10 december ontbrak. Beelden van Al-Masirah tonen een deels ingestort gebouw. AP, AFP, Reuters en ACJ noemen vrijdag 11 december.",
+   "bronnen": [
+    {
+     "titel": "Reuters via The Spokesman-Review (12-12)",
+     "url": "https://www.spokesman.com/stories/2026/dec/12/dozens-killed-in-saudi-strike-on-detention-facilit/"
+    },
+    {
+     "titel": "The New Arab (AFP, 12-12)",
+     "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen"
+    }
+   ]
+  },
+  {
+   "claim": "Bij de aanval vielen zeker 55 doden en 27 gewonden; later opgelopen tot 57 doden.",
+   "media": [
+    "NOS",
+    "NRC",
+    "Reuters",
+    "AFP",
+    "AP",
+    "Times of Israel",
+    "Belga (via MSN België)",
+    "Al-Monitor"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Alle cijfers komen van Houthi-bronnen (Saba, ministerie van Volksgezondheid), een strijdende partij. Reuters en AP konden ze niet onafhankelijk verifiëren, en er is geen VN-, ICRC- of NGO-telling en er zijn geen namen. De telling liep op van 28 of 32 via 41 en 55 naar 57. Bij een eerdere gevangenisaanval (Al-Hazm, september) week de Houthi-telling af van het aantal geborgen lichamen. Persbureaus en NRC (in de tekst) schrijven het cijfer toe; de NOS-kop brengt 'zeker 55' zonder bron.",
+   "bronnen": [
+    {
+     "titel": "AP via NV Daily (13-12): death toll climbs to 57",
+     "url": "https://www.nvdaily.com/associated_press_national/death-toll-from-strike-on-houthi-run-prison-climbs-to-57-and-more-mideast-news/article_e3b79cf3-a463-5df6-9707-026725647f9c.html"
+    },
+    {
+     "titel": "Reuters via The Spokesman-Review (12-12)",
+     "url": "https://www.spokesman.com/stories/2026/dec/12/dozens-killed-in-saudi-strike-on-detention-facilit/"
+    },
+    {
+     "titel": "SOFX (10-9-2026): gevangenis Al-Hazm",
+     "url": "https://www.sofx.com/houthis-blame-saudi-f-15sa-for-yemen-prison-strike-that-killed-23/"
+    }
+   ]
+  },
+  {
+   "claim": "Het was een Saudische luchtaanval.",
+   "media": [
+    "NOS",
+    "Reuters",
+    "Times of Israel",
+    "Al-Monitor",
+    "Belga (via MSN België)"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Alleen de Houthi's schrijven de aanval toe aan Saudi-Arabië; Riyad bevestigt noch ontkent. Sinds de zomer voert ook de Jemenitische regering eigen luchtaanvallen uit, en Saudi-gezinde media schreven de aanvallen van 11 december toe aan de 'Yemeni Air Force'. Een Saudische, Jemenitische of gezamenlijke operatie is dus niet vast te stellen. Reuters en Belga schrijven de toeschrijving toe; de NOS-kop brengt haar als feit.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera (5-9-2026): Yemen government launches own air attacks",
+     "url": "https://aljazeera.com/news/2026/9/5/yemen-government-launches-own-air-attacks-on-houthis-what-that-means"
+    },
+    {
+     "titel": "Sabq (11-12): Yemeni Air Force intensifies strikes",
+     "url": "https://sabq.org/en/article/yemeni-air-force-intensifies-strikes-on-houthis-killing-215-leaders-and-fighters"
+    }
+   ]
+  },
+  {
+   "claim": "Het zou een van de dodelijkste aanvallen sinds het begin van de oorlog in Jemen zijn.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "overdreven",
+   "toelichting": "Reuters beperkt 'one of the deadliest attacks' tot de periode sinds het conflict deze zomer weer oplaaide. De NOS rekt dat op tot de hele oorlog. Op dezelfde gevangenis vielen in januari 2022 ongeveer 87 tot 91 doden en in april 2025 volgens Houthi-opgave 68. De NOS formuleert het wel voorwaardelijk ('zou').",
+   "bronnen": [
+    {
+     "titel": "NOS (12-12)",
+     "url": "https://nos.nl/artikel/2643550-zeker-55-doden-bij-saudische-luchtaanval-op-gevangenis-in-jemen"
+    },
+    {
+     "titel": "Reuters via The Spokesman-Review (12-12)",
+     "url": "https://www.spokesman.com/stories/2026/dec/12/dozens-killed-in-saudi-strike-on-detention-facilit/"
+    },
+    {
+     "titel": "Wikipedia: 2022 Saada prison airstrike",
+     "url": "https://en.wikipedia.org/wiki/2022_Saada_prison_airstrike"
+    }
+   ]
+  },
+  {
+   "claim": "Saudi-Arabië heeft (nog) niet gereageerd.",
+   "media": [
+    "Reuters",
+    "AP",
+    "Times of Israel",
+    "SBS News (Korea)"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Reuters, AP en SBS melden geen Saudische reactie; ook op 14 december is er geen gevonden. Dat wijkt af van het eigen patroon van de coalitie: bij de Saada-aanval van 2022 en bij de claim over de universiteit van Sanaa (11 december) ontkende zij snel en expliciet. Wat het zwijgen betekent, is speculatief.",
+   "bronnen": [
+    {
+     "titel": "SBS News (14-12)",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008890933"
+    },
+    {
+     "titel": "Sabq (11-12): coalitie ontkent aanval op universiteit",
+     "url": "https://sabq.org/en/article/coalition-terrorist-houthi-militias-claims-of-coalition-strike-on-educational"
+    },
+    {
+     "titel": "Khaleej Times/WAM (22-01-2022)",
+     "url": "https://www.khaleejtimes.com/world/gulf/houthi-allegations-of-coalition-targeting-a-detention-centre-incorrect-al-maliki-says"
+    }
+   ]
+  },
+  {
+   "claim": "Het geweld laaide afgelopen zomer weer op, mede als gevolg van het conflict tussen de VS en Iran.",
+   "media": [
+    "NOS",
+    "Reuters",
+    "AFP"
+   ],
+   "oordeel": "mist context",
+   "toelichting": "Dat de oorlog deze zomer weer oplaaide, is aannemelijk: volgens Al Jazeera viel het bestand in juli uiteen, Security Council Report spreekt van een hervatting in september. Het frame 'uitloper van VS-Iran' is mediaduiding. De directe aanleiding is het uiteenvallen van het Houthi-Saudi-bestand, en volgens Al Jazeera houden de VS zich militair afzijdig, al leveren ze wel wapens.",
+   "bronnen": [
+    {
+     "titel": "Security Council Report (december 2026)",
+     "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/yemen-93.php"
+    },
+    {
+     "titel": "Al Jazeera (23-9-2026): UK support Saudi Arabia",
+     "url": "https://www.aljazeera.com/news/2026/9/23/how-much-is-uk-supporting-saudi-arabia-in-its-war-with-iran-backed-houthis"
+    }
+   ]
+  },
+  {
+   "claim": "Eerder die week raakte een Houthi-aanval de Kingdom Tower in Riyad, met 13 gewonden.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Het cijfer komt van de Saudische civiele bescherming en wordt door Al Jazeera bevestigd: op woensdag 9 december raakte een aanval het gebouw en vielen 13 gewonden.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera (9-12)",
+     "url": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Houthi's (Saba, ministerie van Volksgezondheid, al-Mortada)",
+   "belang": "Saudische aanvallen neerzetten als bloedbad onder burgers, ter rechtvaardiging van eigen vergelding",
+   "argument": "Een bekende, niet-geheime gevangenis met tientallen gevangenen werd door Saudi-Arabië gebombardeerd",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Saudisch-geleide coalitie (al-Maliki), Saudi-gezinde media",
+   "belang": "Militair voordeel zonder juridische verantwoording; de Houthi's als terroristische groep neerzetten",
+   "argument": "Aanvallen richten zich op raket- en dronecapaciteit en zijn in lijn met het oorlogsrecht; de aanvallen van 11 december worden toegeschreven aan de Jemenitische luchtmacht",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "American Center for Justice (ACJ)",
+   "belang": "Houthi-kritische mensenrechtenorganisatie",
+   "argument": "Er zaten ongeveer 80 vooral politieke gevangenen; na de aanval arresteerden de Houthi's familieleden; ACJ vraagt een onafhankelijk onderzoek",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "Critici van wapenleveranties (senator Markey e.a.)",
+   "belang": "Een eind aan de Amerikaanse wapenverkoop aan Saudi-Arabië",
+   "argument": "Wapenleveranties voeden de proxyoorlog in Jemen en mensenrechtenschendingen; mogelijke medeplichtigheid onder het oorlogsrecht",
+   "onderbouwing": "aannemelijk"
+  }
+ ],
+ "open_vragen": [
+  "Wie voerde de aanval uit: de Saudische luchtmacht, de Jemenitische regeringsluchtmacht of beide samen?",
+  "Hoeveel gedetineerden zaten er, wie waren het, en vielen zij onder de VN-ruilafspraak van mei 2026?",
+  "Bevestigen het ICRC of de VN het dodental?",
+  "Wat was het beoogde doelwit, en was er een militair object bij de faciliteit?",
+  "Zijn er Westerse wapens of steun (bijtanking) gebruikt?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NRC",
+  "Reuters",
+  "AFP",
+  "AP",
+  "Times of Israel",
+  "SBS News (Korea)",
+  "Al-Monitor",
+  "Belga"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Reuters",
+   "waarom": "Zette de Houthi-bron in de kop, verifieerde de locatie met satellietbeelden en meldde dat het dodental niet te verifiëren is."
+  },
+  {
+   "medium": "AFP",
+   "waarom": "Kop 'Houthis say 55 killed' maakt meteen duidelijk dat het om een claim van één partij gaat."
+  },
+  {
+   "medium": "AP",
+   "waarom": "Volgde het oplopende dodental (van 32 naar 57) met de vermelding dat het niet onafhankelijk te verifiëren was en dat Riyad niet reageerde."
+  },
+  {
+   "medium": "Belga",
+   "waarom": "Zette 'Houthi's:' in de kop en schreef de aanval in de lead toe aan Saudi-Arabië als toeschrijving, niet als feit."
+  }
+ ],
+ "toetsing": {
+  "a": "Overdreven gebracht",
+  "b": "Overdreven gebracht",
+  "eind": "Overdreven gebracht"
+ },
+ "motivering": ""
+}

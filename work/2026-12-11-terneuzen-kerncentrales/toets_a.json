@@ -1,0 +1,99 @@
+{
+  "id": 1,
+  "oordeel": "Overdreven gebracht",
+  "oordeel_uitleg": "De NOS opende met een 'definitieve' keuze voor twee centrales, en Hart van Nederland en DutchNews kopten dat het kabinet twee centrales 'bevestigt'. Formeel is Terneuzen een voorkeurslocatie: het juridische besluit volgt pas in 2027 en het kan ook één centrale worden.",
+  "claims": [
+    {
+      "claim": "Het kabinet kiest definitief voor Terneuzen als locatie voor de eerste twee grote nieuwe kerncentrales; twee centrales zijn bevestigd.",
+      "media": ["NOS", "Hart van Nederland", "DutchNews.nl", "Xinhua"],
+      "oordeel": "overdreven",
+      "toelichting": "Het persbericht zegt dat het kabinet 'verder gaat met' Terneuzen, met de Paulinapolder én de Mosselbank als deelgebieden. Het formele besluit volgt met de ontwerp-voorkeursbeslissing in de tweede helft van 2027. Het kabinet overweegt uitdrukkelijk één centrale in plaats van twee als de netaansluiting te beperkt of te duur blijkt; daarover valt in 2027 een besluit. Hart van Nederland zelf spreekt in de lead van een 'voorkeurslocatie' en in de tekst van een 'voorlopige keuze'. De richting klopt dus, maar 'definitief' en 'bevestigt twee' geven meer zekerheid dan de bronnen.",
+      "bronnen": [
+        {"titel": "Rijksoverheid: Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales (11-12-2026)", "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales"},
+        {"titel": "Hart van Nederland: Kabinet bevestigt twee nieuwe kerncentrales in Terneuzen", "url": "https://www.hartvannederland.nl/politiek/beleid/artikelen/terneuzen-kabinet-bevestigt-als-voorkeurslocatie-voor-nieuwe-kerncentrale"}
+      ]
+    },
+    {
+      "claim": "Of er in Terneuzen één of twee kerncentrales komen, is nog onduidelijk.",
+      "media": ["NRC", "Binnenlands Bestuur"],
+      "oordeel": "klopt",
+      "toelichting": "Het persbericht van de Rijksoverheid noemt de mogelijkheid van één centrale als netgebruik of industriële vraag tekortschiet of te duur wordt, met een besluit in 2027. Volgens Binnenlands Bestuur, dat uit de Kamerbrief citeert, volgt vóór 1 april een update over de netinpassing.",
+      "bronnen": [
+        {"titel": "Rijksoverheid: Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales", "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales"},
+        {"titel": "Binnenlands Bestuur: Twee kerncentrales in Terneuzen? Dat wordt nog moeilijk en kostbaar", "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/twee-kerncentrales-in-terneuzen-dat-wordt-nog-moeilijk"}
+      ]
+    },
+    {
+      "claim": "De Eemshaven valt 'voor nu' af; kernenergie in Groningen is niet definitief uitgesloten.",
+      "media": ["BNNVARA Vroege Vogels", "RTV Noord", "WNL", "NL Times", "ANP (via Welingelichte Kringen)"],
+      "oordeel": "klopt",
+      "toelichting": "Volgens het persbericht vallen beide Eemshaven-locaties 'voorlopig' af en wordt het voorkeursrecht daar ingetrokken. Jetten en De Bat houden de deur open. De ANP-kop 'geen kerncentrale komt in Eemshaven' is stelliger, maar geeft de reactie van de opgeluchte Groningse overheden weer.",
+      "bronnen": [
+        {"titel": "Rijksoverheid: Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales", "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales"},
+        {"titel": "NL Times: Terneuzen residents plan lawsuit to block new nuclear plants; Groningen still an option", "url": "https://nltimes.nl/2026/12/11/terneuzen-residents-plan-lawsuit-block-new-nuclear-plants-groningen-still-option"}
+      ]
+    },
+    {
+      "claim": "Netbeheerder TenneT vond Groningen de beste plek; Terneuzen is een dure keuze die miljardeninvesteringen in het net vraagt, waarover nog niet is besloten.",
+      "media": ["Trouw", "Het Financieele Dagblad", "NOS", "DutchNews.nl", "Binnenlands Bestuur"],
+      "oordeel": "mist context",
+      "toelichting": "Dit klopt. De Kamerbrief van juni noemt de Eemshaven 'ruimtelijk en systeemtechnisch' te verkiezen, en TenneT adviseerde de Eemshaven of SMR's. Wel zijn de kosten groter dan 'miljarden' doet vermoeden. TenneT rekent zonder extra maatregelen op ongeveer €500 mln redispatchkosten per jaar, en op €0,7 tot 1,3 mld per jaar als de Zeeuwse vraag niet groeit. Een structurele netoplossing kost volgens TenneT 'tientallen miljarden' en is niet vóór 2045 klaar. Trouw, FD en Binnenlands Bestuur geven het kostenaspect al in de kop weer.",
+      "bronnen": [
+        {"titel": "TenneT, Aanvullende analyse 2 nieuwbouw kerncentrales (juni 2026)", "url": "https://www.rvo.nl/sites/default/files/2026-06/Tennet-Aanvullende-analyse-TenneT-2-Nieuwbouw-Kerncentrales.pdf"},
+        {"titel": "Kamerbrief 19-06-2026, Kamerstuk 32 645 nr. 178", "url": "https://zoek.officielebekendmakingen.nl/kst-32645-178.pdf"}
+      ]
+    },
+    {
+      "claim": "De staat kocht onlangs 70 procent van kerncentrale Borssele om die na 2033 open te houden.",
+      "media": ["NOS", "DutchNews.nl"],
+      "oordeel": "mist context",
+      "toelichting": "De koop is in september 2026 gesloten onder voorwaarden. De aandelenoverdracht werd 'rond 1 december 2026' verwacht, maar een bevestiging dat die heeft plaatsgevonden staat niet in het dossier. De regering schrijft zelf dat de aankoop niet beslist over openblijven na 2033. Daarvoor zijn nog een vergunning (aanvraag rond de zomer van 2027) en een investeringsbesluit nodig.",
+      "bronnen": [
+        {"titel": "Brief regering aan de Eerste Kamer over Borssele (23-09-2026)", "url": "https://www.eerstekamer.nl/behandeling/20260923/brief_regering/document3/f=/vn1jmzi42uzd.pdf"}
+      ]
+    },
+    {
+      "claim": "Omwonenden kondigen juridische stappen aan; 92 procent van Biervliet is tegen een centrale op deze locatie.",
+      "media": ["ANP (via Nieuws.nl)", "RTL Nieuws", "NL Times", "Hart van Nederland"],
+      "oordeel": "niet te controleren",
+      "toelichting": "Dat bewoners juridische stappen aankondigen, is gedocumenteerd (dorpsraad en bewonerscollectief). Of zij kans van slagen hebben, is speculatief: procederen kan pas tegen de voorkeursbeslissing of het projectbesluit. De 92 procent komt uit een eigen, onofficiële peiling van de dorpsraad, met onbekende methode en onbekend aantal respondenten. Alleen Hart van Nederland vermeldt dat, en ook dat de mening over kernenergie in het algemeen ongeveer 50/50 verdeeld is.",
+      "bronnen": [
+        {"titel": "Hart van Nederland: Kabinet bevestigt twee nieuwe kerncentrales in Terneuzen", "url": "https://www.hartvannederland.nl/politiek/beleid/artikelen/terneuzen-kabinet-bevestigt-als-voorkeurslocatie-voor-nieuwe-kerncentrale"},
+        {"titel": "NL Times: Terneuzen residents plan lawsuit", "url": "https://nltimes.nl/2026/12/11/terneuzen-residents-plan-lawsuit-block-new-nuclear-plants-groningen-still-option"}
+      ]
+    },
+    {
+      "claim": "Kritiek op het besluit richt zich op de natuur: de kerncentrales zetten de Zeeuwse natuur onder nog grotere druk.",
+      "media": ["Trouw"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Het gaat om een toegeschreven standpunt van onder meer de Zeeuwse Milieufederatie. De publiekssamenvatting van de eigen concept-plan-MER van de overheid onderschrijft de zorg: koelwater in Natura 2000-gebied, een open kanaal 'zeer negatief' en meer stikstof dan bij de Eemshaven. Dat het ecosysteem 'ernstig' wordt geschaad, is niet gekwantificeerd.",
+      "bronnen": [
+        {"titel": "Publiekssamenvatting concept-plan-MER nieuwbouw kerncentrales", "url": "https://www.rvo.nl/sites/default/files/2026-06/Publiekssamenvatting-concept-plan-MER-Nieuwbouw-Kerncentrales.pdf"},
+        {"titel": "BNNVARA Vroege Vogels: Milieufederatie bezorgd over gevolgen kerncentrales voor Zeeland", "url": "https://www.bnnvara.nl/vroegevogels/artikelen/milieufederatie-bezorgd-over-gevolgen-kerncentrales-voor-zeeland"}
+      ]
+    }
+  ],
+  "andere_kant": [
+    {"wie": "TenneT (netbeheerder, staatsbedrijf)", "belang": "Kostenbeheersing en minder netcongestie", "argument": "De Eemshaven of verspreide SMR's vragen geen extra netinvestering. Terneuzen kost €0,5 tot 1,3 mld redispatch per jaar of structureel tientallen miljarden.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "PwC Denktank Energietransitie (02-12-2026)", "belang": "Adviesbureau; opdrachtgever niet genoemd", "argument": "De maatschappelijke kosten-batenanalyse van kernenergie is 'nog onvoldoende robuust' om te concluderen dat kernenergie noodzakelijk en kosteneffectief is.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "WISE (Gerard Brinkman)", "belang": "Antikernenergie-organisatie, missie en fondsenwerving", "argument": "Een 'dure vergissing': €20 tot 30 mld bouwkosten zonder rente, buitenlandse kostenoverschrijdingen en meerkosten voor het net tot €1,3 mld per jaar.", "onderbouwing": "aannemelijk"},
+    {"wie": "Zeeuwse Milieufederatie", "belang": "Natuurbehoud", "argument": "Het koelwater schaadt de Westerschelde (Natura 2000). Het Rijk kiest zonder te toetsen of Zeeland dit aankan.", "onderbouwing": "aannemelijk"},
+    {"wie": "Bewoners Biervliet (dorpsraad, Terneuzen tot de Kern)", "belang": "Woonomgeving, grond en woningwaarde", "argument": "Draagvlak ontbreekt, de locatie is de duurste en Zeeland heeft de stroom niet nodig. Zij kondigen juridische stappen aan.", "onderbouwing": "aannemelijk"},
+    {"wie": "Voorstanders van kernenergie (Wynia's Week, Statenlid Boone BBB)", "belang": "Snelle bouw van kerncentrales", "argument": "Het kabinet ontziet Groningen politiek in plaats van inhoudelijk te wegen; Terneuzen is 'te gek voor woorden'.", "onderbouwing": "speculatief"}
+  ],
+  "open_vragen": [
+    "Wat staat er precies in de Kamerbrief van 11 december over het criterium voor één of twee centrales en over de kosten?",
+    "Is de overdracht van de Borssele-aandelen rond 1 december doorgegaan?",
+    "Hoe reageert België of Vlaanderen officieel op de keuze voor een locatie vlak bij de grens?",
+    "Hoe hard is het 'zeer negatieve' effect van koelwater op de Westerschelde, en is het te mitigeren?",
+    "Wat kosten de centrales zelf? Het kabinet schatte in 2025 €20 tot 30 mld, maar noemt nu geen bedrag."
+  ],
+  "getoetste_media": ["NOS", "RTL Nieuws", "de Volkskrant", "NRC", "Trouw", "Het Financieele Dagblad", "ANP", "Hart van Nederland", "Reformatorisch Dagblad", "BNNVARA Vroege Vogels", "WNL", "Binnenlands Bestuur", "Omroep Zeeland", "RTV Noord", "DutchNews.nl", "NL Times", "World Nuclear News", "Xinhua", "VRT", "De Tijd", "Belga"],
+  "goed_gebracht": [
+    {"medium": "NRC", "waarom": "Noemde Terneuzen een voorkeurslocatie en zette in de kop dat nog onduidelijk is of er één of twee centrales komen."},
+    {"medium": "RTL Nieuws", "waarom": "Sprak van een 'beoogde locatie' en een 'voorlopig besluit'."},
+    {"medium": "Trouw", "waarom": "Zette in de kop dat de netbeheerder Groningen de beste plek vond, wat de kern van de afweging is."},
+    {"medium": "Binnenlands Bestuur", "waarom": "Bracht dat het 'één of twee' centrales kunnen worden en dat de inpassing moeilijk en kostbaar wordt."},
+    {"medium": "World Nuclear News", "waarom": "Sprak van een voorkeurslocatie voor 'mogelijk twee' centrales."}
+  ]
+}

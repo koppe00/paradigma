@@ -1,0 +1,232 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+  "lead": "(niet opnieuw gelezen; dossier: verkiezingen afgeleid uit paleiscommuniqué via VRT-analist Ivan De Vadder; minstens 10 miljard euro besparen)",
+  "datum": "2026-12-12",
+  "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Belgische premier De Wever gaat weer ontslag aanbieden aan koning",
+  "lead": "(niet gelezen)",
+  "datum": "2026-12-12",
+  "url": "https://nos.nl/artikel/2643470-belgische-premier-de-wever-gaat-weer-ontslag-aanbieden-aan-koning",
+  "route": "overgenomen uit stories.json"
+ },
+ {
+  "medium": "NPO Radio 1",
+  "soort": "publieke radio (Goed Ingelichte Kring)",
+  "gevonden": true,
+  "kop": "Belgische regering gevallen: 'Dit kan echt wel naar een potentieel einde van het land gaan'",
+  "lead": "(niet opnieuw gelezen; dossier: journalist Wouter Verschelden over tekort >5%, alleen PVDA en VB winnen in peilingen)",
+  "datum": "2026-12-12/13",
+  "url": "https://www.nporadio1.nl/nieuws/buitenland/02650c56-c079-427e-a61d-266174530cd2/belgische-regering-gevallen-dit-kan-echt-wel-naar-een-potentieel-einde-van-het-land-gaan",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": true,
+  "kop": "Belgisch kabinet valt door begrotingsruzie, mogelijk nieuwe verkiezingen",
+  "lead": "(parafrase van Bing RSS-description, niet letterlijk) Koning Filip accepteerde zaterdagmiddag het ontslag van premier De Wever nadat een laatste begrotingsoverleg niets opleverde; de regering valt, nieuwe verkiezingen zijn mogelijk.",
+  "datum": "2026-12-12 07:03 GMT",
+  "url": "https://www.nu.nl/buitenland/6419650/belgisch-kabinet-valt-door-begrotingsruzie-mogelijk-nieuwe-verkiezingen.html",
+  "route": "Bing News RSS 'De Wever regering gevallen site:nu.nl', WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": true,
+  "kop": "Belgische regering valt: koning aanvaardt ontslag De Wever",
+  "lead": "(parafrase van Bing RSS-description) De Wever biedt opnieuw zijn ontslag aan bij de koning, meldt Belga na overleg met zijn vicepremiers; dat deed hij weken eerder ook al. Description loopt achter op de bijgewerkte kop; URL-slug: 'belgische-koning-neemt-ontslag-premier-de-wever-opnieuw-beraad'.",
+  "datum": "2026-12-12 03:17 GMT",
+  "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5670254/belgische-koning-neemt-ontslag-premier-de-wever-opnieuw-beraad",
+  "route": "Bing News RSS 'De Wever regering gevallen site:rtl.nl', WebFetch 14-12; kop gezien, lead als parafrase. Tweede RTL-item (Boulevard): 'Koning Filip accepteert ontslag Belgische premier De Wever' (12-12 07:06 GMT, ANP-achtige tekst: koninklijk huis en VRT)"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "WebSearch/Newslocker eerder zonder treffer; aanvulronde 14-12: Bing News RSS 'De Wever regering gevallen site:telegraaf.nl' gaf geen items uit 10-14 dec"
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": true,
+  "kop": "Belgische regering valt na ontslag premier De Wever door koning: 'Mijn ontgoocheling is groot'",
+  "lead": "(parafrase van Bing RSS-description) Koning Filip aanvaardde het ontslag van premier De Wever (55, N-VA), waarmee de federale regering is gevallen.",
+  "datum": "2026-12-12 11:51 GMT",
+  "url": "https://www.ad.nl/buitenland/belgische-regering-valt-na-ontslag-premier-de-wever-door-koning-mijn-ontgoocheling-is-groot~a93f7026/",
+  "route": "Bing News RSS 'De Wever regering gevallen site:ad.nl', WebFetch 14-12; kop gezien, lead als parafrase (ANP-kopij, vgl. ANP via MSN)"
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": true,
+  "kop": "Belgische regering valt na mislukken onderhandelingen over bezuinigingen",
+  "lead": "(parafrase van Bing RSS-description) De regering-De Wever viel zaterdag nadat onderhandelingen over bezuinigingen vastliepen; de koning aanvaardde het ontslag.",
+  "datum": "2026-12-12 07:44 GMT",
+  "url": "https://www.volkskrant.nl/buitenland/belgische-regering-valt-na-mislukken-onderhandelingen-over-bezuinigingen~b41e5a24/",
+  "route": "Bing News RSS 'Belgische regering De Wever gevallen' (cc=nl), WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "Belgische regering gevallen na geklapte onderhandelingen, koning aanvaardt ontslag dat premier Bart De Wever aanbood nu wel",
+  "lead": "(parafrase van Bing RSS-description) Een maand eerder bood De Wever ook zijn ontslag aan, maar de koning weigerde; daarna moest hij opnieuw met de coalitie onderhandelen over een begrotingsakkoord.",
+  "datum": "2026-12-12 04:22 GMT",
+  "url": "https://www.nrc.nl/nieuws/2026/12/12/belgische-premier-bart-de-wever-dient-opnieuw-zijn-ontslag-in-bij-de-koning-a4943672",
+  "route": "Bing News RSS 'Belgische regering De Wever gevallen' (cc=nl), WebFetch 14-12; kop gezien (bijgewerkt t.o.v. URL-slug), lead als parafrase"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "Regering België gevallen na mislukt begrotingsoverleg",
+  "lead": "(parafrase van Bing RSS-description) De Wever (N-VA) bood het ontslag van zijn regering aan omdat de vijf coalitiepartijen het niet eens werden over de begroting; nieuwe verkiezingen lijken dichterbij.",
+  "datum": "2026-12-12 08:28 GMT",
+  "url": "https://www.trouw.nl/buitenland/regering-belgie-gevallen-na-mislukt-begrotingsoverleg~b804e600/",
+  "route": "Bing News RSS 'De Wever regering gevallen site:trouw.nl', WebFetch 14-12; kop gezien, lead als parafrase. Let op: Bing toont onder hetzelfde artikel-id (b804e600) ook de koppen 'Regering België gevallen na mislukt begrotingsoverleg. Hoe gaat het nu verder?', 'Regering België valt over begrotingsakkoord: 'Politieke wil ontbrak'' en 'Komen er in België nieuwe verkiezingen of wordt de regering 'gereanimeerd'?' (13-12; ook bij Het Parool) – waarschijnlijk één doorlopend bijgewerkt stuk"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": true,
+  "kop": "Val van regering-De Wever drijft België politiek niemandsland in: 'We zitten in heel dikke mist'",
+  "lead": "(parafrase van Bing RSS-description) Een begrotingsgat van 10 miljard euro veroorzaakte de val; dat vergroot de druk van financiële markten terwijl partijen verdeeld zijn tussen doorstart en verkiezingen.",
+  "datum": "2026-12-14 08:05 GMT",
+  "url": "https://fd.nl/politiek/1622429/val-van-regering-de-wever-drijft-belgie-politiek-niemandsland-in-we-zitten-in-heel-dikke-mist",
+  "route": "Bing News RSS 'Belgische regering De Wever gevallen' (cc=nl), WebFetch 14-12; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "ANP (via MSN)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Belgische regering valt na ontslag premier De Wever door koning",
+  "lead": "(parafrase van Bing RSS-description) De federale regering viel nadat koning Filip het ontslag van De Wever aanvaardde, volgens het koninklijk huis en de VRT.",
+  "datum": "2026-12-12 07:09 GMT",
+  "url": "https://www.msn.com/nl-nl/nieuws/other/belgische-regering-valt-na-ontslag-premier-de-wever-door-koning/ar-AA2jpAH0",
+  "route": "Bing News RSS 'Belgische regering De Wever gevallen' (cc=nl), WebFetch 14-12; bron 'ANP on MSN'; kop gezien, lead als parafrase"
+ },
+ {
+  "medium": "AP",
+  "soort": "persbureau (via The Irish News)",
+  "gevonden": true,
+  "kop": "Belgian prime minister once more tenders resignation – this time it is accepted",
+  "lead": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock, (...) [vervolg: verwijzing naar verklaring van het paleis]. Verderop: 'It was not immediately clear what will happen next, or whether it might be necessary to call a new election.'",
+  "datum": "2026-12-12 14:38 GMT",
+  "url": "https://www.irishnews.com/news/world/belgian-prime-minister-once-more-tenders-resignation-this-time-it-is-accepted-C7P6RINWA5JATAAREG57UDRLCM/",
+  "route": "WebSearch -> WebFetch"
+ },
+ {
+  "medium": "ABC News Australia (AP)",
+  "soort": "internationale publieke omroep met persbureaukopij",
+  "gevonden": true,
+  "kop": "Belgian prime minister Bart De Wever resigns after failing to break budget deadlock",
+  "lead": "(niet opnieuw gelezen; dossier: 10 miljard minder tekort tegen 2029, 'deadlock had lasted more than a year', geen woord over verkiezingen)",
+  "datum": "2026-12-13",
+  "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "AFP",
+  "soort": "persbureau (via La DH / La Libre, België)",
+  "gevonden": true,
+  "kop": "Chute du gouvernement belge, faute d'accord sur le budget",
+  "lead": "Le Premier ministre belge, Bart De Wever, a jeté l'éponge samedi après plusieurs mois de négociations budgétaires (...) [vervolg: ontslag aangeboden en door de koning aanvaard]",
+  "datum": "2026-12-12 15:57",
+  "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-belge-faute-daccord-sur-le-budget-AJYN36WY4ZA5NL7T46POKBLGT4/",
+  "route": "WebSearch -> WebFetch; byline AFP; zelfde depêche ook op lalibre.be"
+ },
+ {
+  "medium": "Euronews",
+  "soort": "pan-Europese omroep",
+  "gevonden": true,
+  "kop": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+  "lead": "(parafrase; volledige zin te lang voor citaat) De Wever 'resigned on Saturday after failing to break a budget deadlock', aangekondigd door het Koninklijk Paleis. Verderop: onduidelijk 'whether it might be necessary to call a new election'.",
+  "datum": "2026-12-12 15:56",
+  "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+  "route": "WebSearch -> WebFetch; auteur Emma De Ruiter, met AFP/AP"
+ },
+ {
+  "medium": "Al Jazeera",
+  "soort": "internationale omroep (Qatar)",
+  "gevonden": true,
+  "kop": "Belgian government collapses as king accepts prime minister's resignation",
+  "lead": "(niet opnieuw gelezen; dossier: framing 'collapse'; bezuinigingen op zorg, btw-verhoging en stakingen)",
+  "datum": "2026-12-12",
+  "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "ZDFheute",
+  "soort": "Duitse publieke omroep",
+  "gevonden": true,
+  "kop": "Belgien: Premier De Wever will offenbar Rücktritt einreichen",
+  "lead": "Nach gescheiterten Verhandlungen über einen Sparhaushalt hat Belgiens Premier seinen Rücktritt eingereicht (...) [vervolg: koning Philippe aanvaardde]. 'Ob es zu Neuwahlen kommt, ist unklar.'",
+  "datum": "2026-12-12 19:14",
+  "url": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
+  "route": "WebSearch -> WebFetch; kop is niet bijgewerkt t.o.v. teaser"
+ },
+ {
+  "medium": "La Libre Belgique",
+  "soort": "Belgische Franstalige kwaliteitskrant (regio)",
+  "gevonden": true,
+  "kop": "Coulisses : Un accord était pourtant possible cette nuit… (12-12); En démissionnant, Bart De Wever a inversé les rapports de force en sa faveur (13-12)",
+  "lead": "(niet opnieuw gelezen; dossier: Rousseau zei nee, De Wever II blijft open)",
+  "datum": "2026-12-12 en 2026-12-13",
+  "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/un-accord-etait-pourtant-possible-cette-nuit-mais-vooruit-la-rejete-NHRWOVKLMFB3VE2RBFP6AF6KOU/",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "La DH (Belga)",
+  "soort": "Belgische populaire krant (regio)",
+  "gevonden": true,
+  "kop": "'La démission de l'Arizona est une folie', 'La Belgique a besoin de stabilité'",
+  "lead": "(niet opnieuw gelezen; dossier: verschil 'iets minder dan één miljard euro'; 13-12: N-VA steunt geen ontbindingsmotie)",
+  "datum": "2026-12-12",
+  "url": "https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "BRUZZ",
+  "soort": "Brusselse regionale omroep/krant (regio, Nederlandstalig)",
+  "gevonden": true,
+  "kop": "Na val regering: Rousseau blaast warm en koud over doorstart regering-De Wever",
+  "lead": "(niet opnieuw gelezen)",
+  "datum": "2026-12-14",
+  "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "The Brussels Times",
+  "soort": "Engelstalig Belgisch nieuwsmedium (regio)",
+  "gevonden": true,
+  "kop": "'Very clear guarantees' needed to relaunch Belgian government, say Flemish socialists",
+  "lead": "(niet opnieuw gelezen)",
+  "datum": "2026-12-14",
+  "url": "https://www.brusselstimes.com/belgium/2449151/very-clear-guarantees-needed-to-relaunch-belgian-government-say-flemish-socialists-tbtb",
+  "route": "overgenomen uit dossier_7 (niet opnieuw gelezen)"
+ },
+ {
+  "medium": "VRT NWS",
+  "soort": "Vlaamse publieke omroep (regio)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "WebSearch 'De Standaard OR VRT NWS koning aanvaardt ontslag regering-De Wever' gaf alleen oudere VRT-liveblogs (2024/2025); VRT blokkeert robots (dossier_7). Alleen indirect via NOS (De Vadder)"
+ }
+]

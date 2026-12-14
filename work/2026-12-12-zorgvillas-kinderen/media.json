@@ -1,0 +1,142 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Grote zorgen bij ouders en instellingen: medische kindzorg staat onder druk",
+  "lead": "Sinds het sluiten van Villa Expertcare is duidelijk bij politiek en zorgverzekeraars dat deze sector het zwaar heeft… (zin loopt door: problemen nog niet opgelost; letterlijke rest niet gezien)",
+  "datum": "2026-12-11 22:11 GMT",
+  "url": "https://nos.nl/artikel/2643442-grote-zorgen-bij-ouders-en-instellingen-medische-kindzorg-staat-onder-druk",
+  "route": "Uit dossier_5 (lead niet letterlijk vastgelegd). Stond niet in NOS binnenland-feed bij controle op 14-12 (feed begint 12-12 07:43; vermoedelijk eerder geplaatst of in andere feed). Aanvulronde: kop en begin eerste zin zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12), query 'medische kindzorg'"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting': geen NU.nl-stuk uit 10-14 december; wel eerder (buiten periode): 'Kinderen de dupe van sluiten zorgvilla's: 'Wel cashen, geen verantwoordelijkheid'' (25-11, https://www.nu.nl/politiek/6417784/kinderen-de-dupe-van-sluiten-zorgvillas-wel-cashen-geen-verantwoordelijkheid.html; lead: 'Niet alle kinderen die zorg kregen op de locaties van Villa ExpertCare hebben een nieuwe plek gekregen.') en 'Vader van Anna (15) radeloos door sluiting zorgvilla's: 'Alternatief is er niet'' (24-11)."
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "RSS van nu.nl/telegraaf.nl/ad.nl/volkskrant.nl/nrc.nl/trouw.nl via WebFetch geblokkeerd; rtl.nl en fd.nl geweigerd door proxy; WebSearch ('medische kindzorg zorgvilla's Villa ExpertCare zestien kinderen 24 december', 'medische kindzorg onder druk Binkz kinderhospices tarief 110 procent NZa 2028') gaf geen resultaat van dit medium; Bing News RSS-route niet meer bruikbaar (WebFetch-limiet bereikt). Dossier_5 noemt dit medium ook niet. Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "ANP (via Welingelichte Kringen)",
+  "soort": "persbureau",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "https://www.welingelichtekringen.nl/samenleving/sterk-noodscenarios-kinderen-zorgvillas-hopelijk-kort-nodig",
+  "route": "Geen ANP-stuk uit 10-14 december gevonden. WebSearch toonde alleen een vermoedelijk ANP-stuk 'Sterk: noodscenario's kinderen zorgvilla's hopelijk kort nodig' (kop gelijk aan Skipr 26-11, dus buiten periode; niet gelezen) Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "Nationale Zorggids",
+  "soort": "vaksite zorg (herpublicatie NOS), aanvullend",
+  "gevonden": true,
+  "kop": "Aanbieders van intensieve kindzorg maken zich grote zorgen over de toekomst",
+  "lead": "Kinderhospices en andere gespecialiseerde opvanglocaties voor ernstig zieke kinderen kunnen de groeiende vraag nauwelijks bijbenen. (afgekapt weergegeven door fetch-model)",
+  "datum": "2026-12-14 01:34 GMT",
+  "url": "https://www.nationalezorggids.nl/gehandicaptenzorg/aanbieders-van-intensieve-kindzorg-maken-zich-grote-zorgen-over-de-toekomst/",
+  "route": "Uit dossier_5 (herpublicatie NOS: 110% en Binkz-onderzoek; geen eigen bron). Aanvulronde: kop en eerste zin zelf gezien via Bing News RSS via WebFetch (aanvulronde 14-12), query 'kindzorg kinderhospices tarief zorgverzekeraars'"
+ },
+ {
+  "medium": "Hart van Nederland",
+  "soort": "commerciële tv (Talpa), aanvullend",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/nog-geen-nieuwe-opvang-voor-16-gehandicapte-kinderen-na-sluiting-zorgvillas",
+  "route": "WebSearch run 4 toonde deze URL (slug: 'nog geen nieuwe opvang voor 16 gehandicapte kinderen na sluiting zorgvilla's'); kop en datum niet te controleren (WebFetch-limiet), waarschijnlijk eind november. Dossier_5 noemt alleen HvN 29-10 Aanvulronde 14-12: Bing News RSS via WebFetch (aanvulronde 14-12), queries 'medische kindzorg', 'zorgvilla kinderen ExpertCare', 'zorgvilla's kinderen zonder plek december', 'kindzorg kinderhospices tarief zorgverzekeraars', 'Villa ExpertCare sluiting' (zonder site-filter): niets van dit medium uit 10-14 december; nieuwste zorgvilla-items in de feeds dateren van 24-26 november."
+ },
+ {
+  "medium": "Eerdere berichtgeving (buiten periode, context)",
+  "soort": "diverse",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Uit dossier_5, allemaal vóór 10 december: NOS 20-11 'Ondanks belofte hebben nog niet alle zorgvilla-kinderen een nieuwe plek' (https://nos.nl/artikel/2640331-...); Omroep Brabant 25-11 'Zestien kinderen nog altijd zonder oplossing na sluiten Villa ExpertCare in Waalre' en 10-11 'Grote zorgen om kinderen na sluiting zorgvilla's: hoe nu verder?'; Hart van Nederland 29-10 'Zorgvilla's voor ernstig zieke kinderen sluiten ondanks ontbreken nieuwe opvang'; Skipr 26-11 'Sterk: noodscenario's kinderen zorgvilla's hopelijk kort nodig'; Nationale Zorggids 24-11; RD 'Nog geen plek voor alle kinderen van Villa ExpertCare' (niet leesbaar, robots)"
+ },
+ {
+  "medium": "Internationaal",
+  "soort": "internationaal",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Binnenlands zorgbericht; geen internationale berichtgeving gezocht of gevonden"
+ }
+]

@@ -1,0 +1,288 @@
+{
+ "id": "2026-12-12-explosie-servie",
+ "oordeel": "Klopt, maar mist context",
+ "oordeel_uitleg": "Dodental, verwoesting en evacuatie werden correct gebracht, maar de ruim 1.700 'gewonden' zijn officieel mensen die medische hulp zochten (zo'n 240 opnames), en enkele koppen over Rusland en Oekraïne suggereerden meer dan vaststaat.",
+ "claims": [
+  {
+   "claim": "Bij de explosies in Prva Iskra in Baric vielen zeker 11 doden (12 december), later opgelopen tot 13; CBS meldde in de kop al 'at least 14'.",
+   "media": [
+    "NOS",
+    "ANP",
+    "AP",
+    "Trouw",
+    "NRC",
+    "AFP",
+    "Al Jazeera",
+    "ABC News Australia",
+    "CBS News"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "De opeenvolgende tellingen (11, 13) kwamen overeen met de officiële stand op het moment van publicatie. Sinds de avond van 13 december is het officiële dodental 14 (minister Dačić via Vreme), met onder de doden waarschijnlijk een Indonesische werknemer van een naburige fabriek; er staan geen vermisten meer op de lijst. De CBS-kop liep vooruit op de officiële telling (de tekst droeg het cijfer aanvankelijk niet), maar is achteraf juist.",
+   "bronnen": [
+    {
+     "titel": "Vreme: Barič, broj poginulih porastao na četrnaest (13 dec)",
+     "url": "https://vreme.com/vesti/baric-broj-poginulih-porastao-na-cetrnaest/"
+    },
+    {
+     "titel": "AP via Yahoo: Serbian rescuers find more bodies, raising death toll to 13",
+     "url": "https://www.yahoo.com/news/world/articles/serbias-top-security-officials-meet-094830944.html"
+    },
+    {
+     "titel": "CBS News: At least 14 killed, more than 1,700 injured",
+     "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/"
+    }
+   ]
+  },
+  {
+   "claim": "Ruim 1.600 tot 1.800 mensen raakten gewond.",
+   "media": [
+    "NOS",
+    "Trouw",
+    "NRC",
+    "Het Financieele Dagblad",
+    "ANP (via Hart van Nederland)",
+    "AP",
+    "AFP",
+    "Al Jazeera",
+    "CBS News",
+    "NU.nl"
+   ],
+   "oordeel": "mist context",
+   "toelichting": "De getallen zijn officieel: premier Macut sprak van 1.772 mensen die 'medische hulp zochten', minister Lončar van 1.727 'onderzochten'. Dat zijn hulpzoekenden, niet per se gewonden. Ongeveer 240 mensen zijn opgenomen, en hoe ernstig de verwondingen zijn is nergens uitgesplitst. Zonder die context lijkt de ramp in omvang aan gewonden groter dan wat de bronnen vaststellen. De vroege cijfers van 700 (NU.nl, RTL, Reuters) waren juist op dat moment.",
+   "bronnen": [
+    {
+     "titel": "Euronews Srbija, liveblog (t/m 14 dec)",
+     "url": "https://www.euronews.rs/srbija/aktuelno/256291/eksplozija-u-baricu-najnovije-informacije/vest"
+    },
+    {
+     "titel": "Al Jazeera: Eleven dead, nearly 1,800 injured",
+     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    }
+   ]
+  },
+  {
+   "claim": "Bijna 2.000 gewonden, van wie 1.772 in ziekenhuizen werden behandeld.",
+   "media": [
+    "Financial Times (via The Irish Times)",
+    "Al Jazeera"
+   ],
+   "oordeel": "overdreven",
+   "toelichting": "Geen officiële bron noemt bijna 2.000 gewonden; het hoogste officiële cijfer is 1.772 hulpzoekenden. Al Jazeera schreef dat 1.772 gewonden in ziekenhuizen werden behandeld, terwijl het om mensen gaat die medische hulp zochten en er ongeveer 240 zijn opgenomen. De richting klopt, de omvang wordt opgerekt.",
+   "bronnen": [
+    {
+     "titel": "Irish Times/FT: Serbia steps up security as it seeks cause of arms factory explosions",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/14/serbia-steps-up-security-as-it-seeks-cause-of-arms-factory-explosions/"
+    },
+    {
+     "titel": "Al Jazeera: Eleven dead, nearly 1,800 injured",
+     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"
+    }
+   ]
+  },
+  {
+   "claim": "De autoriteiten onderzoeken mogelijke sabotage; Vučić noemt de explosies 'hoogst verdacht'.",
+   "media": [
+    "Het Financieele Dagblad",
+    "NOS",
+    "de Volkskrant",
+    "AP"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Vučić noemde de explosies letterlijk 'mnogo sumnjivo' (Kurir), en waarnemend minister Gašić sluit sabotage niet uit. De Nationale Veiligheidsraad sloot geen enkele oorzaak uit en het OM voor georganiseerde misdaad heeft het onderzoek overgenomen. Er is dus geen apart sabotageonderzoek: het gaat om een onderzoek naar de oorzaak, waarbij sabotage open blijft. De militaire veiligheidsdienst heeft geen aanwijzingen voor externe actoren.",
+   "bronnen": [
+    {
+     "titel": "Kurir: Vučić over Barič (12 dec)",
+     "url": "https://www.kurir.rs/vesti/politika/10189601/eksplozija-u-baricu-aleksandar-vucic"
+    },
+    {
+     "titel": "sd.rs: Nationale Veiligheidsraad, geen oorzaak uitgesloten (13 dec)",
+     "url": "https://www.sd.rs/vesti/drustvo/svi-ucesnici-sednice-potpisali-izjavu-o-poverljivosti-nijedan-uzrok-eksplozije-u-baricu-nije-iskljucen-2026-12-13"
+    },
+    {
+     "titel": "NOS: Nog twee doden gevonden bij uitkammen verwoest Servisch dorp",
+     "url": "https://nos.nl/artikel/2643596-nog-twee-doden-gevonden-bij-uitkammen-verwoest-servisch-dorp"
+    }
+   ]
+  },
+  {
+   "claim": "De aanwijzingen voor de explosie wijzen naar Rusland (vraagkop).",
+   "media": [
+    "De Telegraaf"
+   ],
+   "oordeel": "overdreven",
+   "toelichting": "Een Russisch motief wordt genoemd (vermeende doorlevering aan Oekraïne, eerdere waarschuwing van Zacharova), maar bewijs ontbreekt: de militaire veiligheidsdienst ziet geen aanwijzingen voor externe actoren, en volgens de NYT (via vz.ru) zijn er geen sporen van sabotage. De kop is een vraag, maar 'wijst alles naar' suggereert een bewijslast die er niet is. Alleen de kop is gezien; lead en artikel zijn niet gelezen, dus hoe De Telegraaf het in de tekst bracht is onbekend.",
+   "bronnen": [
+    {
+     "titel": "Newslocker: kop De Telegraaf (12 dec)",
+     "url": "https://www.newslocker.com/nl-nl/nieuws/sport/explosie-servische-wapenfabriek-bari-wijst-alles-naar-rusland-de-telegraaf/"
+    },
+    {
+     "titel": "vz.ru over Welt/NYT (12 dec)",
+     "url": "https://vz.ru/news/2026/12/12/1488078.html"
+    },
+    {
+     "titel": "dnevnik.hr: nesreća ili sabotaža (13 dec)",
+     "url": "https://dnevnik.hr/vijesti/hrvatska/razorne-eksplozije-u-srbiji-nesreca-ili-sabotaza---1020505.html"
+    }
+   ]
+  },
+  {
+   "claim": "De Servische fabriek leverde wapens aan Oekraïne.",
+   "media": [
+    "NU.nl"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Volgens een FT-schatting bereikte voor ongeveer 800 miljoen euro aan Servische munitie Oekraïne via derde landen, en een gelekte Oekraïense audit (alleen via vz.ru bekend) noemt Prva Iskra als geïnspecteerde locatie. Dat juist deze fabriek aan Oekraïne leverde, rust op niet-geverifieerde Oekraïense, Russische en Tsjechische claims; de grootste bekende voorschotbetaler in 2025 is een Azerbeidzjaans bedrijf. De kop brengt als feit wat niet is vastgesteld.",
+   "bronnen": [
+    {
+     "titel": "021.rs: Kako je poslovala Prva iskra (12 dec)",
+     "url": "https://www.021.rs/info/srbija/464405/kako-je-poslovala-prva-iskra-povecana-traznja-avansi-iz-inostranstva"
+    },
+    {
+     "titel": "Al Jazeera: What drives Serbia's arms trade? (13 dec)",
+     "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade"
+    },
+    {
+     "titel": "NV.ua (12 dec)",
+     "url": "https://nv.ua/ukr/world/geopolitics/vibuh-na-zavodi-v-serbiji-prva-iskra-pov-yazana-z-virobnikami-snaryadiv-yaki-yshli-v-ukrajinu-50667527.html"
+    },
+    {
+     "titel": "vz.ru over Welt/NYT (12 dec)",
+     "url": "https://vz.ru/news/2026/12/12/1488078.html"
+    }
+   ]
+  },
+  {
+   "claim": "Het dorp Barič is grotendeels verwoest en geëvacueerd; er geldt een noodtoestand en drie dagen nationale rouw.",
+   "media": [
+    "NRC",
+    "AD",
+    "AFP",
+    "NOS",
+    "Trouw",
+    "NU.nl"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Er geldt een noodtoestand in Obrenovac en Čukarica, en Barič is volledig geëvacueerd. Permanente terugkeer is volgens Čupić voorlopig niet mogelijk; 76 bedrijven zijn beschadigd. De nationale rouw liep van 13 tot en met 15 december (ABC, Euronews Srbija). Het drinkadvies geldt uit voorzorg: de watermonsters voldoen aan de normen.",
+   "bronnen": [
+    {
+     "titel": "Euronews Srbija, liveblog (t/m 14 dec)",
+     "url": "https://www.euronews.rs/srbija/aktuelno/256291/eksplozija-u-baricu-najnovije-informacije/vest"
+    },
+    {
+     "titel": "Irish Times/FT (14 dec)",
+     "url": "https://www.irishtimes.com/world/europe/2026/12/14/serbia-steps-up-security-as-it-seeks-cause-of-arms-factory-explosions/"
+    },
+    {
+     "titel": "ABC News: What we know about the deadly Serbian factory blast",
+     "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994"
+    }
+   ]
+  },
+  {
+   "claim": "Er waren al eerder zorgen over de veiligheid van de fabriek; die had meer explosieven opgeslagen dan veilig was.",
+   "media": [
+    "NRC",
+    "NU.nl",
+    "Financial Times (via The Irish Times)"
+   ],
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Directeur Biočanin zegt dat hij de instanties jarenlang heeft gewezen op een tekort aan opslagruimte. Vakbond Nezavisnost noemt volle magazijnen een 'eeuwig probleem', en de directeur van de militaire veiligheidsdienst schat dat er mogelijk te veel explosieven lagen. Of de vergunde capaciteit is overschreden, is niet vastgesteld (Vreme, 14 dec). De eerdere ongevallen in 1996 en 2006 zijn gedocumenteerd; het genoemde incident van 2021 betrof andere fabrieken. Het oorzakelijk verband tussen de volle opslag en de explosie is nog niet vastgesteld.",
+   "bronnen": [
+    {
+     "titel": "Danas: Biočanin, jarenlang gewaarschuwd voor opslagtekort (13 dec)",
+     "url": "https://www.danas.rs/vesti/drustvo/direktor-prve-iskre-u-baricu-godinama-sam-upozoravao-na-nedostatka-prostora-za-skladistenje-eksploziva/"
+    },
+    {
+     "titel": "Vreme: Da li su skladišta 'Prve iskre' bila prepunjena? (14 dec)",
+     "url": "https://vreme.com/vesti/prva-iskra-baric-skladista-eksploziv-dozvoljeni-kapaciteti/"
+    },
+    {
+     "titel": "021.rs/Beta: Radić over EDePro (2021)",
+     "url": "https://www.021.rs/info/srbija/290609/radic-za-brojne-incidente-u-fabrikama-namenske-nikad-nije-receno-sta-se-zaista-dogodilo"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Directeur Biočanin, vakbond Nezavisnost (Tešić), Novica Antić (militaire vakbond), twee FT-bronnen",
+   "belang": "De directie schuift de verantwoordelijkheid deels naar de staat; de vakbonden willen werkgelegenheid en veiligheid; Antić ligt al jaren overhoop met de top van de militaire veiligheidsdienst",
+   "argument": "Structureel veiligheidsfalen: een productiepiek en volle opslag op 20 hectare in een bewoond dorp, terwijl er jarenlang werd gewaarschuwd",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Waarnemend minister Gašić en Vučić (oude bewind)",
+   "belang": "Sabotage zou het toezicht onder het oude bewind ontlasten",
+   "argument": "Dat alles 'met wiskundige precisie' tegelijk ontplofte, is verdacht; sabotage is niet uitgesloten",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "Zdravko Ponoš (oppositie, oud-legerchef)",
+   "belang": "Oppositiepoliticus",
+   "argument": "De export naar Oekraïne was geblokkeerd na een belofte van Vučić aan Poetin, waardoor de magazijnen volliepen; 16 ton explosieven moest naar de Hongaarse grens",
+   "onderbouwing": "speculatief"
+  },
+  {
+   "wie": "Nationale Ecologische Associatie en meteoroloog Milenko Jovanović",
+   "belang": "Milieu- en gezondheidsbescherming",
+   "argument": "Niemand weet wat er allemaal is verbrand; de meetstations meten geen TNT/RDX-residuen of dioxines, en er is risico op uitspoeling naar grondwater en de Sava",
+   "onderbouwing": "aannemelijk"
+  }
+ ],
+ "open_vragen": [
+  "Is de vergunde opslagcapaciteit overschreden? Dat wacht op het TOK-onderzoek en de rapporten voor de parlementaire commissies.",
+  "Wat staat er in de audits van de Rekenkamer (DRI) van 2020 en 2024 over veiligheid en opslag?",
+  "Kloppen de claims van Ponoš over de exportblokkade en het transport naar Hongarije? Er is geen officiële reactie.",
+  "Wie zijn de 14 doden, wat was hun functie, en hoe is het met de buitenlandse werknemers?",
+  "Hoe ernstig zijn de verwondingen van de ruim 1.700 hulpzoekenden?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "De Telegraaf",
+  "RTL Nieuws",
+  "de Volkskrant",
+  "NU.nl",
+  "AD",
+  "NRC",
+  "Trouw",
+  "Het Financieele Dagblad",
+  "ANP",
+  "AP",
+  "Reuters",
+  "AFP",
+  "Al Jazeera",
+  "Financial Times",
+  "ABC News Australia",
+  "CBS News",
+  "Vreme"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "AP",
+   "waarom": "Bracht het dodental zoals het op dat moment officieel was en plaatste de sabotagevraag in context, zonder een verband te suggereren."
+  },
+  {
+   "medium": "ABC News Australia",
+   "waarom": "Bleef bij bevestigde feiten (13 doden, meer dan 10 detonaties in 15 minuten) en meldde expliciet dat er geen bewijs is voor sabotage."
+  },
+  {
+   "medium": "de Volkskrant",
+   "waarom": "Liet de oorzaak in de kop netjes open (corruptie, incompetentie of sabotage) in plaats van één spoor voor te trekken."
+  },
+  {
+   "medium": "Trouw",
+   "waarom": "Schreef de cijfers toe aan de Servische autoriteiten en meldde dat de oorzaak nog onbekend is."
+  },
+  {
+   "medium": "Vreme",
+   "waarom": "Stelde expliciet dat nog niet vastgesteld is of de opslag de vergunde capaciteit overschreed."
+  }
+ ],
+ "toetsing": {
+  "a": "Overdreven gebracht",
+  "b": "Klopt, maar mist context",
+  "eind": "Klopt, maar mist context"
+ },
+ "motivering": "De kern van het topnieuws (doden, verwoesting, evacuatie, officiële cijfers) klopt; het grootste probleem is dat vrijwel overal '1.700 gewonden' stond waar het officieel om hulpzoekenden gaat, en dat is ontbrekende context, geen verkeerd getal. Toetser A woog de suggestieve koppen van De Telegraaf (Rusland, alleen de kop gezien) en NU.nl (leveringen aan Oekraïne, een achtergrondstuk) en het 'bijna 2.000' van de FT (in de tekst, niet in de kop) zwaarder en kwam op 'Overdreven gebracht'. Die bezwaren zijn terecht en staan per claim vermeld, maar ze raken niet de kop en lead van het topnieuws zelf; bij twijfel tussen beide oordelen is gekozen voor het minst sterke."
+}

@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-12-zorgvillas-kinderen",
+ "regio": "NL",
+ "titel": "Medische kindzorg onder druk: zorgvilla's sluiten, zestien kinderen nog zonder plek",
+ "gangbare_framing": "NOS brengt het als een structureel probleem in een kleine, weinig zichtbare sector: na de sluiting om financiële redenen van de zorgvilla's van Villa ExpertCare (ca. 80 kinderen) vertrekken de laatste kinderen op 24 december, terwijl voor zestien nog geen plek is. De toon is empathisch en draait om uitgeputte ouders; instellingen als kinderhospices waarschuwen dat hogere tarieven niet tot extra plekken leiden. Politiek, NZa en verzekeraars erkennen het tekort, maar er is nog geen oplossing; tariefherziening volgt pas in 2028. Het is een achtergrond/duidingsstuk bij een al langer lopend dossier, met als nieuw element de naderende sluitingsdatum.",
+ "kernclaims": [
+  "Villa ExpertCare (moederbedrijf B. Braun volgens Omroep Brabant) sluit zorgvilla's die medische kindzorg boden aan ongeveer 80 kinderen, om financiële redenen (NOS, Omroep Brabant).",
+  "De laatste kinderen vertrekken op 24 december 2026; voor 16 kinderen is nog geen andere plek (NOS; Omroep Brabant meldde hetzelfde aantal op 25 november).",
+  "Zorgverzekeraars hebben het tarief dit jaar verhoogd naar 110% om op korte termijn plekken te creëren (NOS).",
+  "De NZa onderzoekt de kostprijs; nieuwe tarieven gelden pas vanaf 2028 (NOS).",
+  "Branchevereniging Binkz start met het ministerie onderzoek naar wachtlijsten en het aantal kinderen met medische kindzorg — het aantal is dus kennelijk niet bekend (NOS).",
+  "Een nieuwe cao gaat in februari in; kinderhospice Binnenveld vreest de financiële gevolgen (NOS).",
+  "In Brabant zijn er nog maar drie locaties die vergelijkbare zorg kunnen bieden (Omroep Brabant).",
+  "Het kabinet stelde eerder een tussenpersoon aan uit ongenoegen over de sluiting (NOS, eerder bericht)."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Grote zorgen bij ouders en instellingen: medische kindzorg staat onder druk",
+   "url": "https://nos.nl/artikel/2643442-grote-zorgen-bij-ouders-en-instellingen-medische-kindzorg-staat-onder-druk",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "Omroep Brabant",
+   "titel": "Zestien kinderen nog altijd zonder oplossing na sluiten Villa ExpertCare",
+   "url": "https://omroepbrabant.nl/nieuws/6036170/zestien-kinderen-nog-altijd-zonder-oplossing-na-sluiten-villa-expertcare",
+   "datum": "2026-11-25"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Kabinet stelt tussenpersoon aan uit ongenoegen over sluiting zorgvilla's",
+   "url": "https://nos.nl/l/2618065",
+   "datum": "onbekend (2026)"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Sluiting zorgvilla's trekt zware wissel op ouders, 'het vreet ons op'",
+   "url": "https://nos.nl/l/2621177",
+   "datum": "onbekend (2026)"
+  }
+ ],
+ "genoemde_actoren": [
+  "Marijn Mensinga (vader van Annemar, 7)",
+  "Eline Groenevelt (directeur Kinderhospice Binnenveld, Barneveld)",
+  "Mariska Maat (bestuurder Binkz)",
+  "Minister Mirjam Sterk (CDA) (in Omroep Brabant)",
+  "NZa, zorgverzekeraars, Tweede Kamer (als partij genoemd)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Villa ExpertCare / B. Braun zelf over de bedrijfseconomische redenen van sluiting.",
+  "Zorgverzekeraars (ZN) en NZa met eigen toelichting op tarief en kostprijs.",
+  "Ministerie VWS/minister met een concreet plan voor de 16 kinderen.",
+  "Kinderartsen (NVK) en wijkverpleging over de zorgzwaarte en alternatieven thuis.",
+  "Cijfers over landelijke wachtlijsten (ontbreken, onderzoek moet nog starten)."
+ ]
+}

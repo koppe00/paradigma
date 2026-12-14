@@ -1,0 +1,268 @@
+{
+ "id": "2026-12-11-feestdagenpauzes-g20",
+ "oordeel": "Overdreven gebracht",
+ "oordeel_uitleg": "Dat er twee pauzes zijn afgesproken, een gevangenenruil komt en Poetin online aan de G20 deelneemt, klopt, maar de NOS bracht een derde pauze rond 24-26 december als afgesproken ('negen dagen'), terwijl Trump zelf zei dat die nog 'in overweging' is en het Kremlin haar niet bevestigt.",
+ "claims": [
+  {
+   "claim": "Poetin heeft na een telefoongesprek met Trump ingestemd met twee gevechtspauzes: rond de jaarwisseling (31 dec-2 jan) en het orthodoxe kerstfeest (6-8 jan).",
+   "media": [
+    "AP",
+    "CBS News",
+    "South China Morning Post (AP)",
+    "Euronews",
+    "AD",
+    "ANP (via MSN)",
+    "Forbes België",
+    "Khaleej Times",
+    "NRC",
+    "RTL Nieuws (via MSN)"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "De twee periodes worden bevestigd door Trump (Truth Social, via AP en CBS), door het Kremlin (Oesjakov, via Xinhua en CBS) en door Kyiv. Het gesprek duurde 45 minuten. Zelensky zegt het bestand te steunen. Of de pauzes worden nageleefd, is open: eerdere bestanden in 2026 werden volgens Oekraïne massaal geschonden.",
+   "bronnen": [
+    {
+     "titel": "CBS News (11-12)",
+     "url": "https://cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap"
+    },
+    {
+     "titel": "The Irish News (AP, 11-12)",
+     "url": "https://www.irishnews.com/news/world/donald-trump-says-vladimir-putin-has-agreed-to-new-year-ceasefires-CABGSAMVLBNXTHLGHPTLZLB7FA/"
+    },
+    {
+     "titel": "Xinhua via Sina (12-12)",
+     "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001yisf"
+    },
+    {
+     "titel": "President van Oekraïne (11-12)",
+     "url": "https://www.president.gov.ua/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789"
+    }
+   ]
+  },
+  {
+   "claim": "Er zijn drie gevechtspauzes afgesproken, negen dagen in totaal, waaronder 24-26 december rond Kerst.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "overdreven",
+   "toelichting": "Trump zei letterlijk dat 24-26 december 'being considered by both sides' is (AP, CBS), en volgens Xinhua is het een Amerikaans voorstel waarover Moskou en Kyiv nog nadenken. Het Kremlin bevestigde de periode niet, ook niet na 13 december. Alleen de Oekraïense presidentiële verklaring noemt drie periodes. In december 2025 wees Peskov een kerstbestand nog af. Bevestigd door beide partijen zijn zes dagen, niet negen.",
+   "bronnen": [
+    {
+     "titel": "NOS: Trump: gevechtspauzes afgesproken rond Kerst en Nieuwjaar in Oekraïne",
+     "url": "https://nos.nl/artikel/2643434-trump-gevechtspauzes-afgesproken-rond-kerst-en-nieuwjaar-in-oekraine"
+    },
+    {
+     "titel": "The Irish News (AP, 11-12)",
+     "url": "https://www.irishnews.com/news/world/donald-trump-says-vladimir-putin-has-agreed-to-new-year-ceasefires-CABGSAMVLBNXTHLGHPTLZLB7FA/"
+    },
+    {
+     "titel": "RTVI (16-12-2025): Kremlin over kerstbestand",
+     "url": "https://rtvi.com/news/v-kremle-otvetili-na-ideyu-rozhdestvenskogo-peremiriya-ot-mercza-i-zelenskogo/"
+    }
+   ]
+  },
+  {
+   "claim": "Trump heeft een ruil van 3.404 krijgsgevangenen gefinaliseerd, die op 15-16 december plaatsvindt.",
+   "media": [
+    "AP",
+    "CBS News",
+    "Khaleej Times",
+    "Euronews"
+   ],
+   "oordeel": "mist context",
+   "toelichting": "Het aantal (1.702 per kant) komt van Trump. Oesjakov zegt dat de ruil op 15-16 december 'kan' plaatsvinden; CBS noemt geen datum, en Zelensky spreekt van 'soon'. De ruil zat al eerder in de pijplijn: na een principeakkoord in Abu Dhabi (10-11 november) hoopte Kyiv hem al in de week van 7 december te houden. 'Gefinaliseerd door Trump' verhult dat het om een bestaand traject gaat. Op 14 december was nog geen begin van de ruil gemeld.",
+   "bronnen": [
+    {
+     "titel": "Kyiv Independent (7-12): Budanov over ruil",
+     "url": "https://kyivindependent.com/ukraine-hopes-to-hold-prisoner-exchange-involving-over-1-000-people-by-end-of-week-budanov-says/"
+    },
+    {
+     "titel": "CBS News (11-12)",
+     "url": "https://cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap"
+    }
+   ]
+  },
+  {
+   "claim": "Wie het initiatief nam: Trump haalde Poetin over (westerse koppen), of Poetin stelde het voor en Trump steunde het (Kremlin, Xinhua).",
+   "media": [
+    "AP",
+    "CBS News",
+    "Xinhua (via Sina Finance)",
+    "NRC"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Beide uitspraken zijn gedocumenteerd: Oesjakov zegt dat Rusland belde en dat Trump 'immediately supported our proposal', en de Oekraïense verklaring zegt dat de president van de VS het staakt-het-vuren voorstelde. Wie het werkelijk voorstelde, is met de beschikbare bronnen niet vast te stellen. Aannemelijk is dat Rusland de twee pauzes rond de eigen feestdagen voorstelde en de VS om 24-26 december vroegen. Beide kopframes zijn een selectie uit dezelfde feiten.",
+   "bronnen": [
+    {
+     "titel": "CBS News (11-12)",
+     "url": "https://cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap"
+    },
+    {
+     "titel": "Xinhua via Sina (12-12)",
+     "url": "https://cj.sina.com.cn/articles/view/1699432410/654b47da02001yisf"
+    }
+   ]
+  },
+  {
+   "claim": "Poetin neemt online deel aan de G20-top in Miami; Zelensky is niet uitgenodigd.",
+   "media": [
+    "NOS",
+    "Trouw",
+    "NRC",
+    "AD"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "Peskov (TASS, 13-12) bevestigt de online deelname en zegt dat Trump het voorstel deed; Lavrov leidt de delegatie. Op 4-11 december meldden AP, AFP en Euronews nog dat Poetin wegbleef, maar online deelname is daarmee niet in tegenspraak. Dat Zelensky niet is uitgenodigd, is gedocumenteerd. Of de online deelname op 14 december ook echt plaatsvond, was bij het afsluiten van het dossier nog niet vast te stellen.",
+   "bronnen": [
+    {
+     "titel": "TASS (Peskov, 13-12)",
+     "url": "https://tass.com/politics/2234211"
+    },
+    {
+     "titel": "NOS: Poetin neemt online deel aan G20-top in Miami",
+     "url": "https://nos.nl/artikel/2643580-poetin-neemt-online-deel-aan-g20-top-in-miami-zelensky-niet-uitgenodigd"
+    }
+   ]
+  },
+  {
+   "claim": "Trump: 'Rusland is lid van de G20, Zelensky niet.'",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Het citaat staat alleen bij de NOS, zonder datum of plaats; een Engelstalig origineel is niet gevonden. Gedocumenteerd is wel Trumps uitspraak van 8 december: 'Never even thought of that … if he ends that war, he'll be the first one that gets invited' (Euronews, Kyiv Independent). Het lidmaatschapsargument is formeel juist, maar wordt inconsistent toegepast: er zijn tot 15-16 niet-leden uitgenodigd, onder wie Nederland, terwijl lid Zuid-Afrika is geweerd.",
+   "bronnen": [
+    {
+     "titel": "Euronews (8-12): Zelenskyy will get G20 invitation 'if he ends the war'",
+     "url": "https://euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war"
+    },
+    {
+     "titel": "Kyiv Independent (8-12)",
+     "url": "https://kyivindependent.com/trump-says-he-never-even-thought-of-inviting-zelensky-to-g20-as-tensions-mount/"
+    },
+    {
+     "titel": "Chicago Council (2-12)",
+     "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
+    }
+   ]
+  },
+  {
+   "claim": "Kallas: de aanwezigheid van Poetin dreigt oorlogsmisdaden te normaliseren.",
+   "media": [
+    "NOS"
+   ],
+   "oordeel": "klopt",
+   "toelichting": "De uitspraak is gedocumenteerd, en de NOS plaatst haar zelf correct bij de uitnodiging in september (Bloomberg). Het is geen reactie op de online deelname van 13 december; een actuele reactie van Kallas is niet gevonden. Ook de brief van 14 senatoren (7 D, 7 R) dateert van 24 september.",
+   "bronnen": [
+    {
+     "titel": "NOS (13-12)",
+     "url": "https://nos.nl/artikel/2643580-poetin-neemt-online-deel-aan-g20-top-in-miami-zelensky-niet-uitgenodigd"
+    },
+    {
+     "titel": "Senate Foreign Relations Committee, persbericht (25-09)",
+     "url": "https://www.foreign.senate.gov/press/dem/release/ranking-member-shaheen-13-bipartisan-senators-question-president-trump-on-invitation-of-vladimir-putin-to-g20-on-american-soil"
+    }
+   ]
+  },
+  {
+   "claim": "Jetten neemt op uitnodiging van de VS deel en belooft Poetin harde woorden als die inbelt.",
+   "media": [
+    "AD",
+    "NRC"
+   ],
+   "oordeel": "niet te controleren",
+   "toelichting": "Dat Jetten op uitnodiging van de VS deelneemt, is gedocumenteerd (Rijksoverheid, 10-12). In het persbericht en op de persconferentie van 11 december zweeg hij over Poetin en Oekraïne en kaderde hij zijn deelname economisch. De uitspraken over een 'heel duidelijk weerwoord' (13-14 december) vallen na het dossier en zijn daarin niet terug te vinden.",
+   "bronnen": [
+    {
+     "titel": "Rijksoverheid (10-12): Jetten neemt deel aan de G20 in Miami",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/minister-president-jetten-neemt-deel-aan-de-g20-in-miami"
+    },
+    {
+     "titel": "Rijksoverheid: letterlijke tekst persconferentie 11-12",
+     "url": "https://www.rijksoverheid.nl/documenten/2026/12/11/letterlijke-tekst-persconferentie-na-ministerraad-11-december-2026"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Kremlin (Oesjakov, Peskov) en Xinhua",
+   "belang": "Moskou wil zich constructief tonen met een minimale concessie rond de eigen feestdagen, en zichtbaarheid zonder reisrisico",
+   "argument": "Het initiatief lag bij Poetin en Trump volgde; de G20-deelname is op verzoek van Trump",
+   "onderbouwing": "gedocumenteerd"
+  },
+  {
+   "wie": "Zelensky en Oekraïense media",
+   "belang": "Krediet voor Trump houden en het verlies van een podium aankaarten",
+   "argument": "Oekraïne steunt de pauzes maar wil niet 'terug naar oorlog'; Poetins G20-deelname laat zien 'wie de agenda bepaalt'; eerdere bestanden werden massaal geschonden",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "14 Amerikaanse senatoren (bipartisan), 17 Huisleden, Kaja Kallas",
+   "belang": "Steun voor de eigen sanctielijn, en positionering tegenover Trump",
+   "argument": "Wie oorlog voert, hoort niet aan tafel; normalisering beloont agressie",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Quincy Institute (Beebe, Shidore, Ashford)",
+   "belang": "Pleidooi voor terughoudendheid en diplomatie",
+   "argument": "De beperkte westerse hefboom maakt een compromis onvermijdelijk, dus praten met Moskou",
+   "onderbouwing": "aannemelijk"
+  },
+  {
+   "wie": "Li Chenyao (Fudan Development Institute)",
+   "belang": "Chinese academische analyse",
+   "argument": "Een staakt-het-vuren zonder politiek kader is een valstrik waarin partijen herbewapenen",
+   "onderbouwing": "speculatief"
+  }
+ ],
+ "open_vragen": [
+  "Aanvaardt Moskou de pauze van 24-26 december?",
+  "Gaat de ruil op 15-16 december door, en gaat het om militairen of ook om burgers?",
+  "Wat zijn de bron, datum en context van het NOS-citaat 'Rusland is lid van de G20, Zelensky niet'?",
+  "Bevestigen DHS of het Witte Huis de vrijlating van Akintsjenko?",
+  "Neemt Poetin daadwerkelijk online deel, en hoe reageren Jetten en de EU-leiders ter plaatse?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "RTL Nieuws",
+  "AD",
+  "de Volkskrant",
+  "NRC",
+  "Trouw",
+  "ANP",
+  "AP",
+  "South China Morning Post",
+  "CBS News",
+  "Euronews",
+  "AFP",
+  "Xinhua",
+  "Kyiv Independent",
+  "Forbes België",
+  "Khaleej Times"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "AP",
+   "waarom": "Bracht twee pauzes als afgesproken en 24-26 december expliciet als 'in overweging', toegeschreven aan Trump."
+  },
+  {
+   "medium": "CBS News",
+   "waarom": "Gaf zowel Trumps lezing als die van het Kremlin en liet de datum van de ruil open."
+  },
+  {
+   "medium": "AD",
+   "waarom": "Schreef de afspraak toe aan Trump en noemde correct de jaarwisseling en het orthodoxe kerstfeest."
+  },
+  {
+   "medium": "South China Morning Post (AP)",
+   "waarom": "Typeerde het als 'a modest step forward' en noemde twee pauzes."
+  }
+ ],
+ "toetsing": {
+  "a": "Overdreven gebracht",
+  "b": "Overdreven gebracht",
+  "eind": "Overdreven gebracht"
+ },
+ "motivering": ""
+}

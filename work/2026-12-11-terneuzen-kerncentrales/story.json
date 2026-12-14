@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-11-terneuzen-kerncentrales",
+ "regio": "NL",
+ "titel": "Kabinet kiest Terneuzen voor twee nieuwe grote kerncentrales; Eemshaven valt 'voor nu' af",
+ "gangbare_framing": "Media brengen het als een knoop die is doorgehakt: de ministerraad heeft op vrijdag 11 december Terneuzen (Paulinapolder/Mosselbanken bij Biervliet) formeel aangewezen als locatie voor de eerste twee nieuwe grote kerncentrales. Het kabinet (staatssecretaris De Bat, premier Jetten) motiveert dit met leveringszekerheid, CO2-arme stroom en onafhankelijkheid; Groningen valt af vanwege gebrek aan bestuurlijk draagvlak en de gaswinningsgeschiedenis, hoewel Eemshaven technisch beter geschikt zou zijn. Lokale weerstand krijgt veel ruimte: bewonerscollectief en dorpsraad Biervliet spreken van 'gebakken lucht' over draagvlak en kondigen juridische stappen aan. Daarnaast worden de praktische vragen benadrukt: het hoogspanningsnet in Zeeuws-Vlaanderen zit vol, TenneT twijfelt of de industrie de stroom nodig heeft en er zijn miljardeninvesteringen nodig in het net, waarover nog moet worden besloten.",
+ "kernclaims": [
+  "De ministerraad heeft op 11 december 2026 Terneuzen (Paulinapolder/Mosselbank) gekozen als locatie voor de eerste twee nieuwe grote kerncentrales (Rijksoverheid, NOS).",
+  "Beide Eemshaven-opties vallen 'voor nu' af; het voorkeursrecht in de Eemshaven wordt ingetrokken; kernenergie in Groningen is niet definitief uitgesloten (Rijksoverheid; Jetten via NL Times).",
+  "Doel van het kabinet: 7 GW kernenergie in 2050, plus langere bedrijfsduur Borssele en onderzoek naar SMR's (Rijksoverheid). NOS spreekt van een langetermijndoel van vier nieuwe centrales uit de kabinetten-Rutte IV en -Schoof.",
+  "Als de netaansluiting te beperkt of te duur blijkt, overweegt het kabinet één centrale in plaats van twee; besluit daarover in 2027 (Rijksoverheid).",
+  "Tijdens de bouw gemiddeld ca. 5.000 en op de piek ca. 10.000 werknemers op de bouwplaats (Rijksoverheid).",
+  "Vervolg: begin januari PEH II-brief naar de Kamer; volgende week informatie aan omwonenden; ontwerp-voorkeursbeslissing verwacht tweede helft 2027 (Rijksoverheid).",
+  "Het zijn de eerste nieuwe commerciële kerncentrales in 53 jaar; Biervliet telt ca. 1.600 inwoners; bij een dorpsraadpeiling was 92% tegen een centrale op deze locatie (NL Times).",
+  "De staat heeft recent 70% van de aandelen in kerncentrale Borssele gekocht om die na 2033 langer open te houden (NOS).",
+  "TenneT: inpassing in het Zeeuwse net is complex en duur; het net nadert technische grenzen; financiering netuitbreiding nog niet vastgesteld (NOS, NL Times).",
+  "Er worden geen bouwkosten, vermogen per centrale of opleverdatum genoemd in de kabinetscommunicatie."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Ministerraad hakt knoop door: twee grote kerncentrales in Zeeland",
+   "url": "https://nos.nl/artikel/2643341-ministerraad-hakt-knoop-door-twee-grote-kerncentrales-in-zeeland",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
+   "url": "https://nos.nl/artikel/2643384-knoop-doorgehakt-maar-nog-veel-praktische-vragen-over-bouw-kerncentrales-in-terneuzen",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "Rijksoverheid",
+   "titel": "Kabinet kiest Terneuzen als locatie voor nieuwe kerncentrales",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/11/kabinet-kiest-terneuzen-als-locatie-voor-nieuwe-kerncentrales",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "NL Times",
+   "titel": "Terneuzen residents plan lawsuit to block new nuclear plants; Groningen still an option",
+   "url": "https://nltimes.nl/2026/12/11/terneuzen-residents-plan-lawsuit-block-new-nuclear-plants-groningen-still-option",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "DutchNews.nl",
+   "titel": "Cabinet confirms two major nuclear plants for Zeeland",
+   "url": "https://www.dutchnews.nl/2026/12/cabinet-confirms-two-major-nuclear-plants-for-zeeland/",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "Binnenlands Bestuur",
+   "titel": "Twee kerncentrales in Terneuzen: dat wordt nog moeilijk",
+   "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/twee-kerncentrales-in-terneuzen-dat-wordt-nog-moeilijk",
+   "datum": "onbekend (dec 2026)"
+  }
+ ],
+ "genoemde_actoren": [
+  "Jo-Annes de Bat (staatssecretaris Klimaat en Groene Groei)",
+  "Rob Jetten (minister-president)",
+  "Bewonerscollectief 'Terneuzen tot de Kern'",
+  "Edwin Vervaet (dorpsraad Biervliet)",
+  "TenneT (netbeheerder)",
+  "North Sea Port",
+  "Provincie en gemeente Groningen (via kabinetsbericht)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Kosten en financiering van de centrales zelf (bouwkosten, rol staat/marktpartijen, risico op kostenoverschrijding) komen nauwelijks aan bod.",
+  "Onafhankelijke energie-economen en netexperts over de vraag of kernenergie in deze omvang de goedkoopste route is versus wind/opslag.",
+  "Gemeente Terneuzen en provincie Zeeland (bestuurlijk standpunt) en de boeren/grondeigenaren in de Paulinapolder zelf.",
+  "ANVS (nucleaire toezichthouder) over vergunbaarheid locatie; ecologen over koelwaterlozing in Natura 2000-gebied Westerschelde.",
+  "Vlaamse buren (grensgemeenten) en Belgische overheid, gezien de ligging aan de grens.",
+  "Industrie in de Kanaalzone als beoogde afnemer: is er daadwerkelijk vraag?"
+ ]
+}

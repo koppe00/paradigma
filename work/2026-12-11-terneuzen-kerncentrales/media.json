@@ -1,0 +1,292 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Ministerraad hakt knoop door: twee grote kerncentrales in Zeeland",
+  "lead": "Het kabinet kiest definitief voor het Zeeuwse Terneuzen als locatie om de eerste twee grote nieuwe kerncentrales te bouwen.",
+  "datum": "2026-12-11 14:55",
+  "url": "https://nos.nl/artikel/2643341-ministerraad-hakt-knoop-door-twee-grote-kerncentrales-in-zeeland",
+  "route": "Uit dossier_1; kop, lead en tijd gecontroleerd via WebFetch op het artikel"
+ },
+ {
+  "medium": "NOS (tweede stuk)",
+  "soort": "publieke omroep",
+  "gevonden": true,
+  "kop": "Knoop doorgehakt, maar nog veel praktische vragen over bouw kerncentrales in Terneuzen",
+  "lead": "Het kabinet kondigde vandaag formeel aan dat het kerncentrales wil bouwen in het Zeeuwse Terneuzen.",
+  "datum": "2026-12-11",
+  "url": "https://nos.nl/artikel/2643384-knoop-doorgehakt-maar-nog-veel-praktische-vragen-over-bouw-kerncentrales-in-terneuzen",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "online nieuws",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "nu.nl/rss via WebFetch: site geblokkeerd; WebSearch 'nu.nl kerncentrales Terneuzen ministerraad': geen nu.nl-resultaat; Bing News RSS (3 queries, o.a. 'Terneuzen kerncentrales telegraaf OR nu.nl OR ad.nl'): geen NU.nl-item. Niet gevonden; dat zegt niets over of NU.nl erover berichtte."
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "commerciële omroep",
+  "gevonden": true,
+  "kop": "Tientallen betogen tegen beoogde locatie kerncentrales Terneuzen, omwonenden naar rechter",
+  "lead": "Er is veel kritiek op het voorlopige besluit van het kabinet om de twee nieuwe kerncentrales te bouwen (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.msn.com/nl-nl/geldzaken/algemeen/tientallen-betogen-tegen-beoogde-locatie-kerncentrales-terneuzen-omwonenden-naar-rechter/ar-AA2jmwlN",
+  "route": "Bing News RSS, item 'RTL Nieuws & Entertainment on MSN' (overname op MSN); rtl.nl zelf geblokkeerd"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "krant (rechts-populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "telegraaf.nl/rss via WebFetch: site geblokkeerd; WebSearch 'telegraaf kerncentrales Terneuzen Biervliet december 2026': geen telegraaf-resultaat; Bing News RSS 'Terneuzen kerncentrale Telegraaf': geen Telegraaf-item. Niet gevonden."
+ },
+ {
+  "medium": "AD",
+  "soort": "krant (populair)",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "ad.nl/home/rss.xml: site geblokkeerd. Via Bing News RSS alleen een AD-stuk van 8 december (buiten periode 10-14): 'Kabinet kiest Zeeland voor nieuwe kerncentrales, nabijgelegen dorp Biervliet niet blij' (https://www.ad.nl/binnenland/kabinet-kiest-zeeland-voor-nieuwe-kerncentrales-nabijgelegen-dorp-biervliet-niet-blij~adf18276/), lead: 'De nieuwe kerncentrale of kerncentrales die de regering wil bouwen, komen bij Terneuzen.' Zelfde artikel-id als PZC 8-12 ('Regering gaat voor kerncentrales bij Terneuzen'). Geen AD-stuk van 10-14 december gevonden."
+ },
+ {
+  "medium": "de Volkskrant",
+  "soort": "krant (progressief)",
+  "gevonden": true,
+  "kop": "Toen de Groningers zich verzetten tegen de komst van een kerncentrale",
+  "lead": "Afgelopen vrijdag wees het kabinet Terneuzen en niet de Eemshaven aan als locatie voor nieuwe kerncentrales.",
+  "datum": "2026-12-13",
+  "url": "https://www.volkskrant.nl/binnenland/toen-de-groningers-zich-verzetten-tegen-de-komst-van-een-kerncentrale~b3cc7fbf/",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt). Achtergrondstuk; geen nieuwsbericht van de Volkskrant over het besluit zelf gevonden (volkskrant.nl RSS geblokkeerd)"
+ },
+ {
+  "medium": "NRC",
+  "soort": "krant (liberaal)",
+  "gevonden": true,
+  "kop": "Kabinet kiest Terneuzen, maar of daar één of twee kerncentrales komen is nog onduidelijk",
+  "lead": "Het kabinet bevestigde vrijdag dat Terneuzen de voorkeurslocatie is voor twee nieuwe kerncentrales (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.nrc.nl/nieuws/2026/12/11/kabinet-kiest-terneuzen-maar-of-daar-een-of-twee-kerncentrales-komen-is-nog-onduidelijk-a4943400",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt). Eerder (8-12, buiten periode): 'Een nieuwe kernreactor in Zeeland werd onvermijdelijk: de provincie verwelkomde meer kernenergie, Groningen verzette zich hevig'"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "Netbeheerder Tennet vond Groningen de beste plek voor kerncentrales, toch kiest het kabinet voor Zeeland",
+  "lead": "In de Zeeuwse Paulinapolder moeten twee nieuwe kerncentrales komen. Voor het zover is, wachten staatssecretaris De Bat (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.trouw.nl/politiek/netbeheerder-tennet-vond-groningen-de-beste-plek-voor-kerncentrales-toch-kiest-het-kabinet-voor-zeeland~bc542015/",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "Trouw (tweede stuk)",
+  "soort": "krant (christelijk-sociaal)",
+  "gevonden": true,
+  "kop": "'Kerncentrales zetten natuur Zeeland onder nog grotere druk'",
+  "lead": "Kritiek klinkt op het kabinetsbesluit voor kerncentrales in de Zeeuwse Paulinapolder. Die spitst zich toe op de slechte (afgekapt in feed)",
+  "datum": "2026-12-13",
+  "url": "https://www.trouw.nl/duurzaamheid-economie/kerncentrales-zetten-natuur-zeeland-onder-nog-grotere-druk~badb0775/",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "Het Financieele Dagblad",
+  "soort": "krant (financieel)",
+  "gevonden": true,
+  "kop": "Met kerncentrales in Zeeland maakt kabinet 'heel dure keuze'",
+  "lead": "Het kabinet wil zijn twee felbegeerde kerncentrales laten bouwen in Terneuzen. Dat maakte staatssecretaris Jo-Annes de Bat (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://fd.nl/politiek/1622056/met-kerncentrales-in-zeeland-maakt-kabinet-heel-dure-keuze",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "ANP (via Nieuws.nl)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Omwonenden beoogde locatie kerncentrales 'zeker' naar de rechter",
+  "lead": "BIERVLIET (ANP) - Omwonenden van de beoogde locatie voor twee kerncentrales hebben juridische stappen aangekondigd.",
+  "datum": "2026-12-11 15:10",
+  "url": "https://nieuws.nl/algemeen/omwonenden-beoogde-locatie-kerncentrales-zeker-naar-de-rechter",
+  "route": "WebSearch gaf nieuws.nl-URL; kop/lead/tijd via WebFetch"
+ },
+ {
+  "medium": "ANP (via Welingelichte Kringen)",
+  "soort": "persbureau",
+  "gevonden": true,
+  "kop": "Opluchting in Groningen nu er geen kerncentrale komt in Eemshaven",
+  "lead": "De provincie Groningen en de gemeenten Het Hogeland en Eemsdelta zijn \"opgelucht\" dat er geen kerncentrales komen. (eerste deel van de eerste zin)",
+  "datum": "2026-12-11 16:01",
+  "url": "https://www.welingelichtekringen.nl/samenleving/opluchting-in-groningen-nu-er-geen-kerncentrale-komt-in-eemshaven",
+  "route": "WebSearch; kop/lead via WebFetch (dateline GRONINGEN (ANP)); ook als overname in RD"
+ },
+ {
+  "medium": "Hart van Nederland",
+  "soort": "commerciële tv (Talpa), aanvullend",
+  "gevonden": true,
+  "kop": "Kabinet bevestigt twee nieuwe kerncentrales in Terneuzen",
+  "lead": "Terneuzen is officieel aangewezen als voorkeurslocatie voor de bouw van twee nieuwe kerncentrales.",
+  "datum": "2026-12-11",
+  "url": "https://www.hartvannederland.nl/politiek/beleid/artikelen/terneuzen-kabinet-bevestigt-als-voorkeurslocatie-voor-nieuwe-kerncentrale",
+  "route": "Uit dossier_1; lead via Bing News RSS"
+ },
+ {
+  "medium": "Reformatorisch Dagblad",
+  "soort": "krant (christelijk), aanvullend",
+  "gevonden": true,
+  "kop": "Klimaatorganisatie: kerncentrales in Terneuzen is dure vergissing",
+  "lead": "„Een dure vergissing.” Zo noemt klimaatorganisatie WISE de keuze van het kabinet om kerncentrales te bouwen (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.rd.nl/artikel/klimaatorganisatie-kerncentrales-in-terneuzen-is-dure-vergissing",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt). Verder RD 11-12: 'Tientallen betogen voor stadhuis Terneuzen tegen kerncentrales' en 'Stroomvraag industrie Terneuzen moet groter, nog geen geld voor' (vermoedelijk ANP-overnames)"
+ },
+ {
+  "medium": "BNNVARA Vroege Vogels",
+  "soort": "publieke omroep (radio), aanvullend",
+  "gevonden": true,
+  "kop": "Kabinet: Terneuzen de locatie voor nieuwe kerncentrales",
+  "lead": "Het kabinet kiest Terneuzen als locatie voor twee nieuwe kerncentrales; de Eemshaven valt voorlopig af.",
+  "datum": "2026-12-11",
+  "url": "https://www.bnnvara.nl/vroegevogels/artikelen/kabinet-terneuzen-de-locatie-voor-nieuwe-kerncentrales",
+  "route": "Uit dossier_1; lead via Bing News RSS. Vervolg 12-12: 'WISE: Kerncentrale Terneuzen duur, vertraagd en inefficiënt'"
+ },
+ {
+  "medium": "WNL",
+  "soort": "publieke omroep, aanvullend",
+  "gevonden": true,
+  "kop": "Staatssecretaris Jo-Annes de Bat (CDA) houdt deur open voor kerncentrales in Groningen: 'Onderdeel van het gesprek'",
+  "lead": "Jo-Annes de Bat houdt de deur open voor kernenergie in Groningen: \"Of het nu om kernenergie of windprojecten (afgekapt in feed)",
+  "datum": "2026-12-13",
+  "url": "https://wnl.tv/2026/12/13/staatssecretaris-jo-annes-de-bat-cda-houdt-deur-open-voor-kerncentrales-in-groningen-ook-groningen-is-weer-onderdeel-van-dat-gesprek",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "Binnenlands Bestuur",
+  "soort": "vakblad openbaar bestuur, aanvullend",
+  "gevonden": true,
+  "kop": "Twee kerncentrales in Terneuzen? Dat wordt nog moeilijk en kostbaar",
+  "lead": "De kans is aanzienlijk dat er over vijftien jaar of langer één of twee kerncentrales staan in de polders ten westen van (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/twee-kerncentrales-in-terneuzen-dat-wordt-nog-moeilijk",
+  "route": "Uit dossier_1; lead via Bing News RSS"
+ },
+ {
+  "medium": "Omroep Zeeland",
+  "soort": "regionale publieke omroep, aanvullend",
+  "gevonden": true,
+  "kop": "De Bat na bezoek aan bewoners Paulinapolder: 'Het moeilijkste gesprek van vandaag'",
+  "lead": "De voormalig Zeeuwse gedeputeerde weet hoe gevoelig de komst van kerncentrales in de polder bij Biervliet ligt.",
+  "datum": "2026-12-11",
+  "url": "https://www.omroepzeeland.nl/nieuws/19027818/de-bat-na-bezoek-aan-bewoners-paulinapolder-het-moeilijkste-gesprek-van-vandaag",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "RTV Noord",
+  "soort": "regionale publieke omroep, aanvullend",
+  "gevonden": true,
+  "kop": "Voorlopig geen kerncentrale naar Groningen: 'Een dag waarop ons een keer recht wordt gedaan'",
+  "lead": "Staatssecretaris Jo-Annes de Bat (CDA) heeft vrijdagmiddag officieel bevestigd dat Groningen is afgevallen als locatie (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.rtvnoord.nl/politiek/1458847/voorlopig-geen-kerncentrale-naar-groningen-een-dag-waarop-ons-een-keer-recht-wordt-gedaan",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "DutchNews.nl",
+  "soort": "Engelstalig online nieuws (NL)",
+  "gevonden": true,
+  "kop": "Cabinet confirms two major nuclear plants for Zeeland",
+  "lead": "Feedbeschrijving alleen geparafraseerd ontvangen (kabinet bevestigt dat de eerste twee grote centrales bij Terneuzen komen, goedgekeurd in de ministerraad van vrijdag); geen letterlijke lead",
+  "datum": "2026-12-11",
+  "url": "https://www.dutchnews.nl/2026/12/cabinet-confirms-two-major-nuclear-plants-for-zeeland/",
+  "route": "Uit dossier_1; bevestigd in Bing News RSS (Engels)"
+ },
+ {
+  "medium": "NL Times",
+  "soort": "Engelstalig online nieuws (NL)",
+  "gevonden": true,
+  "kop": "Terneuzen residents plan lawsuit to block new nuclear plants; Groningen still an option",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://nltimes.nl/2026/12/11/terneuzen-residents-plan-lawsuit-block-new-nuclear-plants-groningen-still-option",
+  "route": "Uit dossier_1 (lead daar niet vastgelegd, niet opnieuw opgehaald)"
+ },
+ {
+  "medium": "World Nuclear News",
+  "soort": "internationaal vakmedium (nucleaire sector)",
+  "gevonden": true,
+  "kop": "Preferred location for new Dutch nuclear power plants named",
+  "lead": "Alleen parafrase beschikbaar: het kabinet meldde de Tweede Kamer dat Terneuzen in Zeeland de voorkeurslocatie is voor mogelijk twee nieuwe centrales",
+  "datum": "2026-12-11",
+  "url": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
+  "route": "Bing News RSS (Engelse query 'Terneuzen nuclear plants Netherlands')"
+ },
+ {
+  "medium": "Xinhua",
+  "soort": "Chinees staatspersbureau",
+  "gevonden": true,
+  "kop": "Dutch gov't selects Terneuzen as location for 2 new nuclear power plants",
+  "lead": "Alleen parafrase beschikbaar: de regering wees Terneuzen, gemeente in Zeeland, aan als locatie voor twee geplande centrales",
+  "datum": "2026-12-11",
+  "url": "https://english.news.cn/20261212/80204355083e4d8896a8efd25aaa01a2/c.html",
+  "route": "Bing News RSS (Engelse query)"
+ },
+ {
+  "medium": "VRT (via MSN)",
+  "soort": "Belgische publieke omroep",
+  "gevonden": true,
+  "kop": "Nieuwe Nederlandse kerncentrales komen in Terneuzen, nabij grens met België",
+  "lead": "De regering in Nederland heeft Terneuzen, in Zeeuws-Vlaanderen, aangewezen als locatie voor nieuwe kerncentrales.",
+  "datum": "2026-12-11",
+  "url": "https://www.msn.com/nl-be/nieuws/other/nieuwe-nederlandse-kerncentrales-komen-in-terneuzen-nabij-grens-met-belgië/ar-AA2jlTCH",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "De Tijd",
+  "soort": "Belgische financiële krant",
+  "gevonden": true,
+  "kop": "Kernenergie net over de grens: Nederland wil kerncentrales in Terneuzen, Frankrijk in Duinkerke",
+  "lead": "Terwijl in ons land de regering worstelt met de Franse energiereus Engie over de overname van de oude kernreactoren (afgekapt in feed)",
+  "datum": "2026-12-11",
+  "url": "https://www.tijd.be/ondernemen/milieu-energie/kernenergie-net-over-de-grens-nederland-wil-kerncentrales-in-terneuzen-frankrijk-in-duinkerke/10709147.html",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt)"
+ },
+ {
+  "medium": "Belga (via DH)",
+  "soort": "Belgisch persbureau",
+  "gevonden": true,
+  "kop": "La Haye confirme le choix du site de Terneuzen pour la construction de deux centrales",
+  "lead": "",
+  "datum": "2026-12-11",
+  "url": "https://www.dhnet.be/dernieres-depeches/2026/12/11/la-haye-confirme-le-choix-du-site-de-terneuzen-pour-la-construction-de-deux-centrales-X5AGXWACSVEIXL7LPRIOLXIRRA/",
+  "route": "Uit dossier_1 (lead niet vastgelegd)"
+ },
+ {
+  "medium": "Reuters / AP / AFP / BBC",
+  "soort": "internationale persbureaus/omroep",
+  "gevonden": false,
+  "kop": "",
+  "lead": "",
+  "datum": "",
+  "url": "",
+  "route": "Bing News RSS Engelse query 'Terneuzen nuclear plants Netherlands' leverde geen Reuters-, AP-, AFP- of BBC-item op; niet verder gezocht (actiebudget)"
+ },
+ {
+  "medium": "GeenStijl",
+  "soort": "alternatief/opinie (apart, telt niet als gevestigd)",
+  "gevonden": true,
+  "kop": "Groningen blij, kerncentrale naar: TERNEUZEN",
+  "lead": "BRONNEN hebben aan de NOS laten weten dat de kerncentrale in Terneuzen komt en BRONNEN hebben aan (afgekapt)",
+  "datum": "2026-12-08",
+  "url": "https://www.geenstijl.nl/5193456/groningen-blij-kerncentrale-naar-terneuzen",
+  "route": "Bing News RSS (bing.com/news/search?format=rss), kop en beschrijving uit feed; datum volgens feed; lead = feedbeschrijving (eerste zin, mogelijk afgekapt); buiten periode (8-12), ter informatie"
+ }
+]

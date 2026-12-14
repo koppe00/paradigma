@@ -1,0 +1,62 @@
+{
+ "id": "2026-12-11-luchtaanval-saada",
+ "regio": "Internationaal",
+ "titel": "Houthi's: zeker 55 doden bij Saudische luchtaanval op gevangenis in Saada, Jemen",
+ "gangbare_framing": "Media (Reuters, AFP, NOS) brengen het als een van de dodelijkste aanvallen sinds de oorlog tussen de door Iran gesteunde Houthi's en Saoedi-Arabië deze zomer opnieuw oplaaide, als uitloper van het conflict tussen de VS en Iran. De slachtoffercijfers komen uitsluitend van Houthi-bronnen (Saba, ministerie van Volksgezondheid) en worden consequent als zodanig toegeschreven; Reuters verifieerde wel de locatie en schade via satellietbeelden. Een Saoedische reactie op de aanval ontbreekt in alle berichtgeving; wel worden de Houthi-aanvallen op Riyad (Kingdom Tower, 13 gewonden) als context genoemd. De aanval wordt geplaatst naast een escalatie met raketten en drones van beide kanten.",
+ "kernclaims": [
+  "Saoedische luchtaanvallen troffen een detentiecentrum in Saada, Noord-Jemen; volgens Reuters op vrijdag 11 december 2026 (NOS-publicatie 12 december).",
+  "Volgens Houthi-bronnen (Saba, woordvoerder Houthi-ministerie van Volksgezondheid) zeker 55 doden en 27 gewonden; eerdere tellingen spraken van 41 en 'meer dan 50'. Niet onafhankelijk geverifieerd.",
+  "De faciliteit werd volgens Saba beheerd door de veiligheids- en inlichtingendienst; Houthi-functionaris al-Mortada: 'geen geheime gevangenis' maar een bekende plek met tientallen gevangenen.",
+  "Reuters bevestigde de locatie met satellietbeelden: schade zichtbaar op 12 december die op 10 december ontbrak.",
+  "Saoedi-Arabië (International Communication Center) heeft nog niet inhoudelijk gereageerd (Reuters).",
+  "De oorlog laaide in juli/de zomer opnieuw op na een de facto bestand sinds 2022, als uitloper van het VS-Iran-conflict (Reuters, New Arab, NOS).",
+  "Eerder die week troffen Houthi-aanvallen de Kingdom Tower in Riyad (13 gewonden volgens Saoedische civiele bescherming); de coalitie zegt raketten en drones op Riyad te hebben onderschept.",
+  "Op dezelfde locatie (Saada-gevangenis) vonden ook in 2022 en 2025 dodelijke luchtaanvallen plaats (Wikipedia-lemma's) — context, te verifiëren."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Zeker 55 doden bij Saudische luchtaanval op gevangenis in Jemen",
+   "url": "https://nos.nl/artikel/2643550-zeker-55-doden-bij-saudische-luchtaanval-op-gevangenis-in-jemen",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "Reuters (via The Spokesman-Review)",
+   "titel": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+   "url": "https://www.spokesman.com/stories/2026/dec/12/dozens-killed-in-saudi-strike-on-detention-facilit/",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "The New Arab (AFP)",
+   "titel": "Houthis say 55 killed in prison strike in Yemen",
+   "url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "Free Malaysia Today",
+   "titel": "Yemen's Houthis say more than 50 killed in prison strike",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/12/yemen-s-houthis-say-more-than-50-killed-in-prison-strike",
+   "datum": "2026-12-12"
+  },
+  {
+   "medium": "Wikipedia (context)",
+   "titel": "2025 Saada prison airstrike",
+   "url": "https://en.wikipedia.org/wiki/2025_Saada_prison_airstrike",
+   "datum": "n.v.t."
+  }
+ ],
+ "genoemde_actoren": [
+  "Woordvoerder Houthi-ministerie van Volksgezondheid",
+  "Saba (Houthi-persbureau), Al-Masirah TV",
+  "Abdulqader al-Mortada (Houthi-comité gevangenenzaken)",
+  "Saoedische civiele bescherming; Saoedisch International Communication Center",
+  "Saoedisch-geleide coalitie"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "Saoedi-Arabië/coalitie met een inhoudelijke verklaring over doel en rechtvaardiging van de aanval.",
+  "Onafhankelijke bronnen ter plaatse: ICRC, Artsen zonder Grenzen, VN (OCHA, gezant voor Jemen) over slachtoffers en wie de gevangenen waren (migranten? gedetineerden?).",
+  "Mensenrechtenorganisaties over mogelijke schending humanitair oorlogsrecht.",
+  "De internationaal erkende Jemenitische regering in Aden.",
+  "Rol van wapenleveranciers (VS/VK/EU) aan Saoedi-Arabië."
+ ]
+}

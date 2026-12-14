@@ -1,0 +1,111 @@
+{
+  "id": 7,
+  "oordeel": "Overdreven gebracht",
+  "oordeel_uitleg": "De val van de regering klopt, maar de NOS zette 'waarschijnlijk nieuwe verkiezingen' in de kop, terwijl het paleis daar niets over zei en een doorstart op 13-14 december het dominante scenario is.",
+  "claims": [
+    {
+      "claim": "Koning Filip heeft op 12 december het ontslag van premier De Wever aanvaard; de regering is gevallen en handelt de lopende zaken af.",
+      "media": ["NOS", "RTL Nieuws", "AD", "ANP (via MSN)", "de Volkskrant", "NRC", "Trouw", "AP", "AFP", "Euronews", "Al Jazeera", "ZDFheute"],
+      "oordeel": "klopt",
+      "toelichting": "Het paleiscommuniqué, identiek geciteerd door BX1 en La Libre, zegt dat de koning het ontslag heeft aanvaard en de regering heeft belast met de lopende zaken. AP bevestigt dit. Het origineel op monarchie.be is niet zelf gelezen, maar er zijn twee onafhankelijke, identieke weergaven.",
+      "bronnen": [
+        {"titel": "BX1: communiqué (12-12)", "url": "https://bx1.be/categories/politique/crise-au-federal-bart-de-wever-va-remettre-la-demission-du-gouvernement-au-roi/"},
+        {"titel": "ABC News/AP (13-12)", "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428"}
+      ]
+    },
+    {
+      "claim": "Er komen waarschijnlijk nieuwe verkiezingen; verkiezingen lijken dichterbij.",
+      "media": ["NOS", "Trouw"],
+      "oordeel": "overdreven",
+      "toelichting": "Het communiqué zegt niets over verkiezingen; de NOS leidt dat af via VRT-analist De Vadder. Voor ontbinding zijn 76 stemmen nodig, en N-VA en MR steunen die niet. CD&V en Les Engagés willen alsnog een akkoord en Vooruit stelt voorwaarden voor een doorstart. Verkiezingen blijven mogelijk, zoals NU.nl, AP, Euronews en ZDFheute ook schreven, maar 'waarschijnlijk' wordt door de stand op 14 december niet gedragen.",
+      "bronnen": [
+        {"titel": "NOS: Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen", "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen"},
+        {"titel": "DH live (13-12): la N-VA ne soutiendra pas une motion de dissolution", "url": "https://dhnet.be/actu/belgique/2026/12/13/direct-chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-IDGKL3HQX5BFBKAP3TZ6GO3WYA"},
+        {"titel": "L'Avenir/Belga (14-12): MR wil relance Arizona", "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/14/pour-le-mr-la-solution-demeure-la-relance-de-larizona-pour-ne-pas-envoyer-le-pays-dans-laventure-UP7QGSIHLRH7ZIQJVXQYECTVEE/"},
+        {"titel": "Brussels Times (14-12): Les Engagés still wants a budget deal", "url": "https://www.brusselstimes.com/belgium/2449204/les-engages-still-wants-a-belgian-budget-deal-blames-mr-and-vooruit"}
+      ]
+    },
+    {
+      "claim": "De Wever bood een maand eerder al zijn ontslag aan, maar de koning weigerde het toen.",
+      "media": ["NRC", "RTL Nieuws", "AP", "NOS"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Op 2 november bood De Wever zijn ontslag aan en hield de koning dat aan. De weigering volgde op 6 november (Paris Match, Euronews FR). De kern klopt, alleen de datum van de weigering wijkt af. Al Jazeera plaatst de weigering ten onrechte op 2 november.",
+      "bronnen": [
+        {"titel": "Paris Match (06-11): Le roi a refusé la démission", "url": "https://www.parismatch.be/actualites/politique/2026/11/06/le-roi-a-refuse-la-demission-de-bart-de-wever-IPPE6LHZGFCVHI44PQL3YGXC6E/"},
+        {"titel": "Euronews FR (06-11)", "url": "https://fr.euronews.com/2026/11/06/belgique-le-roi-refuse-la-demission-du-premier-ministre-et-demande-de-reprendre-les-negoci"}
+      ]
+    },
+    {
+      "claim": "De regering struikelde over ruim 10 miljard euro besparingen die nodig zijn om aan de Europese begrotingsregels te voldoen.",
+      "media": ["NOS", "Het Financieele Dagblad", "ABC News Australia (AP)", "Al Jazeera"],
+      "oordeel": "mist context",
+      "toelichting": "De 10 miljard euro tot 2029 en het tekort van 5,2% bbp in 2025 (Eurostat) kloppen. Het restverschil aan tafel was wel maar ongeveer 1 miljard euro (DH, Bouchez), en de Commissie oordeelde op 24 november dat België nu nog aan de vereisten van de buitensporigtekortprocedure voldoet. De druk komt vooral van het pad tot 2029, de prognoses en de rentelasten, niet van acute Europese dwang. Het FD schreef dat een 'begrotingsgat van 10 miljard' de val veroorzaakte; dat vergroot het geschil.",
+      "bronnen": [
+        {"titel": "Eurostat (22-04-2026)", "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-22042026-bp"},
+        {"titel": "Brussels Times (24-11): Belgium remains on track to meet EU budget rules", "url": "https://www.brusselstimes.com/2421536/belgium-remains-on-track-to-meet-eu-budget-rules-despite-political-crisis"},
+        {"titel": "DH/Belga (12-12)", "url": "https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/"}
+      ]
+    },
+    {
+      "claim": "Vooruit eiste hogere belastingen voor vermogenden en wees het laatste voorstel af; ook MR zei nee.",
+      "media": ["NOS", "Al Jazeera"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Dat Vooruit nee zei, is gedocumenteerd: Rousseau wees de laatste versie af (miljonairsbelasting, indexering) en vertrok als eerste (La Libre). De afwijzing door MR is betwist. Volgens La Libre kreeg Bouchez geen kans om te reageren, en alleen 'een andere bron' (DH) schrijft MR een afwijzing toe. CD&V en Les Engagés wijzen naar zowel MR als Vooruit.",
+      "bronnen": [
+        {"titel": "La Libre (12-12): Un accord était pourtant possible cette nuit", "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/12/un-accord-etait-pourtant-possible-cette-nuit-mais-vooruit-la-rejete-NHRWOVKLMFB3VE2RBFP6AF6KOU/"},
+        {"titel": "DH/Belga (12-12)", "url": "https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/"}
+      ]
+    },
+    {
+      "claim": "Volgens De Wever ontbrak de politieke wil voor een evenwichtig compromis.",
+      "media": ["NOS", "Trouw"],
+      "oordeel": "klopt",
+      "toelichting": "Het citaat staat in zijn videoboodschap (NOS, RTBF, La Libre) en is correct toegeschreven. Het is zijn lezing van de schuldvraag: Rousseau stelt dat De Wever zelf de stekker eruit trok, en CD&V en Les Engagés wijzen naar Rousseau en Bouchez. Geen van die lezingen is onafhankelijk te verifiëren.",
+      "bronnen": [
+        {"titel": "NOS (12-12)", "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen"},
+        {"titel": "BRUZZ (14-12): Rousseau blaast warm en koud", "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"}
+      ]
+    },
+    {
+      "claim": "Op tafel lagen bezuinigingen op de zorg en een btw-verhoging, waartegen werd gestaakt.",
+      "media": ["Al Jazeera"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Ingrepen in zorg en index zijn bevestigd door Rousseau (BRUZZ) en De Morgen, en grote vakbondsacties in 2025-2026 zijn gedocumenteerd. Een btw-verhoging in het laatste voorstel wordt alleen door Al Jazeera gemeld en is niet bevestigd.",
+      "bronnen": [
+        {"titel": "Al Jazeera (12-12)", "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"},
+        {"titel": "BRUZZ (14-12)", "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14"}
+      ]
+    },
+    {
+      "claim": "De val kan uitlopen op 'een potentieel einde van het land'.",
+      "media": ["NPO Radio 1"],
+      "oordeel": "niet te controleren",
+      "toelichting": "Dit is een toegeschreven inschatting van journalist Wouter Verschelden, geen feit. Dat alleen PVDA en VB winnen in de peilingen en dat het tekort boven 5% ligt, klopt, maar het einde van België is een speculatief scenario. De Belgische stand op 13-14 december wijst eerder op een poging tot doorstart.",
+      "bronnen": [
+        {"titel": "NPO Radio 1 (13-12)", "url": "https://www.nporadio1.nl/nieuws/buitenland/02650c56-c079-427e-a61d-266174530cd2/belgische-regering-gevallen-dit-kan-echt-wel-naar-een-potentieel-einde-van-het-land-gaan"}
+      ]
+    }
+  ],
+  "andere_kant": [
+    {"wie": "N-VA, MR, CD&V en Les Engagés", "belang": "Ze verliezen in de peilingen; verkiezingen nu zijn voor hen riskant", "argument": "Een doorstart (De Wever II) is de meest haalbare oplossing; verkiezingen leveren tijdverlies en jaren zonder begroting op; volgens Les Engagés kan een akkoord nog binnen drie weken", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Vooruit (Rousseau)", "belang": "Profilering als enige linkse coalitiepartij, met PVDA in de nek", "argument": "De laatste tabel legde extra lasten op index en zorg en vroeg te weinig van de sterkste schouders; een doorstart kan alleen met 'zeer duidelijke garanties' op drie punten", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Vlaams Belang (Van Grieken, Pas)", "belang": "Grootste partij in de Vlaamse peiling, wint het meest bij snelle verkiezingen", "argument": "Het woord is aan de kiezer; België is structureel onbestuurbaar", "onderbouwing": "aannemelijk"},
+    {"wie": "FIRM (Federaal Instituut voor de Rechten van de Mens)", "belang": "Bescherming van sociale grondrechten", "argument": "De Arizona-hervormingen tasten sociale rechten aan (art. 23 Grondwet, standstill), zonder grondige impactanalyse", "onderbouwing": "gedocumenteerd"},
+    {"wie": "DeWereldMorgen (Vanoost, opinie)", "belang": "Linkse kritiek op het begrotingsbeleid", "argument": "Dit is geen begrotingscrisis maar consequent neoliberaal beleid: 90% van de inspanning komt uit uitgaven, 10% uit inkomsten", "onderbouwing": "aannemelijk"}
+  ],
+  "open_vragen": [
+    "Komt er op 15 december een ontbindingsmotie, en wie dient die in?",
+    "Slaagt de doorstart, en hoe gaan N-VA, CD&V en Les Engagés om met de drie voorwaarden van Vooruit?",
+    "Welke rol speelde MR precies bij de afwijzing van het laatste voorstel?",
+    "Zat er een btw-verhoging in het laatste voorstel?",
+    "Hangt de stijging van de Belgische 10-jaarsrente boven 4% samen met de val?"
+  ],
+  "getoetste_media": ["NOS", "NPO Radio 1", "NU.nl", "RTL Nieuws", "AD", "de Volkskrant", "NRC", "Trouw", "Het Financieele Dagblad", "ANP", "AP", "ABC News Australia", "AFP", "Euronews", "Al Jazeera", "ZDFheute", "La Libre Belgique", "La DH", "BRUZZ", "The Brussels Times"],
+  "goed_gebracht": [
+    {"medium": "AP", "waarom": "Meldde het aanvaarde ontslag en schreef expliciet dat nog niet duidelijk was of verkiezingen nodig zijn."},
+    {"medium": "ZDFheute", "waarom": "Bracht de val sober en schreef 'Ob es zu Neuwahlen kommt, ist unklar'."},
+    {"medium": "NU.nl", "waarom": "Sprak in de kop van 'mogelijk nieuwe verkiezingen', wat overeenkomt met de stand van de bronnen."},
+    {"medium": "Euronews", "waarom": "Schreef de val toe aan het paleis en liet de verkiezingsvraag open."},
+    {"medium": "AFP", "waarom": "Feitelijke depêche over het aanvaarde ontslag zonder vooruit te lopen op verkiezingen."}
+  ]
+}

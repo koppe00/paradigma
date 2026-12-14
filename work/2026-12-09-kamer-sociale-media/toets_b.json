@@ -1,0 +1,100 @@
+{
+  "id": 10,
+  "oordeel": "Klopt, maar mist context",
+  "oordeel_uitleg": "De uitspraken van Kamerleden en platforms zijn juist en netjes toegeschreven, maar het stuk laat weg dat er al een concreet Europees wetsvoorstel ligt (met andere leeftijden dan genoemd), dat toezichthouders al voorlopige overtredingen vonden, en dat er een stevig privacy- en grondrechtendebat loopt over leeftijdsverificatie en het doorlichten van privéberichten.",
+  "claims": [
+    {
+      "claim": "Kamerleden zijn ontevreden over de inzet van Snapchat, TikTok en Meta; Rajkowski (VVD): 'Ik word er een beetje chagrijnig van'; Kathmann: 'Ze moeten veel meer doen.'",
+      "media": ["NOS"],
+      "oordeel": "klopt",
+      "toelichting": "Het rondetafelgesprek van de commissie Digitale Zaken vond plaats op 9 december, met Snap, TikTok, Meta, Google en de Video Games Federatie in het platformblok (Tweede Kamer). De citaten zijn gedocumenteerd in het NOS-verslag; Kathmann zit voor Pro, de nieuwe naam van GroenLinks-PvdA. Het patroon 'Kamer niet gerustgesteld' deed zich ook al voor bij een eerdere sessie in maart 2026 met dezelfde lobbyisten.",
+      "bronnen": [
+        {"titel": "Tweede Kamer: Rondetafelgesprek over sociale media en kinderrechten", "url": "https://www.tweedekamer.nl/debat_en_vergadering/uitgelicht/rondetafelgesprek-over-sociale-media-en-kinderrechten"},
+        {"titel": "NOS: Kamerleden ontevreden over 'kat-en-muisspel' op sociale media", "url": "https://nos.nl/artikel/2643039-kamerleden-ontevreden-over-kat-en-muisspel-op-sociale-media-word-er-beetje-chagrijnig-van"},
+        {"titel": "Binnenlands Bestuur: Twee werelden aan één rondetafel (maart 2026)", "url": "https://www.binnenlandsbestuur.nl/digitaal/twee-werelden-aan-een-rondetafel-in-den-haag"}
+      ]
+    },
+    {
+      "claim": "De platforms zeggen hard te werken om schadelijke content bij kinderen weg te houden; TikTok krijgt dagelijks ongeveer 100 miljoen video's en moet steeds meer op AI vertrouwen.",
+      "media": ["NOS"],
+      "oordeel": "mist context",
+      "toelichting": "Dit zijn uitspraken van de platforms zelf; het getal van 100 miljoen komt van TikTok en is niet onafhankelijk getoetst. De Europese Commissie stelde al voorlopig vast dat TikToks verslavende ontwerp de DSA schendt (februari 2026) en dat Meta kinderen onder 13 niet effectief buitenhoudt (april 2026), en loopt een formele procedure tegen Snapchat. Die bevindingen ontbreken als weegschaal voor de zelfrapportage.",
+      "bronnen": [
+        {"titel": "Commissie: voorlopige bevindingen TikTok", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"},
+        {"titel": "Commissie: voorlopige bevindingen Meta", "url": "https://digital-strategy.ec.europa.eu/nl/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13"}
+      ]
+    },
+    {
+      "claim": "Snapchat noemt de strijd tegen drugsdealers een 'kat-en-muisspel' en kan privéberichten alleen na een melding bekijken.",
+      "media": ["NOS"],
+      "oordeel": "mist context",
+      "toelichting": "De uitspraken zijn gedocumenteerd, maar 'kat-en-muisspel' is Snaps eigen metafoor, die het probleem als onvermijdelijk voorstelt; de Commissie en Bits of Freedom (handhavingsverzoek bij de ACM) kijken juist naar ontwerpkeuzes zoals vriendsuggesties en notificaties. Ook ontbreekt dat de Europese privacytoezichthouder EDPS waarschuwt tegen het doorlichten van privéberichten van jongeren: de Kamer vraagt hier om iets waar een EU-toezichthouder voor waarschuwt.",
+      "bronnen": [
+        {"titel": "Commissie: DSA-onderzoek naar Snapchat", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-snapchats-compliance-child-protection-rules-under-digital-services-act"},
+        {"titel": "Bits of Freedom: handhavingsverzoek Snapchat", "url": "https://www.bitsoffreedom.nl/2026/03/26/we-filed-a-request-for-enforcement-with-regards-to-snapchat/"},
+        {"titel": "netzpolitik.org over de EDPS-opinie", "url": "https://netzpolitik.org/2026/kids-act-eu-datenschutzbehoerde-warnt-vor-alterskontrollen/"}
+      ]
+    },
+    {
+      "claim": "Uit nieuw LUMC-onderzoek blijkt dat jongeren nicotineproducten nog altijd makkelijk via Snapchat kopen, soms via dealers die de app als vriend voorstelt.",
+      "media": ["NOS"],
+      "oordeel": "niet te controleren",
+      "toelichting": "Na vijf gerichte zoekpogingen is geen publicatie, persbericht, methode of steekproef van het LUMC-onderzoek gevonden; de NOS noemt geen aantallen. Het beeld is wel aannemelijk: het past bij het DSA-onderzoek naar Snapchat (dat ook vapes en drugs betreft), het Pointer-onderzoek naar Snapchatdealers (juni 2026) en de klacht van artsen bij de ACM (2025).",
+      "bronnen": [
+        {"titel": "NOS-video: Jonna en Francesca maken zich zorgen over vape-dealers op Snapchat", "url": "https://nos.nl/l/2643103"},
+        {"titel": "Pointer: CDA geschokt door onderzoek naar Snapchatdealers", "url": "https://pointer.kro-ncrv.nl/cda-geschokt-onderzoek-pointer-snapchatdealers-platforms-verantwoordelijkheid-nemen-overheid-ingrijpen"},
+        {"titel": "ACM en Europese Commissie bundelen krachten bij DSA-onderzoek naar Snapchat", "url": "https://www.acm.nl/nl/publicaties/acm-en-europese-commissie-bundelen-krachten-bij-dsa-onderzoek-naar-snapchat"}
+      ]
+    },
+    {
+      "claim": "Meta steunt een Europees socialemediaverbod voor kinderen tot en met 14 jaar, maar waarschuwt tegen een 'lappendeken' van nationale regels.",
+      "media": ["NOS"],
+      "oordeel": "mist context",
+      "toelichting": "Haveman zei dit volgens de NOS mondeling. Het schriftelijke Meta-paper voor het gesprek noemt geen minimumleeftijd, en pleit vooral voor leeftijdssignalen op apparaatniveau en de EU-app, waarmee de verificatielast deels naar besturingssystemen en app stores verschuift. Meta wordt bovendien zelf voorlopig verweten zijn huidige grens van 13 jaar niet te handhaven; de steun voor een grens is dus geen uitspraak tegen het eigen belang in.",
+      "bronnen": [
+        {"titel": "Meta, position paper rondetafelgesprek", "url": "https://www.tweedekamer.nl/downloads/document?id=2026D61229"},
+        {"titel": "Commissie: voorlopige bevindingen Meta", "url": "https://digital-strategy.ec.europa.eu/nl/news/commission-preliminarily-finds-meta-breach-digital-services-act-failing-prevent-minors-under-13"}
+      ]
+    },
+    {
+      "claim": "De Europese Commissie werkt aan een socialemediaverbod voor kinderen van 14 jaar en jonger.",
+      "media": ["NOS"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Er ligt sinds 17 september 2026 een concreet voorstel (de Kids Act): een verbod op accounts onder 13 jaar, voor 13 en 14 jaar alleen een account onder ouderlijk toezicht, en vanaf 15 jaar een eigen account. Het kabinet steunt een grens van 15 jaar in beginsel, en de Raad houdt in zijn compromis van 3 december ook vast aan 15. De richting klopt, maar 'verbod voor 14 en jonger' is onnauwkeurig en 'werkt aan' onderschat hoe ver het traject is.",
+      "bronnen": [
+        {"titel": "Kids Act FAQ", "url": "https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained"},
+        {"titel": "BNC-fiche EU KIDS Act (30 oktober 2026)", "url": "https://zoek.officielebekendmakingen.nl/kst-1280669.pdf"},
+        {"titel": "Lisbon Council: Kids Act Journey", "url": "https://socialmediaban.lisboncouncil.net/kids-act-journey"}
+      ]
+    },
+    {
+      "claim": "Er lopen EU-onderzoeken naar grooming op Snapchat en naar verslavend ontwerp bij TikTok.",
+      "media": ["NOS"],
+      "oordeel": "klopt grotendeels",
+      "toelichting": "Het Snapchat-onderzoek (formele DSA-procedure, maart 2026) is breder dan grooming en gaat ook over drugs, vapes en alcohol; de ACM is mede-onderzoeker. Bij TikTok is het verder dan 'onderzoek': de Commissie kwam in februari 2026 al met voorlopige bevindingen dat het ontwerp de DSA schendt.",
+      "bronnen": [
+        {"titel": "Commissie: DSA-onderzoek naar Snapchat", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-snapchats-compliance-child-protection-rules-under-digital-services-act"},
+        {"titel": "Commissie: voorlopige bevindingen TikTok", "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act"}
+      ]
+    }
+  ],
+  "andere_kant": [
+    {"wie": "Platforms (Snap, TikTok, Meta)", "belang": "Regulering en aansprakelijkheid beperken; verificatielast naar app stores, ouders of de EU-app verschuiven", "argument": "De schaal is enorm, privéberichten zijn beschermd, en één Europese regel is beter dan nationale lappendekens.", "onderbouwing": "aannemelijk"},
+    {"wie": "EDPS (Europese privacytoezichthouder)", "belang": "Institutionele bewaker van grondrechten, geen commercieel belang", "argument": "Steunt het doel, maar leeftijdscontroles zijn te breed, te omzeilen, sluiten mensen uit, en er dreigt doorlichting van privéberichten van jongeren.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Bits of Freedom, Privacy First, EDRi, EFF, Mozilla, Internet Society", "belang": "Missie en pleitrol; enkele medeondertekenaars (VPN-bedrijven) hebben een omzetbelang", "argument": "Pak verslavend en manipulatief ontwerp aan in plaats van leeftijdsgrenzen die iedereen verplichten tot verificatie.", "onderbouwing": "aannemelijk"},
+    {"wie": "Kabinet (staatssecretaris Aerdts)", "belang": "Regelgevende rol en politiek krediet bij ouders", "argument": "Steunt een grens van 15 jaar in beginsel, maar ziet risico's voor privacy en vrijheid van meningsuiting; verificatie moet privacyvriendelijk en de wallet vrijwillig zijn.", "onderbouwing": "gedocumenteerd"},
+    {"wie": "Forum voor Democratie (Al Biyati)", "belang": "Soevereinistische agenda; bereikt kiezers vooral via sociale media", "argument": "Opvoeding is aan ouders; verificatie is een inbreuk op privacy en een opstap naar een Europese digitale identiteit.", "onderbouwing": "speculatief"},
+    {"wie": "Kinderrechtenjuristen (Liefaard) en NJi", "belang": "Kinderrechten", "argument": "Reguleren is beter dan een leeftijdsgrens, gezien de participatie- en informatierechten van kinderen.", "onderbouwing": "aannemelijk"}
+  ],
+  "open_vragen": [
+    "Wat zijn methode, steekproef en cijfers van het LUMC-onderzoek, en is het gepubliceerd?",
+    "Wat levert het commissiedebat met Aerdts op 16 december op?",
+    "Wat staat er in het position paper van Snap, en wat doet de ACM met het handhavingsverzoek van Bits of Freedom?",
+    "Hoe verhouden de Kamerwens om meer te modereren en de EDPS-waarschuwing tegen het doorlichten van privéberichten zich tot elkaar?",
+    "Berichtten andere gevestigde media over het gesprek van 9 december?"
+  ],
+  "getoetste_media": ["NOS"],
+  "goed_gebracht": [
+    {"medium": "NOS", "waarom": "Schreef alle beweringen correct toe aan de betrokken Kamerleden, platforms en het LUMC, zonder ze als vaststaand feit te brengen; de tekortkoming zit in ontbrekende context, niet in de zekerheid."}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-11-match-act-asml",
+ "regio": "NL",
+ "titel": "Amerikaanse MATCH Act met grote gevolgen voor ASML vertraagd na stemming over defensiebegroting",
+ "gangbare_framing": "Media brengen het als 'onverwacht uitstel' voor ASML: de MATCH Act, die als onderdeel van de Amerikaanse defensiebegroting (NDAA) de export en het onderhoud van ook oudere chipmachines naar China verder zou beperken en bondgenoten tot gelijke regels zou dwingen, is nog niet aangenomen. Benadrukt wordt dat het uitstel niets met de chipregels te maken heeft maar met een opstand van Republikeinen tegen verlenging van een afluisterwet en Democratisch verzet tegen de begroting. De Nederlandse invalshoek staat centraal: minister Sjoerdsma lobbyde in Washington tegen de wet en waarschuwt voor ernstige economische gevolgen. De algemene verwachting is dat de wet later toch wordt aangenomen.",
+ "kernclaims": [
+  "Het Huis van Afgevaardigden stemde op 10 december 2026 met 224 tegen 197 tegen de procedureregel om het debat over de NDAA te openen (EUobserver; aiweekly noemt 224-197).",
+  "14 Republikeinen stemden tegen vanwege een driejarige verlenging van een surveillancewet; Democraten waren tegen de begroting (EUobserver, NL Times, NOS).",
+  "De MATCH Act zou ASML verbieden ook oudere (DUV-)technologie naar China te exporteren en reeds geleverde machines daar te onderhouden (NL Times).",
+  "De wet verplicht bondgenoten zoals Nederland en Japan om vergelijkbare beperkingen in te voeren, op straffe van Amerikaanse maatregelen (NOS, NL Times).",
+  "China is dit jaar goed voor ca. 20% van ASML's omzet (EUobserver); JPMorgan schat omzetverlies van 10% in 2028 bij wegvallen China (NL Times).",
+  "Minister Sjoerdsma (Buitenlandse Handel) lobbyde in Washington; zegt dat Nederland al de strengste exportcontrole heeft en dat het kabinet met Europese partners in actie komt bij aanname (NOS).",
+  "Volgens NOS hebben de Democraten vanaf januari een meerderheid in Huis én Senaat — te verifiëren.",
+  "Maandag 14 december wordt opnieuw over de begroting gesproken in een Huiscommissie (NOS, NL Times).",
+  "NL Times: de wet kreeg steun na berichten over een affaire van Nvidia-topman Jensen Huang met een mogelijke Chinese spion — opvallende claim, te verifiëren."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Wetsvoorstel VS met grote gevolgen voor ASML onverwacht nog niet aangenomen",
+   "url": "https://nos.nl/artikel/2643277-wetsvoorstel-vs-met-grote-gevolgen-voor-asml-onverwacht-nog-niet-aangenomen",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "EUobserver",
+   "titel": "US chip restrictions on ASML, Europe's most valuable company, stall after Republican revolt on defence bill",
+   "url": "https://euobserver.com/255441/us-chip-restrictions-on-asml-europes-most-valuable-company-stall-after-republican-revolt-on-defence-bill/",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "NL Times",
+   "titel": "Unexpected hope: U.S. Congress delays bill that will further restrict ASML exports",
+   "url": "https://nltimes.nl/node/93799",
+   "datum": "2026-12-11"
+  },
+  {
+   "medium": "The Next Web",
+   "titel": "Dutch minister heads to Washington as MATCH Act joins US defence bill",
+   "url": "https://thenextweb.com/news/match-act-asml-defence-bill-dutch-minister-washington",
+   "datum": "onbekend (dec 2026)"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Beurzen omlaag, Nvidia op niveau van voor terugkeer Huang",
+   "url": "https://nos.nl/artikel/2643290-beurzen-omlaag-nvidia-op-niveau-van-voor-terugkeer-huang",
+   "datum": "2026-12-11"
+  }
+ ],
+ "genoemde_actoren": [
+  "Sjoerd Sjoerdsma (minister Buitenlandse Handel)",
+  "Sebastian Reyn (ASML, head of geopolitical affairs)",
+  "ASML (bedrijfsreacties)",
+  "JPMorgan-analisten",
+  "Republikeinse en Democratische Huisleden (als groep)",
+  "China (waarschuwing, niet geciteerd)"
+ ],
+ "ontbrekend_perspectief_vermoeden": [
+  "De indieners/voorstanders van de MATCH Act in het Congres en hun veiligheidsargumenten.",
+  "Japanse overheid/Tokyo Electron als tweede getroffen bondgenoot.",
+  "Chinese overheid of afnemers (directe reactie).",
+  "Europese Commissie (handelsbevoegdheid, exportcontroles op EU-niveau).",
+  "Onafhankelijke experts over effectiviteit van exportcontroles en Chinese inhaalslag; werknemers/toeleveranciers in de Brainport-regio."
+ ]
+}

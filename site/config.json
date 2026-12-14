@@ -1,9 +1,9 @@
 {
  "naam": "Paradigma",
- "concept": true,
+ "concept": false,
  "uitgever": "",
  "contact": "",
  "steun_url": "",
- "advertenties": false,
+ "advertenties": true,
  "tagline": "Het nieuws gecheckt van alle kanten"
 }

@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paradigma – Het nieuws gecheckt van alle kanten</title>
@@ -211,7 +212,7 @@ function archive(){
   const by={};for(const a of D.articles){const k=a.published.split('T')[0];(by[k]=by[k]||[]).push(a)}
   view.innerHTML=`<article class="art read"><h1>Archief</h1>${Object.keys(by).sort().reverse().map(k=>`<h2 class="part">${cap(fmt(k))}</h2><ul class="arch">${by[k].map(a=>`<li><a href="#a-${esc(a.id)}"><b>${esc(a.title)}</b></a> ${vtag(a.verdict)}<small>${esc(kick(a))}${a.updated?' · bijgewerkt':''}</small></li>`).join('')}</ul>`).join('')}</article>`;
 }
-function load(id){if(A[id])return Promise.resolve(A[id]);return fetch('a/'+encodeURIComponent(id)+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>A[id]=j)}
+function load(id){if(A[id])return Promise.resolve(A[id]);return fetch('a/'+encodeURIComponent(id)+'.json?v='+encodeURIComponent(D.built)).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>A[id]=j)}
 function route(){
   if(!D)return;
   const h=(location.hash||'#home').slice(1);
@@ -225,7 +226,7 @@ function route(){
 }
 let last='';
 addEventListener('hashchange',()=>{if(location.hash==='#claims'){document.getElementById('claims')?.scrollIntoView({behavior:'smooth'});try{history.replaceState(null,'',last||'#home')}catch(e){}return}last=location.hash;route()});
-fetch('data.json').then(r=>r.json()).then(j=>{D=j;catNav();document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;document.getElementById('tag').textContent=C().tagline||'';if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
+fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(j=>{D=j;catNav();document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;document.getElementById('tag').textContent=C().tagline||'';if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
 }
 </script>
 </body>

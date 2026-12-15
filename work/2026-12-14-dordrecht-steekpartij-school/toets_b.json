@@ -1,0 +1,214 @@
+{
+ "id": "2026-12-14-dordrecht-steekpartij-school",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De feiten over incident, slachtoffer en aanhoudingen kloppen met de politie; de NOS-kop is een leerlingcitaat over beleving en 'middelbare school' (VRT) is slordig, maar geen kernfout.",
+ "claims": [
+  {
+   "claim": "Maandag 14 december rond 11.30 uur vond een steekincident plaats op een school aan de Patersweg in Dordrecht.",
+   "media": [
+    "Politie.nl",
+    "NOS",
+    "BNR",
+    "Drimble (aggregator, NOS-bericht)"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "De politie noemt tijd en locatie letterlijk; NOS en RTV Dordrecht komen overeen. Dat het om het Da Vinci College gaat, komt uit media, niet uit de politiepagina.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    },
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  },
+  {
+   "claim": "Het 17-jarige slachtoffer overleed ter plaatse ondanks reanimatie.",
+   "media": [
+    "Politie.nl",
+    "NOS",
+    "Drimble (aggregator, NOS-bericht)",
+    "BNR"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Politie bevestigt leeftijd en overlijden na reanimatie. Woongemeenten zijn bewust weggelaten: ze zijn voor het begrip niet nodig bij een minderjarige.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    }
+   ]
+  },
+  {
+   "claim": "Twee 17-jarige verdachten zijn aangehouden, één in de school en één later buiten Dordrecht.",
+   "media": [
+    "Politie.nl",
+    "NOS",
+    "BNR"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Politie meldt twee 17-jarige aangehouden jongens; ieders rol is niet bekendgemaakt. Het zijn verdachten, geen veroordeelden, en de media brengen dat zo.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    },
+    {
+     "titel": "DordtCentraal, 14-12-2026",
+     "url": "https://dordtcentraal.nl/112-nieuws/slachtoffer-en-beide-verdachten-van-steekpartij-da-vinci-zijn-17-jaar-oud/"
+    }
+   ]
+  },
+  {
+   "claim": "Het motief is onbekend en een Team Grootschalige Opsporing onderzoekt toedracht en motief.",
+   "media": [
+    "Politie.nl"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt",
+   "toelichting": "Volgens de politie, stand maandagavond. Over wapen, aanleiding en onderlinge relatie is niets officieels gevonden; het dossier heeft dinsdag geen update kunnen lezen.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    }
+   ]
+  },
+  {
+   "claim": "Slachtoffer en verdachten waren leerling van de school.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "niet te controleren",
+   "toelichting": "Leerlingen zeggen dat het slachtoffer er leerling was, maar de politie bevestigde dat niet. DordtCentraal spreekt over alle drie van een vermoeden. Als feit brengen gaat verder dan de bronnen.",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    },
+    {
+     "titel": "DordtCentraal, 14-12-2026",
+     "url": "https://dordtcentraal.nl/112-nieuws/slachtoffer-en-beide-verdachten-van-steekpartij-da-vinci-zijn-17-jaar-oud/"
+    }
+   ]
+  },
+  {
+   "claim": "Leerlingen zaten opgesloten in lokalen en mochten niet naar buiten.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Een leerling vertelt dat men het lokaal niet uit mocht, ook niet naar de wc. De politie zegt dat leerlingen eerst binnenbleven en later begeleid naar buiten gingen. 'Opgesloten' is gekleurder dan 'moesten binnenblijven'.",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643855-schokgolf-en-angst-in-dordrecht-na-steekpartij-je-voelt-je-niet-meer-veilig-buiten"
+    },
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    }
+   ]
+  },
+  {
+   "claim": "Studenten voelen zich niet meer veilig buiten (NOS-kop: 'Je voelt je niet meer veilig buiten').",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Het is het citaat van enkele leerlingen, deels van een naburige school, en toont beleving. Het zegt niets over structurele onveiligheid; cijfers laten juist minder jeugdverdachten zien (147 naar 130 per 10.000, 2022-2025), al nam het aantal afgepakte wapens toe (2.300 in 2025 tegen ruim 1.800 in 2022).",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643855-schokgolf-en-angst-in-dordrecht-na-steekpartij-je-voelt-je-niet-meer-veilig-buiten"
+    },
+    {
+     "titel": "CBS, 2026",
+     "url": "https://www.cbs.nl/nl-nl/nieuws/2026/13/opnieuw-minder-minderjarige-verdachten"
+    },
+    {
+     "titel": "NOS, 12-5-2026",
+     "url": "https://nos.nl/artikel/2614117-politie-pakt-meer-wapens-af-van-minderjarigen-vooral-verboden-steekwapens"
+    }
+   ]
+  },
+  {
+   "claim": "Het incident vond plaats op een 'middelbare school' (VRT-kop).",
+   "media": [
+    "VRT NWS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Het is een mbo-instelling, wat NOS en Drimble wel zo noemen. Alleen de kop uit een zoekresultaat is gezien; 'middelbare school' is in Vlaanderen een ruime term, maar vaag voor een mbo met 17-plussers.",
+   "bronnen": [
+    {
+     "titel": "VRT NWS (alleen kop uit zoekresultaat)",
+     "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/dode-bij-steekpartij-in-middelbare-school-in-dordrecht/"
+    },
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Burgemeester Mol",
+   "belang": "Bestuurder, verantwoordelijk voor veiligheid in de stad",
+   "argument": "Na de bijeenkomst zei hij dat er terechte vragen over veiligheid op school zijn gesteld.",
+   "onderbouwing": "DordtCentraal; welke maatregelen de school had is niet gevonden."
+  },
+  {
+   "wie": "Privacyjurist Ritsema van Eck, Privacy First, LAKS",
+   "belang": "Bescherming van privacy en leerlingenrechten",
+   "argument": "Onaangekondigde kluiscontroles zonder concrete aanwijzing gaan te ver; controle bij een concrete tip is wel te rechtvaardigen.",
+   "onderbouwing": "Uit 2022 over het voortgezet onderwijs, geen reactie op Dordrecht en geen voorstel nu bekend."
+  },
+  {
+   "wie": "Kritische reageerders op sociale media (zwak onderbouwd)",
+   "belang": "Onbekend; niet genoemd",
+   "argument": "De eerste reactie van de school noemde nabestaanden niet expliciet.",
+   "onderbouwing": "Alleen een entertainmentsite; de critici zijn anoniem, dus onbevestigd."
+  },
+  {
+   "wie": "Politie",
+   "belang": "Rust voor het onderzoek en aandacht voor handhaving",
+   "argument": "Meer afgepakte wapens bij minderjarigen zegt niet hoe groot het wapenbezit is; meer aandacht kan meespelen.",
+   "onderbouwing": "NOS, 12-5-2026."
+  }
+ ],
+ "open_vragen": [
+  "Motief, toedracht, wapen en ieders rol.",
+  "Zijn slachtoffer en verdachten leerling van deze school, en was er een eerder signaal?",
+  "Wanneer worden de verdachten voorgeleid en wat beslist de rechter-commissaris?",
+  "Welk veiligheidsbeleid had de school en wanneer gaan de lessen weer door?",
+  "Stand van wetsvoorstel 36777 en de aangekondigde zorgplicht voor het mbo.",
+  "Is er sinds maandagavond een update van politie of OM?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "Politie.nl",
+  "BNR",
+  "Drimble (aggregator, NOS-bericht)",
+  "VRT NWS"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Politie.nl",
+   "waarom": "Brengt feiten sober, noemt geen namen en zegt open dat het motief nog onderzocht wordt."
+  },
+  {
+   "medium": "NOS",
+   "waarom": "Attribueert onrust en angst aan studenten, scheidt het leerlinggetuigenis van wat de politie bevestigt en noemt de school correct een mbo."
+  }
+ ]
+}

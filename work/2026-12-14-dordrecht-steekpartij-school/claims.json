@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-14-dordrecht-steekpartij-school",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De feiten in de gelezen berichten van de NOS komen overeen met de politie; de kop over onveiligheid is een ingekorte versie van wat een leerling van een andere school zei, al ontbreken cijfers die dat gevoel in perspectief zetten.",
+ "claims": [
+  {
+   "claim": "Op maandag 14 december was er rond 11.30 uur een steekincident op een mbo-school in Dordrecht.",
+   "media": [
+    "Politie.nl",
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "De politie noemt dag, tijd en plaats, en de NOS meldt hetzelfde. Dat het om een mbo-school gaat, komt uit de NOS; de politie spreekt over een school.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    },
+    {
+     "titel": "NOS, 14-12-2026, bijgewerkt 19.14",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  },
+  {
+   "claim": "Een 17-jarige jongen overleed ter plaatse, ondanks reanimatie.",
+   "media": [
+    "Politie.nl",
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "De politie bevestigt leeftijd, reanimatie en overlijden. Omdat het slachtoffer minderjarig is, laten we verdere persoonlijke gegevens weg.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    },
+    {
+     "titel": "NOS, 14-12-2026, bijgewerkt 19.14",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  },
+  {
+   "claim": "Twee 17-jarige verdachten zijn aangehouden.",
+   "media": [
+    "Politie.nl",
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "De politie hield één verdachte kort na het incident aan en de andere later. Ieders rol is niet bekendgemaakt. Het zijn verdachten, geen daders, en zo staat het ook in de berichten.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    },
+    {
+     "titel": "NOS, 14-12-2026, bijgewerkt 19.14",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  },
+  {
+   "claim": "Het motief is nog onbekend; een Team Grootschalige Opsporing onderzoekt toedracht en motief.",
+   "media": [
+    "Politie.nl"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt",
+   "toelichting": "Dit is de stand van maandagavond volgens de politie. Over wapen, aanleiding en onderlinge relatie is geen officiële informatie gevonden.",
+   "bronnen": [
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    }
+   ]
+  },
+  {
+   "claim": "Het slachtoffer was leerling van de school.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "niet te controleren",
+   "toelichting": "Leerlingen zeggen dit tegen de NOS; de politie bevestigde het niet. Ook of de verdachten er leerling waren, is niet officieel bevestigd. Het mag dus niet als feit worden gebracht.",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026, bijgewerkt 19.14",
+     "url": "https://nos.nl/artikel/2643793-dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt"
+    }
+   ]
+  },
+  {
+   "claim": "Leerlingen mochten na het incident het lokaal niet uit.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Een leerling vertelt dit aan de NOS. De politie bevestigt dat leerlingen eerst in de school bleven en later begeleid naar buiten gingen, maar niet hoe het per lokaal ging. 'Moesten binnenblijven' past beter bij de bronnen dan 'opgesloten'.",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643855-schokgolf-en-angst-in-dordrecht-na-steekpartij-je-voelt-je-niet-meer-veilig-buiten"
+    },
+    {
+     "titel": "Politie, 14-12-2026",
+     "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html"
+    }
+   ]
+  },
+  {
+   "claim": "Leerlingen voelen zich niet meer veilig (NOS-kop: 'Je voelt je niet meer veilig buiten').",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "De kop is een ingekorte variant van wat een leerling van een andere school zei en toont wat enkele leerlingen voelen. Het bewijst geen structurele onveiligheid. Cijfers wijzen niet één kant op: in 2022 voelde 81% van de mbo-studenten zich veilig en daalde het aantal minderjarige verdachten tussen 2022 en 2025 van 147 naar 130 per 10.000, maar de politie nam in 2025 vaker een wapen af van minderjarigen (2.300 keer, tegen ruim 1.800 in 2022).",
+   "bronnen": [
+    {
+     "titel": "NOS, 14-12-2026",
+     "url": "https://nos.nl/artikel/2643855-schokgolf-en-angst-in-dordrecht-na-steekpartij-je-voelt-je-niet-meer-veilig-buiten"
+    },
+    {
+     "titel": "Kamerbrief, 15-1-2025",
+     "url": "https://www.eerstekamer.nl/behandeling/20250115/brief_regering_beleidsreactie_2/document3/f=/vmk6oi9jsjmi.pdf"
+    },
+    {
+     "titel": "CBS, 2026 (deels gelezen)",
+     "url": "https://www.cbs.nl/nl-nl/nieuws/2026/13/opnieuw-minder-minderjarige-verdachten"
+    },
+    {
+     "titel": "NOS, 12-5-2026",
+     "url": "https://nos.nl/artikel/2614117-politie-pakt-meer-wapens-af-van-minderjarigen-vooral-verboden-steekwapens"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Burgemeester van Dordrecht",
+   "belang": "Bestuurlijk verantwoordelijk voor de openbare orde en het vertrouwen in de stad",
+   "argument": "Op de bijeenkomst na het incident zijn vragen over veiligheid op school gesteld; de burgemeester zei die zorgen goed te begrijpen (parafrase).",
+   "onderbouwing": "DordtCentraal, 14-12-2026. Welke maatregelen de school had, is niet gevonden."
+  },
+  {
+   "wie": "Privacyjurist Ritsema van Eck, Privacy First en LAKS (in 2022)",
+   "belang": "Privacy en rechten van leerlingen",
+   "argument": "Onaangekondigde kluiscontroles zonder concrete aanwijzing gaan te ver. Bij een concrete tip vond de jurist controle wel te rechtvaardigen.",
+   "onderbouwing": "Privacynieuws, 15-12-2022. Het ging over het voortgezet onderwijs en is geen reactie op Dordrecht; er is nu ook geen voorstel voor controles gevonden."
+  },
+  {
+   "wie": "Politie (over wapens bij minderjarigen)",
+   "belang": "Aandacht voor handhaving",
+   "argument": "Meer afgepakte wapens toont niet hoe groot het wapenbezit is; meer aandacht kan meespelen.",
+   "onderbouwing": "NOS, 12-5-2026."
+  }
+ ],
+ "open_vragen": [
+  "Wat waren motief en toedracht, en wat was ieders rol?",
+  "Waren slachtoffer en verdachten leerling van deze school, en was er een eerder signaal?",
+  "Wanneer worden de verdachten voorgeleid en wat beslist de rechter-commissaris?",
+  "Welk veiligheidsbeleid had de school, en wanneer gaan de lessen weer door?",
+  "Is er sinds maandagavond een update van politie of OM?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "Politie.nl"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "NOS",
+   "waarom": "Schrijft de onrust toe aan leerlingen en meldt dat de politie niet bevestigde dat het slachtoffer leerling was."
+  },
+  {
+   "medium": "Politie.nl",
+   "waarom": "Meldt sober wat vaststaat en zegt open dat het motief nog wordt onderzocht."
+  }
+ ],
+ "toetsing": {
+  "a": "Klopt, maar mist context",
+  "b": "Klopt grotendeels",
+  "eind": "Klopt grotendeels"
+ },
+ "motivering": "Beide toetsers vinden dat de feiten kloppen en dat cijfers over veiligheid ontbreken. Toetser A vond dat gemis zwaar genoeg voor 'mist context'; wij niet, omdat de kop herkenbaar op een leerlingcitaat teruggaat en de cijfers geen eenduidig ander beeld geven. Bij twijfel kiezen we het minst zware oordeel, dat vooral op de NOS rust: andere grote media konden we niet lezen, en van media waarvan we alleen een kop zagen, geven we geen oordeel."
+}

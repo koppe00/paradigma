@@ -1,0 +1,72 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Schokgolf en angst in Dordrecht na steekpartij: 'Je voelt je niet meer veilig buiten'",
+  "lead": "De gewelddadige gebeurtenis op een mbo-school in Dordrecht maakt veel los. Studenten zeggen dat de sfeer op school onrustig en chaotisch was.",
+  "datum": "2026-12-14",
+  "url": "https://nos.nl/artikel/2643855-schokgolf-en-angst-in-dordrecht-na-steekpartij-je-voelt-je-niet-meer-veilig-buiten",
+  "route": "WebSearch + WebFetch, volledig gelezen"
+ },
+ {
+  "medium": "Politie.nl",
+  "soort": "bron (overheid)",
+  "gevonden": true,
+  "kop": "17-jarige jongen overleden na steekincident in school in Dordrecht, twee verdachten aangehouden",
+  "lead": "Op maandag 14 december, rond 11.30 uur, vond een steekincident plaats op een school aan de Patersweg in Dordrecht. Het slachtoffer werd gereanimeerd maar overleed ter plaatse. Er zijn twee verdachten aangehouden.",
+  "datum": "2026-12-14",
+  "url": "https://www.politie.nl/nieuws/2026/december/14/07-17-jarige-jongen-overleden-na-steekincident-in-school-in-dordrecht-twee-verdachten-aangehouden.html",
+  "route": "WebFetch, volledig gelezen"
+ },
+ {
+  "medium": "BNR",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Persoon overleden na steekincident op school Dordrecht, twee aanhoudingen",
+  "lead": "alleen kop gezien (startpagina)",
+  "datum": "2026-12-14",
+  "url": "https://www.bnr.nl/nieuws/nieuws-politiek/10617030/persoon-overleden-na-steekpartij-op-school-dordrecht-twee-aanhoudingen",
+  "route": "alleen-kop"
+ },
+ {
+  "medium": "Drimble (aggregator, NOS-bericht)",
+  "soort": "aggregator",
+  "gevonden": true,
+  "kop": "Dode (17) door steekpartij op mbo-school Dordrecht, 17-jarige verdachten opgepakt",
+  "lead": "In Dordrecht is een steekpartij geweest op een mbo-school. Het 17-jarige slachtoffer is overleden, ondanks een reanimatiepoging.",
+  "datum": "2026-12-15",
+  "url": "https://drimble.nl/regio/zuid-holland/drechtsteden/108911721/dode-17-door-steekpartij-op-mbo-school-dordrecht-17-jarige-verdachten-opgepakt.html",
+  "route": "WebFetch"
+ },
+ {
+  "medium": "VRT NWS",
+  "soort": "gevestigd (BE)",
+  "gevonden": false,
+  "kop": null,
+  "lead": null,
+  "datum": null,
+  "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/dode-bij-steekpartij-in-middelbare-school-in-dordrecht/",
+  "route": "robots_disallowed; kop uit zoekresultaat: Dode bij steekpartij in middelbare school in Dordrecht, twee 'jeugdige' verdachten opgepakt"
+ },
+ {
+  "medium": "Reformatorisch Dagblad",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": null,
+  "lead": null,
+  "datum": null,
+  "url": "https://www.rd.nl/artikel/slachtoffer-overleden-na-steekincident-bij-mbo-school-in-dordrecht",
+  "route": "robots_disallowed"
+ },
+ {
+  "medium": "NU.nl / RTL Nieuws / AD / Volkskrant / NRC / Trouw / FD / Telegraaf / ANP",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": null,
+  "lead": null,
+  "datum": null,
+  "url": "",
+  "route": "niet bereikbaar of niet in zoekresultaten gevonden (zoekactie met domeinfilter geweigerd)"
+ }
+]

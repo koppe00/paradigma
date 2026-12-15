@@ -1,0 +1,62 @@
+[
+ {
+  "medium": "Accountancy Vanmorgen",
+  "soort": "vakmedium",
+  "gevonden": true,
+  "kop": "Eerste Kamer heeft nog waslijst aan vragen over novelle box 3",
+  "lead": "De Eerste Kamer behandelt dinsdag de aanpassing van de vermogenswinstbelasting in box 3 per 2029. Of die het haalt, is nog de vraag.",
+  "datum": "2026-12-14",
+  "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3",
+  "route": "WebFetch, gelezen"
+ },
+ {
+  "medium": "Newsbit",
+  "soort": "vakmedium/online",
+  "gevonden": true,
+  "kop": "Eerste Kamer stemt 15 december over box 3: zoveel betaal je straks over spaargeld, aandelen en crypto",
+  "lead": "De Eerste Kamer stemt naar verwachting op dinsdag 15 december over het nieuwe box 3-stelsel, dat vanaf 2029 moet ingaan.",
+  "datum": "2026-12-12",
+  "url": "https://newsbit.nl/eerste-kamer-stemt-15-december-over-box-3-zoveel-betaal-je-straks-over-spaargeld-aandelen-en-crypto/",
+  "route": "WebFetch, gelezen"
+ },
+ {
+  "medium": "Investing Nomads",
+  "soort": "vakmedium/online",
+  "gevonden": true,
+  "kop": "Box 3 in de Eerste Kamer: valt het besluit op 15 december?",
+  "lead": "De Eerste Kamer wil op 15 december 2026 stemmen over het nieuwe box 3-stelsel.",
+  "datum": "2026-11-19",
+  "url": "https://investingnomads.nl/box-3-eerste-kamer/",
+  "route": "WebFetch, gelezen"
+ },
+ {
+  "medium": "NieuwRechts.nl",
+  "soort": "alternatief",
+  "gevonden": true,
+  "kop": "Box 3: Eerste Kamer moet binnen een paar weken beslissen, terwijl Raad van State en Belastingdienst waarschuwen",
+  "lead": "Het kabinet wil dat beide Kamers de nieuwe box 3-regels vóór 31 december aannemen. De Raad van State raadt die route af en de Belastingdienst noemt invoering in 2028 onuitvoerbaar.",
+  "datum": "2026-12-07",
+  "url": "https://nieuwrechts.nl/114845-box-3-eerste-kamer-moet-binnen-een-paar-weken-beslissen-terwijl-raad-van-state-en-belastingdienst-waarschuwen",
+  "route": "WebFetch, gelezen"
+ },
+ {
+  "medium": "BNR",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Eerste Kamerdebat over box 3 van start",
+  "lead": "alleen kop gezien (startpagina)",
+  "datum": "2026-12-14",
+  "url": "https://www.bnr.nl/nieuws/nieuws-politiek/10617020/eerste-kamerdebat-over-box-3-van-start-knipperlicht-staat-aan-om-van-de-box-3-rotonde-te-komen",
+  "route": "alleen-kop"
+ },
+ {
+  "medium": "NOS / NU.nl / RTL / AD / Volkskrant / NRC / Trouw / FD / Telegraaf / ANP",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": null,
+  "lead": null,
+  "datum": null,
+  "url": "",
+  "route": "niet gevonden in zoekresultaten (alleen vak- en nichemedia); domeinfilter-zoekactie geweigerd"
+ }
+]

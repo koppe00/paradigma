@@ -1,0 +1,41 @@
+{
+ "titel": "Zeven Nederlandse flotillavaarders doen aangifte tegen Israelische militairen en politici wegens foltering en seksueel geweld",
+ "regio": "NL",
+ "gangbare_framing": "Media melden feitelijk dat zeven Nederlanders aangifte doen bij het OM; de beschuldigingen worden toegeschreven aan de aangevers en de organisatie, met de kanttekening dat Israelische reactie en onafhankelijke verificatie ontbreken. Het wordt ingekaderd als juridische stap naast procedures in andere EU-landen, met een politieke oproep aan premier Jetten voor strengere sancties.",
+ "kernclaims": [
+  "Zeven Nederlanders (Global Sumud Flotilla) doen aangifte bij het OM; alle zeven vrijheidsberoving en foltering, twee aanranding, een verkrachting (NOS, ANP).",
+  "Aangifte richt zich ook tegen politiek verantwoordelijken, o.a. oud-minister Ben-Gvir (NOS, ANP).",
+  "Schepen onderschept in internationale wateren (april/mei; TPO: 18 mei bij Cyprus, ruim 430 opvarenden naar Ashdod, daarna uitgezet naar Turkije) - data wijken af tussen bronnen.",
+  "Beschuldigingen zijn van aangevers zelf en onbewezen; geen reactie Israel op de aangifte; Israelische gevangenisdienst noemde soortgelijke claims in mei \"volledig ongegrond\" (TPO, via AFP).",
+  "OM beoordeelt of er een strafrechtelijk onderzoek komt (TPO).",
+  "Organisatie roept Jetten op tot strengere sancties (NOS, Hart van Nederland) - dat is een politiek belang van de aanbrenger."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Nederlandse flotilla-deelnemers doen aangifte tegen Israel om marteling",
+   "url": "https://nos.nl/artikel/2643762-nederlandse-flotilla-deelnemers-doen-aangifte-tegen-israel-om-marteling",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "ANP (via nieuws.nl)",
+   "titel": "Nederlandse flotillavaarders doen aangifte van marteling Israel",
+   "url": "https://nieuws.nl/algemeen/nederlandse-flotillavaarders-doen-aangifte-van-marteling-israel",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "Hart van Nederland",
+   "titel": "Nederlandse flotillavaarders doen aangifte van marteling en verkrachting",
+   "url": "https://www.hartvannederland.nl/buitenlands-nieuws/gaza-conflict/artikelen/acitvisten-flotilla-gaza-israel-aangifte-mishandeling",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "TPO",
+   "titel": "Aangifte tegen Israel door zeven Nederlandse opvarenden",
+   "url": "https://tpo.nl/2026/12/14/flotilla-deelnemers-aangifte-israel-marteling/",
+   "datum": "2026-12-14"
+  }
+ ],
+ "ontbrekend_perspectief": "Reactie van Israelische autoriteiten op deze aangifte; medische/forensische onderbouwing; onafhankelijk onderzoek naar behandeling van opvarenden; juridisch kader (jurisdictie Nederlands OM voor feiten in internationale wateren/Israel).",
+ "id": "2026-12-14-flotilla-aangifte-israel"
+}

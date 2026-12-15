@@ -1,0 +1,35 @@
+{
+ "titel": "EU-landen: Russische (ex-)militairen krijgen geen Schengenvisum meer; Nederland wil ook toeristenverbod, Italie verzet zich",
+ "regio": "Internationaal",
+ "gangbare_framing": "Gevestigde media brengen het als een nieuw stapje in het 22e sanctiepakket, getimed op de G20 waar Poetin online meedoet. De harde kern is het visumverbod voor militairen en oud-strijders; het breder toeristenverbod strandt vooralsnog op Italie, Spanje en Frankrijk. Nederland presenteert zich als voorstander met veiligheidsargument (spionage, sabotage).",
+ "kernclaims": [
+  "22e sanctiepakket aangenomen/politiek akkoord op 14 dec; formele goedkeuring volgens Reuters/UNN later deze week (NOS spreekt van aangenomen: afwijkend, controleren).",
+  "Geen Schengenvisum voor Russische militairen en oud-strijders (NOS, NL Times, Reuters via UNN).",
+  "Toeristenverbod heeft onvoldoende steun; ES, FR, IT geven samen ~70% van visa aan Russen; vorig jaar bijna 500.000 toeristenvisa (NOS, NL Times).",
+  "Nederland geeft sinds 2022 zelf geen toeristenvisa aan Russen, maar Russen met visum van een ander land kunnen wel naar NL reizen (NL Times).",
+  "Russische sporters alleen onder neutrale vlag, teams uitgesloten (NOS, NL Times).",
+  "Sanctiegeldigheid van 6 maanden naar 3 jaar (alleen Reuters via UNN; onbevestigd elders)."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Russische (ex-)militairen niet meer welkom in EU, Nederland wil ook verbod voor toeristen",
+   "url": "https://nos.nl/artikel/2643852-russische-ex-militairen-niet-meer-welkom-in-eu-nederland-wil-ook-verbod-voor-toeristen",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "NL Times",
+   "titel": "Netherlands seeks EU-wide ban on Russian tourists",
+   "url": "https://nltimes.nl/2026/12/15/netherlands-seeks-eu-wide-ban-russian-tourists",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "Reuters (via UNN)",
+   "titel": "EU akkoord over 22e sanctiepakket tegen Rusland, met nieuwe verboden",
+   "url": "https://unn.ua/en/news/the-eu-has-agreed-on-the-22nd-package-of-sanctions-against-russia-with-new-bans-reuters",
+   "datum": "2026-12-14"
+  }
+ ],
+ "ontbrekend_perspectief": "Hoe het visumverbod voor ex-militairen praktisch gecontroleerd wordt (er is geen register); Russische kant/Kremlin-reactie; mening van reisbranche in IT/ES; effect op Russische dissidenten en vluchtelingen die ook een toeristenvisum gebruiken.",
+ "id": "2026-12-14-eu-visumverbod-russen"
+}

@@ -1,1 +1,19 @@
-{"nieuw": ["2026-12-14-dordrecht-steekpartij-school", "2026-12-15-box3-eerste-kamer"], "update": []}
+{
+ "nieuw": [
+  "2026-12-14-eu-visumverbod-russen",
+  "2026-12-14-iran-koeweit-hormuz",
+  "2026-12-14-flotilla-aangifte-israel"
+ ],
+ "update": [
+  {
+   "id": "2026-12-12-explosie-servie",
+   "ontwikkeling": "Dodental explosies Prva Iskra naar 14 (laatste slachtoffer een Indonesier), ruim 1.700 gewonden; WSJ meldt onder verwijzing naar Servische functionarissen dat de fabriek munitie voor Oekraine maakte; oorzaak onbepaald (sabotage, menselijke fout, technisch falen); beveiliging militaire sites opgeschroefd; 6.600 inwoners Baric geevacueerd, op 14 dec kort naar huis.",
+   "bron": "https://nos.nl/artikel/2643717-servie-schroeft-veiligheidsmaatregelen-op-dodental-van-explosies-naar-14"
+  },
+  {
+   "id": "2026-12-11-feestdagenpauzes-g20",
+   "ontwikkeling": "Zelensky: Kyiv bereid tot volledig staakt-het-vuren rond kerst en Nieuwjaar (AA-ochtendbriefing 15 dec); VRT-liveblog kopt dat Rusland 'nu ook' een staakt-het-vuren tijdens de kerstdagen aankondigt (alleen kop gezien, pagina niet bereikt); NOS: Poetin online bij G20, VS-India handelsdeal getekend.",
+   "bron": "https://www.aa.com.tr/en/world/morning-briefing-dec-15-2026/4159308"
+  }
+ ]
+}

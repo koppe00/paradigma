@@ -1,0 +1,213 @@
+{
+ "oordeel": "Overdreven gebracht",
+ "oordeel_uitleg": "NOS meldt in de lead dat Brussel het pakket 'aangenomen' heeft en dat Russische militairen 'geen visum meer krijgen', terwijl er pas een politiek akkoord is, de rechtstekst nog niet is gepubliceerd en de groep smaller is dan 'alle militairen'.",
+ "claims": [
+  {
+   "claim": "Brussel heeft op 14 december het 22e sanctiepakket aangenomen.",
+   "media": [
+    "NOS",
+    "NL Times"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "overdreven",
+   "toelichting": "Ambassadeurs waren het op 11 dec eens en ministers gaven op 14 dec politieke goedkeuring. De rechtshandelingen volgen later deze week, publicatie wordt 17 dec verwacht. Reuters (via UNN) brengt het correct als politiek akkoord.",
+   "bronnen": [
+    {
+     "titel": "Agence Europe, 14 dec",
+     "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+    },
+    {
+     "titel": "Global Sanctions, 14 dec",
+     "url": "https://globalsanctions.com/2026/12/eu-agrees-22nd-sanctions-package-against-russia/"
+    },
+    {
+     "titel": "UNN (naar Reuters), 14 dec",
+     "url": "https://unn.ua/en/news/the-eu-has-agreed-on-the-22nd-package-of-sanctions-against-russia-with-new-bans-reuters"
+    }
+   ]
+  },
+  {
+   "claim": "Russische militairen en oud-strijders krijgen geen Schengenvisum meer.",
+   "media": [
+    "NOS",
+    "NL Times",
+    "Reuters (via UNN)"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De kern is gedocumenteerd, maar het gaat om visa voor kort verblijf en om mensen die sinds 24 feb 2022 dienden en meevochten, niet om iedere militair. De Commissie omschrijft de groep op één plek ruimer; de eindtekst ontbreekt nog, dus 'krijgen geen' is voorbarig.",
+   "bronnen": [
+    {
+     "titel": "Militarnyi, 12 dec",
+     "url": "https://militarnyi.com/en/news/22nd-sanctions-package-eu-visa-restrictions-on-russia/"
+    },
+    {
+     "titel": "Euronews, 8 juli",
+     "url": "https://www.euronews.com/my-europe/2026/07/08/eu-narrows-ban-on-russian-combatants-to-appease-france-and-italy"
+    },
+    {
+     "titel": "EEAS/Commissie, richtsnoeren",
+     "url": "https://www.eeas.europa.eu/delegations/ukraine/commission-adopts-guidelines-implementing-visa-ban-combatants-russias-war-aggression-against-ukraine_en"
+    }
+   ]
+  },
+  {
+   "claim": "Een verbod voor alle toeristen heeft onvoldoende steun; Italië verzet zich.",
+   "media": [
+    "NOS",
+    "NL Times"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Dat de steun ontbreekt is gedocumenteerd: ministers waren verdeeld. 'Italië verzet zich' maakt van een bredere verdeeldheid één dwarsligger: Tajani wil visa wel beperken, Frankrijk blokkeerde volgens The Moscow Times het Deense plan en Spanje zit in dezelfde groep.",
+   "bronnen": [
+    {
+     "titel": "Agence Europe, 14 dec",
+     "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+    },
+    {
+     "titel": "The Moscow Times, 10 dec",
+     "url": "https://ru.themoscowtimes.com/2026/12/10/franciya-zablokirovala-ideyu-es-o-polnom-zaprete-na-shengenskie-vizy-dlya-a814096"
+    }
+   ]
+  },
+  {
+   "claim": "Vorig jaar gaf de EU bijna 500.000 toeristenvisa aan Russen.",
+   "media": [
+    "NOS",
+    "NL Times"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Circa 477.000-480.000 toeristenvisa op ruim 620.000 Schengenvisa in 2025, volgens media die Commissiecijfers aanhalen. Visa zijn geen unieke personen of reizen; een andere bron (The Moscow Times, 156.547) is niet bruikbaar.",
+   "bronnen": [
+    {
+     "titel": "Agence Europe, 14 dec",
+     "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package"
+    },
+    {
+     "titel": "European Pravda (naar Euractiv), 7 mei",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/05/7/7237079/"
+    }
+   ]
+  },
+  {
+   "claim": "Spanje, Frankrijk en Italië geven samen circa 70% van de visa aan Russen.",
+   "media": [
+    "NL Times"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Aannemelijk, maar een andere bron geeft bijna driekwart, en dan van de aanvragen. Het cijfer is niet aan een primaire tabel getoetst.",
+   "bronnen": [
+    {
+     "titel": "European Pravda (naar Euractiv), 7 mei",
+     "url": "https://www.eurointegration.com.ua/eng/news/2026/05/7/7237079/"
+    }
+   ]
+  },
+  {
+   "claim": "Nederland geeft sinds 2022 geen toeristenvisa aan Russen, maar reizen met andermans visum kan wel.",
+   "media": [
+    "NOS",
+    "NL Times"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "niet te controleren",
+   "toelichting": "Alleen NOS en NL Times melden dit; geen officiële Nederlandse bron gevonden of gelezen. Het is aannemelijk maar niet getoetst.",
+   "bronnen": [
+    {
+     "titel": "NOS, 14 dec",
+     "url": "https://nos.nl/artikel/2643852-russische-ex-militairen-niet-meer-welkom-in-eu-nederland-wil-ook-verbod-voor-toeristen"
+    },
+    {
+     "titel": "NL Times, 15 dec",
+     "url": "https://nltimes.nl/2026/12/15/netherlands-seeks-eu-wide-ban-russian-tourists"
+    }
+   ]
+  },
+  {
+   "claim": "Russische sporters mogen alleen onder neutrale vlag komen; teams zijn uitgesloten.",
+   "media": [
+    "NOS",
+    "NL Times",
+    "Reuters (via UNN)"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De hoofdlijn (niet onder Russische vlag in de EU) is gedocumenteerd. Volledige uitsluiting van teams staat alleen expliciet bij NOS en NL Times.",
+   "bronnen": [
+    {
+     "titel": "EU Neighbours East, 11 dec",
+     "url": "https://euneighbourseast.eu/news/latest-news/eu-permanent-representatives-agree-on-22nd-package-of-sanctions-against-russia/"
+    },
+    {
+     "titel": "NOS, 14 dec",
+     "url": "https://nos.nl/artikel/2643852-russische-ex-militairen-niet-meer-welkom-in-eu-nederland-wil-ook-verbod-voor-toeristen"
+    },
+    {
+     "titel": "NL Times, 15 dec",
+     "url": "https://nltimes.nl/2026/12/15/netherlands-seeks-eu-wide-ban-russian-tourists"
+    }
+   ]
+  },
+  {
+   "claim": "De looptijd van de sancties gaat van 6 maanden naar 3 jaar.",
+   "media": [
+    "Reuters (via UNN)"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Von der Leyen meldt een verlenging van alle economische sancties met 36 maanden; Kallas bevestigt drie jaar. Niet langer alleen Reuters/UNN.",
+   "bronnen": [
+    {
+     "titel": "EU Neighbours East, 11 dec",
+     "url": "https://euneighbourseast.eu/news/latest-news/eu-permanent-representatives-agree-on-22nd-package-of-sanctions-against-russia/"
+    },
+    {
+     "titel": "Global Sanctions, 14 dec",
+     "url": "https://globalsanctions.com/2026/12/eu-agrees-22nd-sanctions-package-against-russia/"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Denemarken, Polen, Finland, Baltische staten",
+   "belang": "Frontstaten met weinig eigen visa en hoge veiligheidszorg",
+   "argument": "Het besluit is te zwak: niet-noodzakelijke visa opschorten en Schengenvisa alleen in het afgevende land laten gelden.",
+   "onderbouwing": "Agence Europe: Denemarken (173 visa in 2025) en Polen steunen dit; Kallas zegt dat veel ministers minder toeristenvisa willen."
+  },
+  {
+   "wie": "Frankrijk, Italië, Spanje",
+   "belang": "Toerisme en consulaire werkdruk; zij geven de meeste visa uit",
+   "argument": "Uitvoerbaarheid: bewijslast, aansprakelijkheid en consulaten; liever nationale en vrijwillige beperkingen.",
+   "onderbouwing": "Euronews (8 juli): het voorstel is op hun aandringen versmald; Frankrijk wil toeristenvisa in 2027 halveren (Agence Europe)."
+  },
+  {
+   "wie": "Artjom Klyga (Beweging van Gewetensbezwaarden)",
+   "belang": "Opkomen voor Russische deserteurs en dienstweigeraars",
+   "argument": "Het verbod is nutteloos en de uitzondering voor deserteurs riskant, omdat consulaten desertie niet kunnen beoordelen.",
+   "onderbouwing": "Eigen praktijkervaring, geen statistiek; gaat over de versie van juli."
+  }
+ ],
+ "open_vragen": [
+  "Wat staat er op 17 dec in het Publicatieblad: definitie van de groep, ingangsdatum, gevolgen voor lopende visa?",
+  "Hoe bewijst een consulaat deelname aan gevechten, en wie draagt de bewijslast?",
+  "Hoeveel mensen raakt het? Een officiële raming ontbreekt.",
+  "Reageert Moskou? Geen actuele reactie gevonden.",
+  "Wat is de officiële Nederlandse onderbouwing van de visumstop sinds 2022?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NL Times",
+  "Reuters (via UNN)"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Reuters (via UNN)",
+   "waarom": "Spreekt van politiek akkoord op 14 dec met formele goedkeuring later deze week, en noemt de visumgroep als strijders; dat sluit aan bij de bronnen."
+  }
+ ],
+ "id": "2026-12-14-eu-visumverbod-russen"
+}

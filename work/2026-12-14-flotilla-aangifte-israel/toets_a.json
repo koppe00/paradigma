@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-14-flotilla-aangifte-israel",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De media melden de aangifte en de aantijgingen correct als bewering van de aangevers, maar NOS en ANP missen in lead de Israëlische ontkenning en het ontbreken van onafhankelijke verificatie.",
+ "claims": [
+  {
+   "claim": "Zeven Nederlanders doen aangifte; alle zeven wegens vrijheidsberoving en foltering, twee ook aanranding, één ook verkrachting.",
+   "media": [
+    "NOS",
+    "ANP",
+    "Hart van Nederland",
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Dat de organisatie dit meldt en dat de media het brengen is gedocumenteerd. De aangifte zelf is niet openbaar en een bevestiging van ontvangst door het OM is niet gevonden. Het voornemen was al op 2 juli bekend, dus nieuw is de stap zelf.",
+   "bronnen": [
+    {
+     "titel": "NOS",
+     "url": "https://nos.nl/artikel/2643762-nederlandse-flotilla-deelnemers-doen-aangifte-tegen-israel-om-marteling"
+    },
+    {
+     "titel": "ANP via nieuws.nl",
+     "url": "https://nieuws.nl/algemeen/nederlandse-flotillavaarders-doen-aangifte-van-marteling-israel"
+    }
+   ]
+  },
+  {
+   "claim": "Eén deelnemer heeft meerdere gebroken ribben, zenuwschade door handboeien en drie kregen een infuus wegens uitdroging.",
+   "media": [
+    "ANP"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "De organisatie zegt medische en forensische rapporten te hebben, maar die zijn niet openbaar. Een breder patroon van mishandeling is aannemelijk (NYT sprak 24 vastgehoudenen, 22 meldden mishandeling; gelezen via Ahram). Voor deze zeven is het onbevestigd.",
+   "bronnen": [
+    {
+     "titel": "ANP via nieuws.nl",
+     "url": "https://nieuws.nl/algemeen/nederlandse-flotillavaarders-doen-aangifte-van-marteling-israel"
+    },
+    {
+     "titel": "Ahram (over NYT)",
+     "url": "https://english.ahram.org.eg/News/574250.aspx"
+    }
+   ]
+  },
+  {
+   "claim": "De aangifte richt zich ook tegen politiek verantwoordelijken, zoals toenmalig minister Ben-Gvir.",
+   "media": [
+    "NOS",
+    "ANP"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Dit is de inhoud van de aangifte volgens NOS en ANP. Ben-Gvir vertrok op 10 december bij de machtswisseling, dus 'oud-minister' klopt; ten tijde van de feiten was hij minister.",
+   "bronnen": [
+    {
+     "titel": "NOS",
+     "url": "https://nos.nl/artikel/2643762-nederlandse-flotilla-deelnemers-doen-aangifte-tegen-israel-om-marteling"
+    },
+    {
+     "titel": "Siasat",
+     "url": "https://www.siasat.com/israels-ben-gvir-leaves-office-yair-golan-set-to-take-over-3597972/"
+    }
+   ]
+  },
+  {
+   "claim": "De schepen werden in mei in internationale wateren onderschept.",
+   "media": [
+    "NOS",
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Er waren twee acties: 29/30 april bij Kreta en vanaf 18 mei bij Cyprus, circa 250 zeemijl van Gaza. 'Mei' dekt dus niet alle zeven aangevers: wie waar aan boord was, is niet gevonden. Het kabinet noemde de onderscheppingen in juni een schending van het zeerecht.",
+   "bronnen": [
+    {
+     "titel": "Wikipedia, 2026 Global Sumud Flotilla (secundair)",
+     "url": "https://en.wikipedia.org/wiki/2026_Global_Sumud_Flotilla"
+    },
+    {
+     "titel": "Kabinet, Aanhangsel 2220",
+     "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20252026-2220.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Er is geen reactie van Israël; de Israëlische gevangenisdienst noemde soortgelijke claims in mei 'volledig ongegrond'.",
+   "media": [
+    "NOS",
+    "Hart van Nederland",
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Dat een reactie op de aangifte ontbreekt klopt. De ontkenning in mei is alleen bij TPO vermeld en ook die is van de beschuldigde partij, dus niet onafhankelijk. Reuters kon de beschuldigingen in mei niet verifiëren, en Israëlische functionarissen noemden een verkrachtingsclaim van een andere deelneemster 'an outright lie'.",
+   "bronnen": [
+    {
+     "titel": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/05/freed-gaza-flotilla-activists-allege-israeli-abuse-including-rape-0"
+    },
+    {
+     "titel": "TPO",
+     "url": "https://tpo.nl/2026/12/14/flotilla-deelnemers-aangifte-israel-marteling/"
+    }
+   ]
+  },
+  {
+   "claim": "Het OM beoordeelt of er een strafrechtelijk onderzoek komt.",
+   "media": [
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Dit is de gewone procedure volgens het kabinet en de OM-aanwijzing; een aangifte is nog geen onderzoek. Rechtsmacht is waarschijnlijk geen obstakel omdat de slachtoffers Nederlander zijn, de haalbaarheid (bewijs, rechtshulp) wel.",
+   "bronnen": [
+    {
+     "titel": "Kabinet, Aanhangsel 2900",
+     "url": "https://berthub.eu/tkconv/getraw/2026D40048"
+    },
+    {
+     "titel": "OM-aanwijzing internationale misdrijven",
+     "url": "https://zoek.officielebekendmakingen.nl/stcrt-2011-22803.pdf"
+    }
+   ]
+  },
+  {
+   "claim": "Italië, Spanje, Polen en Frankrijk startten eerder procedures.",
+   "media": [
+    "Hart van Nederland"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Procedures zijn ongelijksoortig: Italië onderzoekt zonder aanklacht, Frankrijk onderzoekt oorlogsmisdaden en marteling, Spanje nam klachten aan voor schepen onder Spaanse vlag, de Poolse stand is niet nagegaan. Een veroordeling is nergens vastgesteld.",
+   "bronnen": [
+    {
+     "titel": "Justice Info",
+     "url": "https://www.justiceinfo.net/en/wp-json/wp/v2/posts/164577"
+    },
+    {
+     "titel": "Ynet",
+     "url": "https://www.ynetnews.com/article/s1eqdh1nfl"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Israël (regering, gevangenisdienst), Ben-Gvir",
+   "belang": "Beschuldigde partij; wil het blokkadebeleid verdedigen",
+   "argument": "De vloot probeerde een blokkade illegaal te breken; claims 'false and entirely without factual basis'; gevangenen volgens de wet behandeld.",
+   "onderbouwing": "Reuters via Al-Monitor (mei). Netanyahu nam wel afstand van Ben-Gvirs optreden."
+  },
+  {
+   "wie": "VS (Treasury)",
+   "belang": "Sanctiebeleid tegen Hamas-financiering",
+   "argument": "Vier personen rond PCPA en Samidoun gesanctioneerd, een daarvan zat in het bestuur van de vloot; PCPA zou door Hamas worden aangestuurd.",
+   "onderbouwing": "Treasury-persbericht; GSF en de Nederlandse aangevers worden niet genoemd, en het zegt niets over mishandeling van gevangenen."
+  },
+  {
+   "wie": "Global Sumud Flotilla en haar advocaten",
+   "belang": "Politiek doel: blokkade breken, sancties tegen Israël",
+   "argument": "Systematisch geweldspatroon, onderbouwd met medische dossiers en röntgenfoto's.",
+   "onderbouwing": "Justice Info; stukken niet openbaar. Het kabinet noemde de behandeling in juni in strijd met de menselijke waardigheid."
+  }
+ ],
+ "open_vragen": [
+  "Heeft het OM de aangifte ontvangen, en wanneer valt een besluit?",
+  "Wie van de zeven was bij welke onderschepping, en waar zou de verkrachting hebben plaatsgevonden?",
+  "Heeft een onafhankelijke arts de letsels beoordeeld?",
+  "Maakt het vertrek van Ben-Gvir juridisch verschil voor immuniteit?",
+  "Reageert de nieuwe Israëlische regering anders op rechtshulpverzoeken?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "ANP (via nieuws.nl)",
+  "Hart van Nederland",
+  "TPO"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Hart van Nederland",
+   "waarom": "Meldt in de lead dat er geen reactie van Israël en geen onafhankelijke verificatie is."
+  },
+  {
+   "medium": "TPO",
+   "waarom": "Brengt de zaak feitelijk, inclusief de eerdere Israëlische ontkenning (alternatief medium, telt niet mee in het oordeel)."
+  }
+ ]
+}

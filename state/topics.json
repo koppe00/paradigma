@@ -123,26 +123,30 @@
   "status": "gepubliceerd",
   "titel": "Explosie in Servische springstoffenfabriek Prva Iskra bij Belgrado: zeker 13 doden, ruim 1.700 gewonden",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T18:36",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
     "text": "Oordeel over de berichtgeving gewijzigd van \"Klopt grotendeels\" naar \"Klopt, maar mist context\", na een dubbele onafhankelijke toets en een toets van meer media. Het artikel is daarop bijgewerkt."
+   },
+   {
+    "date": "2026-12-15T18:36",
+    "text": "Oordeel over de berichtgeving gewijzigd van \"Klopt, maar mist context\" naar \"Overdreven gebracht\" na nieuwe informatie. Het artikel is bijgewerkt."
    }
   ],
-  "oordeel": "Klopt, maar mist context",
+  "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "aa6240a710cb",
+  "hash": "a87c2d4d204d",
   "card": {
    "id": "2026-12-12-explosie-servie",
    "title": "Veertien doden bij explosies in Servische springstoffenfabriek",
    "sub": "Het getal van 1.700 'gewonden' gaat over mensen die hulp zochten, en voor sabotage of Russische betrokkenheid is geen bewijs.",
-   "lead": "Bij een reeks explosies in de springstoffenfabriek Prva Iskra in het dorp Barič, bij Belgrado, zijn in de nacht van zaterdag 12 december veertien mensen omgekomen. Ruim 1.700 mensen zochten medische hulp. Het dorp is volledig geëvacueerd en de bewoners kunnen voorlopig niet terug.",
+   "lead": "Bij een reeks explosies in de springstoffenfabriek Prva Iskra in het dorp Barič, bij Belgrado, zijn in de nacht van zaterdag 12 december veertien mensen omgekomen. Ruim 1.700 mensen zochten medische hulp. Volgens NOS zijn 6.600 inwoners van Barič geëvacueerd; zij kunnen voorlopig niet terug.",
    "region": "Internationaal",
    "regionKey": "int",
-   "verdict": "Klopt, maar mist context",
+   "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T18:36"
   }
  },
  "2026-12-12-val-regering-de-wever": {
@@ -170,7 +174,7 @@
   "status": "gepubliceerd",
   "titel": "Trump: feestdagen-gevechtspauzes en ruil van 3.404 gevangenen in Oekraïne; Poetin online bij G20 in Miami, Zelensky niet uitgenodigd",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T18:36",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -179,17 +183,17 @@
   ],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "234a92caa8dc",
+  "hash": "6e4958668494",
   "card": {
    "id": "2026-12-11-feestdagenpauzes-g20",
    "title": "Twee feestdagenpauzes in Oekraïne, Poetin online bij G20",
    "sub": "Moskou stemde in met zes dagen rond de eigen feestdagen; een kerstpauze op 24 tot 26 december is niet afgesproken, ook al meldde de NOS dat wel.",
-   "lead": "De Amerikaanse president Trump heeft na een telefoongesprek met de Russische president Poetin twee gevechtspauzes in Oekraïne rond de jaarwisseling aangekondigd, plus een grote gevangenenruil. Poetin neemt online deel aan de G20-top die vandaag in Miami begint. De Oekraïense president Zelensky is niet uitgenodigd.",
+   "lead": "De Amerikaanse president Trump heeft na een telefoongesprek met de Russische president Poetin twee gevechtspauzes in Oekraïne rond de jaarwisseling aangekondigd, plus een grote gevangenenruil. Poetin neemt online deel aan de G20-top die op 14 december in Miami begon. De Oekraïense president Zelensky is niet uitgenodigd.",
    "region": "Internationaal",
    "regionKey": "int",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T18:36"
   }
  },
  "2026-12-11-luchtaanval-saada": {
@@ -262,5 +266,68 @@
  "2026-12-15-box3-eerste-kamer": {
   "status": "nieuw",
   "titel": "Eerste Kamer stemt over nieuwe box 3 (vermogenswinstbelasting per 2029) ondanks kritiek van Raad van State en Belastingdienst"
+ },
+ "2026-12-14-eu-visumverbod-russen": {
+  "status": "gepubliceerd",
+  "titel": "EU-landen: Russische (ex-)militairen krijgen geen Schengenvisum meer; Nederland wil ook toeristenverbod, Italie verzet zich",
+  "published": "2026-12-15T18:36",
+  "last_checked": null,
+  "updated": null,
+  "corrections": [],
+  "hash": "8d1662f41629",
+  "oordeel": "Overdreven gebracht",
+  "card": {
+   "id": "2026-12-14-eu-visumverbod-russen",
+   "title": "Visumverbod voor Russische strijders: politiek akkoord, geen eindtekst",
+   "sub": "Het 22e sanctiepakket is niet 'aangenomen' maar politiek goedgekeurd, en het verbod geldt alleen voor wie meevocht; de definitieve tekst volgt naar verwachting donderdag.",
+   "lead": "EU-ministers hebben op 14 december politiek ingestemd met het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus alles over de precieze reikwijdte is voorlopig.",
+   "region": "Internationaal",
+   "regionKey": "int",
+   "verdict": "Overdreven gebracht",
+   "published": "2026-12-15T18:36",
+   "updated": null
+  }
+ },
+ "2026-12-14-iran-koeweit-hormuz": {
+  "status": "gepubliceerd",
+  "titel": "Iran valt Koeweit voor de derde keer in een maand aan; tanker bij Oman getroffen, mijnenclaim Iran door CENTCOM tegengesproken",
+  "published": "2026-12-15T18:36",
+  "last_checked": null,
+  "updated": null,
+  "corrections": [],
+  "hash": "2b07f211988a",
+  "oordeel": "Klopt grotendeels",
+  "card": {
+   "id": "2026-12-14-iran-koeweit-hormuz",
+   "title": "VS betwist Iraanse claim over vernietigd dronecentrum in Koeweit",
+   "sub": "Dat Iran een Amerikaans dronecentrum in Koeweit vernietigde, is een bewering van de IRGC die niemand onafhankelijk bevestigt; de getroffen tankers zijn twee aparte voorvallen.",
+   "lead": "Iran stelt op 14 december een communicatiecentrum voor Amerikaanse drones op de Koeweitse basis Ali Al Salem te hebben vernietigd. Een Amerikaanse functionaris noemt dat onwaar en volgens Koeweit werden drones onderschept. Wel bevestigd door UKMTO is dat een tanker bij Limah werd geraakt; een Qatarees LNG-schip is een apart voorval.",
+   "region": "Internationaal",
+   "regionKey": "int",
+   "verdict": "Klopt grotendeels",
+   "published": "2026-12-15T18:36",
+   "updated": null
+  }
+ },
+ "2026-12-14-flotilla-aangifte-israel": {
+  "status": "gepubliceerd",
+  "titel": "Zeven Nederlandse flotillavaarders doen aangifte tegen Israelische militairen en politici wegens foltering en seksueel geweld",
+  "published": "2026-12-15T18:36",
+  "last_checked": null,
+  "updated": null,
+  "corrections": [],
+  "hash": "95cbce1e7316",
+  "oordeel": "Klopt grotendeels",
+  "card": {
+   "id": "2026-12-14-flotilla-aangifte-israel",
+   "title": "Zeven flotillavaarders doen aangifte tegen Israëlische militairen en politici",
+   "sub": "De beschuldigingen komen van de aangevers zelf, zijn niet onafhankelijk getoetst en worden door Israël afgewezen; of het OM een onderzoek begint, is nog open.",
+   "lead": "Zeven Nederlandse deelnemers aan de Global Sumud Flotilla (GSF) doen aangifte tegen Israëlische militairen en politici. Volgens de organisatie beschuldigen alle zeven Israël van vrijheidsberoving en foltering, twee ook van aanranding en één ook van verkrachting. Dat zijn beweringen van de aangevers: de aangifte zelf is niet openbaar, en de Israëlische kant heeft nog niet op deze aangifte gereageerd.",
+   "region": "Nederland",
+   "regionKey": "nl",
+   "verdict": "Klopt grotendeels",
+   "published": "2026-12-15T18:36",
+   "updated": null
+  }
  }
 }

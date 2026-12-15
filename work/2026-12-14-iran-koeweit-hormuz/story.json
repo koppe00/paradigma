@@ -1,0 +1,42 @@
+{
+ "titel": "Iran valt Koeweit voor de derde keer in een maand aan; tanker bij Oman getroffen, mijnenclaim Iran door CENTCOM tegengesproken",
+ "regio": "Internationaal",
+ "gangbare_framing": "Gevestigde media brengen een nieuwe escalatie in de Golfoorlog (sinds 28 februari): Iran claimt een Amerikaans dronecommandocentrum in Koeweit te hebben getroffen als vergelding voor een Amerikaanse aanval op Hengam, terwijl een tanker bij de Straat van Hormuz in brand raakt. Claims van Iran en VS staan tegenover elkaar; onafhankelijke bevestiging is er vooral voor de getroffen tanker (UKMTO).",
+ "kernclaims": [
+  "IRGC/Tasnim: Ali Al Salem aangevallen, communicatiecentrum voor Amerikaanse drones vernietigd; niet onafhankelijk bevestigd (NOS, Al Jazeera, Stripes).",
+  "Koeweits leger meldt alleen onderschepping van drones; ministerie noemt het een flagrante schending (Al Jazeera, Stripes).",
+  "VS-functionaris: alle pogingen onderschept, \"all Iranian claims are false\" (Stripes); Washington bevestigt geen nieuwe aanval op Iran (NOS, TPO).",
+  "UKMTO bevestigt tanker getroffen door onbekend projectiel bij Limah (Oman), geen slachtoffers (TPO, Al Jazeera).",
+  "Iran: 3-5 tankers op mijnen gelopen; CENTCOM ontkent (TPO, Al Jazeera) - onbevestigd.",
+  "Eind november kwamen twee Italiaanse Rheinmetall-technici om bij een dronebeaanval op Koeweit; Italie en Koeweit wijzen Iran aan, Teheran ontkent (NOS).",
+  "Pentagon: minstens 23 Amerikaanse doden, 11 door vijandelijke acties; minstens 10 aanvallen op koopvaardij deze maand (Stripes)."
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Iran bestookt Koeweit opnieuw, ook tanker in Straat van Hormuz getroffen",
+   "url": "https://nos.nl/artikel/2643772-iran-bestookt-koeweit-opnieuw-ook-tanker-in-straat-van-hormuz-getroffen",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "TPO",
+   "titel": "Koeweit opnieuw doelwit van Iran, tanker in brand bij Hormuz",
+   "url": "https://tpo.nl/2026/12/14/iran-drones-koeweit-tanker-hormuz/",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "Al Jazeera",
+   "titel": "Why has Iran struck Kuwait's airbase again?",
+   "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+   "datum": "2026-12-14"
+  },
+  {
+   "medium": "Stars and Stripes",
+   "titel": "Iran claims drone attack on Kuwaiti air base used by US forces",
+   "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
+   "datum": "2026-12-14"
+  }
+ ],
+ "ontbrekend_perspectief": "Onafhankelijke (satelliet/onderzoeks)verificatie van schade in Ali Al Salem; wie de tanker trof; het Iraanse en Amerikaanse belang bij het mijnenverhaal; gevolgen voor scheepvaart/verzekering en energieprijzen verder dan Brent 85 dollar; Koeweitse eigen lezing buiten het ministerie.",
+ "id": "2026-12-14-iran-koeweit-hormuz"
+}

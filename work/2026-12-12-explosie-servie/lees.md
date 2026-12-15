@@ -1,5 +1,5 @@
 ## Zo is dit onderzocht
-Dit onderzoek is afgerond op maandag 14 december 2026. Er zijn zeven (bijna-)primaire bronnen gelezen. Het gaat steeds om officiële uitspraken of documenten die media letterlijk citeren. Een persbericht van de Servische regering, het ministerie van Binnenlandse Zaken (MUP), Defensie of Prva Iskra zelf is niet direct gelezen. Ook niet bereikbaar waren de audits van de Servische Rekenkamer (DRI) uit 2020 en 2024 en een stuk van Balkan Insight over het dodental van 14. Ook de oorspronkelijke stukken van NYT en Welt over een gelekte Oekraïense audit zijn niet gelezen. Daardoor is niet vastgesteld wie de fabriek bezit, wat de vergunde opslagcapaciteit was en of die is overschreden. De beweringen over doorlevering naar Oekraïne zijn alleen via tussenbronnen bekend. De titel van het oorspronkelijke bericht noemt 13 doden. Sinds de avond van 13 december is het officiële dodental 14.
+Dit onderzoek is afgerond op maandag 14 december 2026 en bijgewerkt op dinsdag 15 december. Er zijn zeven (bijna-)primaire bronnen gelezen. Het gaat steeds om officiële uitspraken of documenten die media letterlijk citeren. Een persbericht van de Servische regering, het ministerie van Binnenlandse Zaken (MUP), Defensie of Prva Iskra zelf is niet direct gelezen. Ook niet bereikbaar waren de audits van de Servische Rekenkamer (DRI) uit 2020 en 2024 en een stuk van Balkan Insight over het dodental van 14. Ook de oorspronkelijke stukken van NYT en Welt over een gelekte Oekraïense audit zijn niet gelezen. Daardoor is niet vastgesteld wie de fabriek bezit, wat de vergunde opslagcapaciteit was en of die is overschreden. De beweringen over doorlevering naar Oekraïne zijn alleen via tussenbronnen bekend. De titel van het oorspronkelijke bericht noemt 13 doden. Sinds de avond van 13 december is het officiële dodental 14; NOS bevestigt dat op 15 december en noemt het laatste slachtoffer een Indonesisch staatsburger. Het stuk van de Wall Street Journal over levering aan Oekraïne is niet zelf gelezen, alleen via NOS en Nacionale (naar Il Sole 24 Ore).
 
 ## Primaire bronnen
 - [Vreme: Dačić en Čaušić over het 14e slachtoffer](https://vreme.com/vesti/baric-broj-poginulih-porastao-na-cetrnaest/), 13 december. Volgens minister Dačić (technisch mandaat) is het dodental 14. Op 13 december zijn drie lichamen gevonden, onder wie waarschijnlijk een Indonesische werknemer van een naburige fabriek. Volgens Čaušić (MUP) zijn er geen vermisten meer.
@@ -43,6 +43,8 @@ Het aantal gewonden wordt per medium sterker geformuleerd. Officieel gaat het om
 - **VBA-directeur Nešović:** schat in dat er mogelijk te veel explosieven lagen, maar legt de verantwoordelijkheid bij de directie (gedocumenteerd als uitspraak; de inhoud is een inschatting).
 - **Financial Times (twee anonieme bronnen):** volgens hen lag er meer opgeslagen dan veilig was (aannemelijk). Of de vergunde capaciteit is overschreden, is niet vastgesteld.
 - **Vučić en caretaker-minister Gašić (oude bewind):** houden sabotage open. Die lezing ontlast het toezicht onder hun bewind (speculatief).
+- **Wall Street Journal (anonieme Servische functionarissen, via NOS en Nacionale):** explosieven van Prva Iskra zaten via derde landen in munitie voor Oekraïne (onbevestigd). Het bedrijf en de regering bevestigen dit niet en Čupić zweeg erover. Een verband met de oorzaak is speculatief. Context: de FT schatte in 2024 circa 800 miljoen euro aan Servische munitie via derde landen; Vučić ontkende directe export, en Russische SVR-beschuldigingen (2025) noemen Prva Iskra niet en zijn onbevestigd.
+- **Čupić (nieuwe meerderheid), na de Nationale Veiligheidsraad:** sluit sabotage, menselijke fout en technisch falen niet uit; de beveiliging van militaire en defensie-industriële locaties gaat omhoog (gedocumenteerd, via NOS).
 - **Ponoš (oppositie):** stelt dat er 16 ton explosieven naar de Hongaarse grens ging. Volgens hem beloofde Vučić aan Poetin de munitie-export voor Oekraïne te stoppen, wat de volle magazijnen zou verklaren. Niemand heeft dit officieel bevestigd of ontkend (onbevestigd).
 - **Russische en Oekraïense media:** zien Russische sabotage als hoofdframe, omdat Servische explosieven via derde landen naar Oekraïne zouden gaan. Rusland ontkent en betuigt solidariteit. Een Russische Z-blogger vierde de explosie. Dat is een reactie, geen bewijs (speculatief).
 - **Tegenwicht tegen de sabotagelezing:** de VBA ziet geen aanwijzingen voor externe actoren. Expert Radić zegt: "postojanje mogućeg motiva samo po sebi nije dokaz". Ook AP, FT en ABC melden dat er geen bewijs is.
@@ -56,6 +58,8 @@ De ramp valt tussen de parlementsverkiezingen van oktober en de presidentsverkie
 - Is de vergunde opslagcapaciteit overschreden? Dat hangt af van het TOK-onderzoek en de rapporten voor het parlement.
 - Wat staat er in de DRI-audits van 2020 en 2024? Wie bezit de fabriek?
 - Er is geen officiële reactie op de claims van Ponoš.
+- Klopt de WSJ-melding over munitie voor Oekraïne? De primaire tekst is niet gelezen en niemand bevestigt haar.
+- Het aantal geëvacueerden: NOS noemt 6.600 inwoners van Barič; eerder circa 6.000. Of bewoners op 14 december kort naar huis mochten, is in de gelezen bronnen niet gevonden.
 - De identiteit en functie van de 14 doden zijn niet bekend, net als de positie van de buitenlandse werknemers.
 - De oorspronkelijke NYT- en Welt-stukken over de Oekraïense audit zijn niet gelezen.
 - Er zijn geen gepubliceerde meetwaarden voor TNT- of RDX-residuen en dioxines.
@@ -72,6 +76,8 @@ De ramp valt tussen de parlementsverkiezingen van oktober en de presidentsverkie
 - https://www.021.rs/info/srbija/464405/kako-je-poslovala-prva-iskra-povecana-traznja-avansi-iz-inostranstva
 
 **Overig gelezen**
+- NOS-bericht van 15 december (dodental 14, 6.600 geëvacueerden, hogere beveiliging)
+- Nacionale, explainer (WSJ-claim via Il Sole 24 Ore)
 - https://vreme.com/vesti/prva-iskra-baric-skladista-eksploziv-dozvoljeni-kapaciteti/
 - https://vreme.com/vesti/posle-eksplozije-u-baricu-gde-su-zavrsile-otrovne-materije/
 - https://www.irishtimes.com/world/europe/2026/12/14/serbia-steps-up-security-as-it-seeks-cause-of-arms-factory-explosions/

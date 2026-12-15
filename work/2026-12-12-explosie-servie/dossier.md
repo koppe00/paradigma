@@ -1,3 +1,5 @@
+Wijzigt oordeel: mogelijk
+
 # Dossier 6 (run 3)
 
 ## Verantwoording onderzoeksbudget
@@ -237,3 +239,13 @@ Een officieel persbericht van de regering, het MUP, Defensie of Prva Iskra zelf 
 - donpatriot.news, TNT-productie in de EU: https://donpatriot.news/znyshhennya-serbskogo-oboronnogo-zavodu-zagrozhuye-svitovomu-vyrobnycztvu-boyeprypasiv-u-yes-zalyshyvsya-lyshe-odyn-vyrobnyk-trotylu
 - Kurir, plannen van de directeur om te stoppen: https://biznis.kurir.rs/info-biz/10191329/povlacenje-direktora-prve-iskre-sta-se-desilo
 - nova.rs, Bošković "Zašto je nagomilano toliko eksploziva?": https://nova.rs/vesti/hronika/zasto-je-nagomilano-toliko-eksploziva-bia-voa-i-vba-da-odgovore-na-tri-kljucne-stvari-boskovic-posle-tragedije-u-baricu-trazi-odgovore-od-vlasti-i-bezbednosnih-sluzbi/
+
+
+## Update 2026-12-15
+Verantwoording update: 1 ronde, 4 acties (NOS-bericht, 2 zoekopdrachten, Wikipedia, Nacionale-explainer; 5 geopend), gestopt na verzadiging. Status blijft: afgerond.
+- **Dodental 14 (gedocumenteerd):** NOS bevestigt 14, laatste slachtoffer Indonesisch staatsburger, ruim 1.700 gewonden. Dit sluit aan bij claim 2 (14 sinds 13 dec) en claim 3 ("hulpzoekenden", geen ernstig gewonden).
+- **WSJ: munitie voor Oekraine (onbevestigd):** WSJ meldt op basis van anonieme Servische functionarissen dat Prva Iskra-explosieven in via derde landen geexporteerde munitie voor Oekraine zaten. Ik las de WSJ zelf niet; alleen NOS en Nacionale (via Il Sole 24 Ore). Geen bevestiging door bedrijf of regering; Cupic zweeg erover. Context: FT 2024 schatte ca. EUR 800 mln aan Servische munitie via derde landen; Vucic ontkende directe export; SVR-beschuldigingen (2025) noemen Prva Iskra niet en zijn onbevestigd. Dit is een gedeeltelijke steun voor het exportmechanisme achter claim 7 (Ponos), maar bewijst geen verband met de oorzaak (speculatief).
+- **Oorzaak onbepaald (gedocumenteerd):** Cupic sluit sabotage, menselijke fout en technisch falen niet uit. Claim 5/6 ongewijzigd.
+- **Beveiliging:** na de Nationale Veiligheidsraad opdracht tot hogere beveiliging van militaire en defensie-industriele locaties (NOS).
+- **Evacuatie:** NOS meldt 6.600 geevacueerde inwoners van Baric (claim 4: ca. 6.000 bijstellen naar 6.600). Kort naar huis op 14 dec: niet gevonden in gelezen bronnen (onbevestigd).
+- Open vragen 3 en 5 blijven open; de WSJ-claim is nu een zesde punt: primaire tekst niet gelezen.

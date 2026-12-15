@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-14-iran-koeweit-hormuz",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De media houden de Iraanse aanvalsclaim en de Amerikaanse ontkenning netjes uit elkaar en melden dat onduidelijk is of de basis is geraakt; alleen 'derde keer in een maand' en de Brent-prijs zijn steviger gebracht dan de bronnen dragen.",
+ "claims": [
+  {
+   "claim": "Iran voert voor de derde keer in een maand een luchtaanval uit op Koeweit.",
+   "media": [
+    "NOS",
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Koeweit meldt onderschepte drones en veroordeelt dit; de telling 18-11, 26-11 en 14-12 is aannemelijk. De tweede aanval wordt door Iran ontkend, dus de telling volgt de Koeweits-Italiaanse toeschrijving.",
+   "bronnen": [
+    {
+     "titel": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html"
+    },
+    {
+     "titel": "NOS",
+     "url": "https://nos.nl/artikel/2643772-iran-bestookt-koeweit-opnieuw-ook-tanker-in-straat-van-hormuz-getroffen"
+    }
+   ]
+  },
+  {
+   "claim": "De IRGC heeft een communicatiecentrum voor Amerikaanse drones op Ali Al Salem vernietigd.",
+   "media": [
+    "Al Jazeera",
+    "NOS",
+    "Stars and Stripes"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "Dat de IRGC dit claimt is gedocumenteerd; een VS-functionaris noemt het onwaar. Satellietbeeld of andere onafhankelijke verificatie ontbreekt. De media brengen het als claim en NOS zegt dat onduidelijk is of de basis is geraakt.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera, 14-12",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    },
+    {
+     "titel": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html"
+    }
+   ]
+  },
+  {
+   "claim": "Het is vergelding voor een Amerikaanse aanval op een telecomtoren bij Hengam.",
+   "media": [
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "Alleen Iran stelt dit, en noemt de aanval zelf mislukt. Washington bevestigt het niet en een expliciete ontkenning is ook niet gevonden. Al Jazeera schrijft het als Iraanse bewering.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera, 14-12",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    }
+   ]
+  },
+  {
+   "claim": "UKMTO bevestigt dat een tanker 11 zeemijl NO van Limah door een onbekend projectiel is geraakt, zonder slachtoffers.",
+   "media": [
+    "TPO",
+    "Al Jazeera",
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "De UKMTO-waarschuwing 241-26 meldt een projectiel, brand en geen slachtoffers, op basis van de kapitein. Er wordt geen dader genoemd, en de media doen dat ook niet. De Qatarese LNG-tanker Al Kharsaah is een apart voorval.",
+   "bronnen": [
+    {
+     "titel": "UKMTO 241-26",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_241-26.pdf?rev=59fb4ef1f2674df3a9704c8bc49fe68e"
+    }
+   ]
+  },
+  {
+   "claim": "Drie tot vijf tankers liepen op mijnen, volgens Iran; CENTCOM ontkent.",
+   "media": [
+    "TPO",
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "De media brengen dit als tegenstelling, wat correct is; de aantallen wisselen (vijf, drie, twee). CENTCOM ontkent alleen voor internationaal erkende vaarroutes, terwijl Iran een 'restricted area' oostelijk van de zeestraat noemt, dus de claims sluiten elkaar niet volledig uit. JMIC meldt wel vier getroffen tankers sinds 1 december.",
+   "bronnen": [
+    {
+     "titel": "Shafaq (CENTCOM)",
+     "url": "https://shafaq.com/en/World/CENTCOM-rejects-IRGC-claim-over-five-mined-vessels"
+    },
+    {
+     "titel": "Gulf News (JMIC)",
+     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+    }
+   ]
+  },
+  {
+   "claim": "Het Pentagon meldt minstens 23 Amerikaanse doden, 11 door vijandelijk handelen, en minstens tien aanvallen op koopvaardij deze maand.",
+   "media": [
+    "Stars and Stripes"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Dit is gedocumenteerd als opgave van Pentagon en UKMTO, maar alleen via Stripes. JMIC telt vier getroffen tankers in de zeestraat; het verschil is waarschijnlijk afbakening, maar dat is niet uitgezocht.",
+   "bronnen": [
+    {
+     "titel": "Stars and Stripes",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html"
+    },
+    {
+     "titel": "Gulf News (JMIC)",
+     "url": "https://gulfnews.com/world/mena/fact-check-iran-reports-five-tankers-hit-mines-in-hormuz-us-disputes-irgc-claim-1.500782480"
+    }
+   ]
+  },
+  {
+   "claim": "Brent noteert circa 85 dollar.",
+   "media": [
+    "TPO"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "Het dossier vond geen bron van 14 of 15 december die dit bevestigt. De claim staat in de lead van TPO zonder bronvermelding in de gelezen tekst.",
+   "bronnen": [
+    {
+     "titel": "TPO",
+     "url": "https://tpo.nl/2026/12/14/iran-drones-koeweit-tanker-hormuz/"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Iran (IRGC, minister Araghchi)",
+   "belang": "Wil doorvaart buiten Iraanse toestemming ontmoedigen en schuld voor gerichte aanvallen verleggen",
+   "argument": "Legitieme vergelding onder artikel 51; een basis die aanvallers steunt is een doelwit; omzeilen van Hormuz-regels schendt het memorandum van juni.",
+   "onderbouwing": "Al Jazeera, 14-12. Juristen op Opinio Juris betwijfelen dat het passief gastland zijn een geweldsrecht geeft."
+  },
+  {
+   "wie": "VS (CENTCOM, anonieme functionaris)",
+   "belang": "Steunt begeleide olie-export en blokkade met een 'routes zijn schoon'-verhaal",
+   "argument": "Alles onderschept, 'all Iranian claims are false'; geen schepen op mijnen in erkende vaarroutes.",
+   "onderbouwing": "Stars and Stripes, Shafaq. De functionaris is anoniem en geeft geen onderbouwing; AP vond eerder met satellietbeelden dat Ali Al Salem minstens 30 keer is geraakt."
+  },
+  {
+   "wie": "Trita Parsi (Substack) en Amerikaanse Democraten",
+   "belang": "Kritiek op de oorlog als geheel",
+   "argument": "Geen van beide partijen kan zijn doel met geweld bereiken; extra oorlogsgeld zonder instemming van het Congres blokkeren.",
+   "onderbouwing": "Gaat over de oorlog, niet over deze aanval."
+  }
+ ],
+ "open_vragen": [
+  "Is er schade op Ali Al Salem? Satellietbeeld ontbreekt.",
+  "Vond de aanval op Hengam plaats?",
+  "Wie of wat trof de tanker bij Limah en de Al Kharsaah?",
+  "Vallen de door Iran genoemde mijntankers samen met de schepen die UKMTO meldt?",
+  "Komt er een onafhankelijk onderzoek naar de dood van de twee Italiaanse technici op 26 november?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "TPO",
+  "Al Jazeera",
+  "Stars and Stripes"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Al Jazeera",
+   "waarom": "Schrijft de aanvalsclaim en de Hengam-aanleiding toe aan de IRGC en zet Koeweitse veroordeling en Amerikaanse ontkenning ernaast."
+  },
+  {
+   "medium": "NOS",
+   "waarom": "Zet in de lead dat onduidelijk is of de basis is geraakt."
+  }
+ ],
+ "toetsing": {
+  "a": "Klopt grotendeels",
+  "b": "Klopt grotendeels",
+  "eind": "Klopt grotendeels"
+ },
+ "motivering": ""
+}

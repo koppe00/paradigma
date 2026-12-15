@@ -9,6 +9,8 @@
 - **Ronde 3/4 (20 acties, totaal 45):** Budanov over de ruil, Euronews en Kyiv Independent (Trump 8 december), IBTimes UK, NOS 13 december opnieuw gelezen, Rijksoverheid (persbericht en letterlijke tekst persconferentie), Gray DC, Russische zoekpoging naar ontwikkelingen van 14 december, Chinese staatsmedia (Xinhua via Sina), Fudan-analyse, families van krijgsgevangenen.
 - **Reden van stoppen:** **plafond (~45) bereikt.** Alle kernclaims zijn getoetst. De aangewezen partijen uit punt 4/5 zijn gericht doorzocht, voor een aantal zonder resultaat (zie *Open vragen*). De laatste vijf acties gaven weinig nieuws: geen Russische of andere melding van 14 december, Fudan-stuk is van januari 2026, families-zoekactie leverde alleen oude berichten op. Dat wijst ook op verzadiging.
 
+Wijzigt oordeel: mogelijk
+
 Status: afgerond
 
 ---
@@ -238,3 +240,22 @@ Status: afgerond
 - Liga.net ("London has called for the G20 summit not to be boycotted"): https://news.liga.net/en/politics/news/london-has-called-for-the-g20-summit-not-to-be-boycotted-due-to-the-lack-of-an-invitation-for-zelenskyy
 - Washington Examiner (opinie): https://www.washingtonexaminer.com/op-eds/4745096/trump-putin-g20-russia-reset-ukraine/
 - Kyiv Independent (families krijgsgevangenen, ouder): https://kyivindependent.com/he-is-still-being-tortured-ukrainian-families-plead-for-all-for-all-prisoner-swap-ahead-of-trump-putin-summit
+
+
+---
+
+## Update 15 december 2026 (18:20)
+Verantwoording update: 4 acties (1 fetch AA, 1 fetch IBTimes, 2 zoekopdrachten). Gestopt: verzadiging, geen tweede bron voor de VRT-kop; zoekresultaten gaven alleen oude (2025) of al bekende stukken.
+
+- **Zelensky (gedocumenteerd, AA-ochtendbriefing 15-12, gelezen):** Kyiv is bereid tot een volledig bestand rond westerse Kerst, Nieuwjaar en orthodoxe Kerst, inclusief drone- en raketaanvallen: "Ukraine is prepared to ensure this on its part". Parameters met de VS "in de komende dagen". "Russia must share this desire". Merz: Moskou moet eerst het vechten stoppen. Oekraïne trekt het voorstel dus breder dan de zes dagen die Moskou bevestigde.
+- **Rusland kondigt "nu ook" een bestand rond de kerstdagen aan: (onbevestigd).** Alleen de VRT-kop is gezien, de pagina is niet bereikt. De AA-briefing meldt geen Russische aankondiging en laat Zelensky juist zeggen dat Rusland dat verlangen "moet delen". IBTimes (12-12, laatst opgehaald 14-12) meldt dat het Kremlin alleen de pauzes van Nieuwjaar en orthodoxe Kerst bevestigde; 24-26 december is niet bevestigd. Zoekacties leverden geen Russische bevestiging (Peskov/Oesjakov) op. Mogelijk betreft de kop de al bekende twee pauzes rond de orthodoxe feestdagen, of een zeer recent bericht dat ik niet kon vinden. Niet als feit overnemen.
+- **Ruil 15-16 december:** nog niet bevestigd begonnen (IBTimes, stand 14-12); AA noemt hem niet. Open vraag 4 blijft open.
+- **G20 (gedocumenteerd, AA):** top loopt; VS-India handelsdeal getekend (Trump: "at least $500 billion"). AA noemt Poetins online deelname niet; open vraag 9 niet beantwoord. De NOS-melding over Poetin online is niet zelf opnieuw geverifieerd.
+- **Oordeel:** claim 2b (24-26 december) blijft "onjuist of misleidend als vaststaand gebracht" zolang Moskou niet bevestigt. Zou de VRT-kop kloppen, dan wijzigt dat claim 2b en de Russische-staatslezing (Peskov 2025: geen bestand om Oekraïne adem te geven); daarom "mogelijk". Verificatie nodig: vrt.be-pagina, TASS/Peskov-briefing 15-16 december.
+
+### Aanvulling 15 december (18:35): Russisch Defensie-bevestiging, tweede bron
+- Verantwoording: 4 extra acties (totaal update 8): Volkskrant-pagina (geblokkeerd, toestemming niet verleend), Russischtalige zoekopdracht, theins.ru (bleek een bericht van januari 2023, irrelevant), MSN/ANP-pagina (geblokkeerd). Gestopt: budget op, en twee routes per bron mislukt.
+- **Wat er ligt (alleen koppen/RSS-parafrase uit media.json, pagina's niet gelezen):** Volkskrant 14-12, "Rusland bevestigt staakt-het-vuren tijdens feestdagen" (Russisch ministerie van Defensie, bestand "rond Kerst en Oud en Nieuw"); ANP 14-12 05:17 GMT, "Rusland meldt bestand tijdens feestdagen" (zelfde strekking). Dit is een tweede en derde Nederlandse kop, maar ANP is vermoedelijk de bron van beide, dus geen onafhankelijke bevestiging, en geen kop is gelezen.
+- **Data: onduidelijk.** De koppen zeggen "Kerst en jaarwisseling" zonder data. Dat past bij de al bevestigde pauzes (31 dec-2 jan en 6-8 jan, waarvan de laatste het orthodoxe Kerstfeest omvat); "Kerst" kan dus 6-7 januari betekenen. Er is geen bron gevonden of gelezen die 24-26 december (westerse Kerst) door Rusland bevestigd noemt. Een primaire Russische Defensie-mededeling heb ik niet gevonden.
+- **Labels:** Russische bevestiging van een bestand rond de feestdagen: (aannemelijk), zonder gelezen bron. Russische bevestiging van 24-26 december: (onbevestigd). De VRT-"nu ook"-kop: (onbevestigd), vermoedelijk dezelfde ANP-melding.
+- **Oordeel:** claim 2b blijft (onjuist of misleidend als vaststaand gebracht) tot data zijn gelezen. "Wijzigt oordeel" blijft mogelijk; verificatie: ANP/Volkskrant-tekst of mil.ru-mededeling van 14 december, en Peskov-briefing 15-16 december.

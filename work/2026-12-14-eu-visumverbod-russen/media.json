@@ -1,0 +1,62 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Russische (ex-)militairen niet meer welkom in EU, Nederland wil ook verbod voor toeristen",
+  "lead": "Op de dag dat Poetin online deelneemt aan de G20 in Miami heeft Brussel het 22ste sanctiepakket aangenomen; Russische militairen en oud-strijders krijgen geen Schengenvisum meer. Verbod voor alle toeristen heeft onvoldoende steun; Italie verzet zich.",
+  "datum": "2026-12-14",
+  "url": "https://nos.nl/artikel/2643852-russische-ex-militairen-niet-meer-welkom-in-eu-nederland-wil-ook-verbod-voor-toeristen",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "NL Times",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Netherlands seeks EU-wide ban on Russian tourists",
+  "lead": "EU nam 22e pakket aan met visumverbod voor huidige en voormalige militairen; breder toeristenverbod nog zonder voldoende steun (EE, LV, LT, DK, NL voor; ES, FR, IT samen 70% van visa tegen).",
+  "datum": "2026-12-15",
+  "url": "https://nltimes.nl/2026/12/15/netherlands-seeks-eu-wide-ban-russian-tourists",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "Reuters (via UNN)",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "EU akkoord over 22e sanctiepakket tegen Rusland, met nieuwe verboden",
+  "lead": "Politiek akkoord op 14 dec volgens EU-diplomaten; formele goedkeuring later deze week verwacht; visumverbod voor strijders, sporters; looptijd sancties 6 maanden naar 3 jaar.",
+  "datum": "2026-12-14",
+  "url": "https://unn.ua/en/news/the-eu-has-agreed-on-the-22nd-package-of-sanctions-against-russia-with-new-bans-reuters",
+  "route": "WebSearch+WebFetch (doorgeefluik, geen Reuters-origineel)"
+ },
+ {
+  "medium": "Drimble (aggregator; NOS-tekst)",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "Akkoord EU-landen over 22e sanctiepakket tegen Rusland",
+  "lead": "alleen titel gezien",
+  "datum": "2026-12-14",
+  "url": "https://drimble.nl/economie/108883959/akkoord-eu-landen-over-22e-sanctiepakket-tegen-rusland.html",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "RD",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "EU-ministers eens over strenger visumbeleid voor Russen",
+  "lead": "alleen titel gezien (datum onbekend, mogelijk eerder)",
+  "datum": "onbekend",
+  "url": "https://www.rd.nl/a/eu-ministers-eens-over-strenger-visumbeleid-voor-russen",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "NU.nl, RTL, AD, Volkskrant, NRC, Trouw, FD, Telegraaf, ANP",
+  "soort": "gevestigd",
+  "gevonden": "niet gevonden",
+  "kop": "-",
+  "lead": "niet gevonden via WebSearch (ANP-tekst via nieuws.nl was een juni-artikel over het voorstel voor pakket 21)",
+  "datum": "-",
+  "url": "",
+  "route": "WebSearch"
+ }
+]

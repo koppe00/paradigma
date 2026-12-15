@@ -1,0 +1,82 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Iran bestookt Koeweit opnieuw, ook tanker in Straat van Hormuz getroffen",
+  "lead": "Iran voert voor de derde keer in een maand een luchtaanval uit op Koeweit; tegelijk is een tanker voor de kust van Oman getroffen. Of de basis is geraakt is onduidelijk.",
+  "datum": "2026-12-14",
+  "url": "https://nos.nl/artikel/2643772-iran-bestookt-koeweit-opnieuw-ook-tanker-in-straat-van-hormuz-getroffen",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "TPO",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Koeweit opnieuw doelwit van Iran, tanker in brand bij Hormuz",
+  "lead": "Derde aanval in een maand; UKMTO: tanker getroffen 11 zeemijl NO van Limah; Iraanse bronnen claimen 3-5 tankers op mijnen, CENTCOM ontkent; Brent ca. 85 dollar.",
+  "datum": "2026-12-14",
+  "url": "https://tpo.nl/2026/12/14/iran-drones-koeweit-tanker-hormuz/",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "Al Jazeera",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Why has Iran struck Kuwait's airbase again?",
+  "lead": "IRGC zegt communicatiecentrum voor Amerikaanse drones op Ali Al Salem te hebben vernietigd als vergelding voor aanval op Hengam; Koeweit veroordeelt; VS bevestigt niets; UKMTO: onbekend projectiel.",
+  "datum": "2026-12-14",
+  "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "Stars and Stripes",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Iran claims drone attack on Kuwaiti air base used by US forces",
+  "lead": "VS-functionaris: alle dronepogingen onderschept en \"all Iranian claims are false\"; Pentagon: minstens 23 Amerikaanse doden in de oorlog; minstens tien aanvallen op koopvaardij deze maand.",
+  "datum": "2026-12-14",
+  "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "Arab News",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "Kuwait calls Iranian drone attack 'dangerous escalation'",
+  "lead": "alleen titel gezien",
+  "datum": "2026-12-14",
+  "url": "https://www.arabnews.com/middle-east/kuwait-calls-iranian-drone-attack-dangerous-escalation-3016381",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "VRT",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "LIVE Koeweit meldt \"vijandige droneaanval\"",
+  "lead": "alleen titel gezien",
+  "datum": "2026-12-14",
+  "url": "https://www.vrt.be/vrtnws/nl/liveblog/koeweit-meldt-vijandige-droneaanval~1784611610051/",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "Iran International",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "US intercepted all Iranian drone attacks on forces in Kuwait",
+  "lead": "alleen titel gezien (Iraanse diaspora-media, soort: gevestigd maar niet-onpartijdig)",
+  "datum": "2026-12-15",
+  "url": "https://www.iranintl.com/en/202612152409",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "NU.nl, RTL, AD, Volkskrant, NRC, Trouw, FD, Telegraaf, ANP, Reuters, AP, BBC",
+  "soort": "gevestigd",
+  "gevonden": "niet gevonden",
+  "kop": "-",
+  "lead": "niet gevonden/niet bereikt",
+  "datum": "-",
+  "url": "",
+  "route": "WebSearch"
+ }
+]

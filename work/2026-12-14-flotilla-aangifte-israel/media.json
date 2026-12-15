@@ -1,0 +1,72 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Nederlandse flotilla-deelnemers doen aangifte tegen Israel om marteling",
+  "lead": "Zeven Nederlanders die in mei naar Gaza probeerden te varen doen aangifte tegen Israelische militairen en leidinggevenden: vrijheidsberoving en foltering, twee ook aanranding, een verkrachting. Ook tegen politiek verantwoordelijken zoals toenmalig minister Ben-Gvir. Geen reactie Israel op pagina.",
+  "datum": "2026-12-14",
+  "url": "https://nos.nl/artikel/2643762-nederlandse-flotilla-deelnemers-doen-aangifte-tegen-israel-om-marteling",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "ANP (via nieuws.nl)",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Nederlandse flotillavaarders doen aangifte van marteling Israel",
+  "lead": "Zeven deelnemers aan Global Sumud Flotilla doen bij het OM aangifte; een deelnemer meerdere gebroken ribben, zenuwschade door handboeien, drie kregen infuus wegens uitdroging.",
+  "datum": "2026-12-14",
+  "url": "https://nieuws.nl/algemeen/nederlandse-flotillavaarders-doen-aangifte-van-marteling-israel",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "Hart van Nederland",
+  "soort": "gevestigd",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Nederlandse flotillavaarders doen aangifte van marteling en verkrachting",
+  "lead": "Aangifte bij OM tegen het Israelische leger; Italie, Spanje, Polen en Frankrijk startten eerder procedures; geen reactie Israel, geen onafhankelijke verificatie.",
+  "datum": "2026-12-14",
+  "url": "https://www.hartvannederland.nl/buitenlands-nieuws/gaza-conflict/artikelen/acitvisten-flotilla-gaza-israel-aangifte-mishandeling",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "TPO",
+  "soort": "alternatief",
+  "gevonden": "ja, gelezen via WebFetch",
+  "kop": "Aangifte tegen Israel door zeven Nederlandse opvarenden",
+  "lead": "Zeven aangevers; OM beoordeelt of er onderzoek komt; Israelische gevangenisdienst noemde in mei (tegenover AFP) soortgelijke beschuldigingen \"volledig ongegrond\".",
+  "datum": "2026-12-14",
+  "url": "https://tpo.nl/2026/12/14/flotilla-deelnemers-aangifte-israel-marteling/",
+  "route": "WebSearch+WebFetch"
+ },
+ {
+  "medium": "NU.nl (alleen via aggregator-titel)",
+  "soort": "gevestigd",
+  "gevonden": "alleen kop",
+  "kop": "Zeven activisten uit Nederland beschuldigden Israelische militairen van marteling",
+  "lead": "alleen aggregator-vermelding gezien, zelf niet gelezen",
+  "datum": "2026-12-14",
+  "url": "https://newsagentdata.com/news/a/1378316360-nu-nl-sem-aktivistov-iz-niderlandov-obvinili-voennykh",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "Beloud / IslamOmroep / Marokko.nl",
+  "soort": "alternatief",
+  "gevonden": "alleen kop",
+  "kop": "diverse koppen over zeven Nederlanders die aangifte doen",
+  "lead": "alleen titels gezien",
+  "datum": "2026-12-14",
+  "url": "https://islamomroep.nl/2026/12/14/zeven-gazavaarders-doen-aangifte-tegen-israelische-militairen/",
+  "route": "WebSearch"
+ },
+ {
+  "medium": "RTL, AD, Volkskrant, NRC, Trouw, FD, Telegraaf",
+  "soort": "gevestigd",
+  "gevonden": "niet gevonden",
+  "kop": "-",
+  "lead": "niet gevonden",
+  "datum": "-",
+  "url": "",
+  "route": "WebSearch"
+ }
+]

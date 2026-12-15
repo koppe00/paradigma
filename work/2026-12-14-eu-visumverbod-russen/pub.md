@@ -1,6 +1,6 @@
 ### Visumverbod voor Russische strijders: politiek akkoord, geen eindtekst
 
-**Het 22e sanctiepakket is niet "aangenomen" maar politiek goedgekeurd, en het verbod geldt alleen voor wie meevocht; de definitieve tekst volgt naar verwachting donderdag.**
+**Het 22e sanctiepakket is politiek goedgekeurd, maar de rechtstekst moet nog komen; het visumverbod geldt voor Russen die meevochten, niet voor toeristen.**
 
 EU-ministers gaven op 14 december politieke goedkeuring aan het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten voor kort verblijf. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus de precieze reikwijdte is voorlopig.
 

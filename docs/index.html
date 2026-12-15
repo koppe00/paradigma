@@ -169,16 +169,17 @@ function tline(a){const t=a.toetsing;if(!t)return'';
   return`<p class="vs">Twee toetsers verschilden van mening (${esc(t.a)} tegenover ${esc(t.b)}); een derde toetser besliste: ${esc(a.motivering)}</p>`}
 function mediaHtml(a){return a.media.length?`<details class="mk"><summary>Koppen in de media (${a.media.length})</summary><ul>${a.media.map(m=>`<li><b>${esc(m.medium)}</b>: ${m.url?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.kop)}</a>`:esc(m.kop)}</li>`).join('')}</ul></details>`:''}
 function article(a){
-  const corr=a.corrections||[];
+  const corr=a.corrections||[];const k=a.pub.indexOf('<h4'),intro=k>0?a.pub.slice(0,k):'',rest=k>0?a.pub.slice(k):a.pub;
   view.innerHTML=`<article class="art read"><div class="crumbs"><a href="#home">Voorpagina</a>›<a href="#${a.regionKey}">${esc(a.region)}</a>${a.catKey?`›<a href="#r-${a.catKey}">${esc(a.cat)}</a>`:''}</div>
   <span class="kick">${esc(kick(a))}</span><h1>${esc(a.title)}</h1><p class="s">${esc(a.sub)}</p>
   <div class="stamp">Gepubliceerd ${fmt(a.published)}${a.updated?` · Bijgewerkt ${fmt(a.updated)}`:''}</div>
+  <div class="body">${intro}</div>
   <div class="verdict"><b>Hoe de media het brachten</b>${vtag(a.verdict)}<p>${esc(a.verdictWhy)}</p>
   ${a.good.length?`<p class="vs"><b>Goed gebracht door</b> ${a.good.map(g=>esc(g.medium)).join(', ')}.</p>`:''}
   ${a.tested.length?`<p class="vs"><b>Getoetst</b> ${a.tested.map(esc).join(', ')}.</p>`:''}
   ${tline(a)}
   <p style="font-size:14px;margin-top:10px"><a href="#claims" style="color:var(--slate)">Bekijk de beweringen één voor één</a></p></div>
-  <div class="body">${a.pub}</div>
+  <div class="body">${rest}</div>
   ${slot('art')}
   <h2 class="part" id="claims">Bewering voor bewering</h2><p class="hint">Wat er in de media werd gemeld, en wat de bronnen zeggen. Tik op een bewering voor de toelichting.</p>
   <div class="claims">${claimsHtml(a)}</div>${mediaHtml(a)}

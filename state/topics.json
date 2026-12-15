@@ -31,7 +31,7 @@
   "status": "gepubliceerd",
   "titel": "Stroomstoring Raalte en omgeving na ruim 40 uur opgelost; 22.000 huishoudens getroffen",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-15T22:57",
+  "updated": "2026-12-16T00:09",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -40,11 +40,11 @@
   ],
   "oordeel": "Klopt grotendeels",
   "last_checked": "2026-12-14T17:00",
-  "hash": "3450be718065",
+  "hash": "2bd17f3d74c4",
   "card": {
    "id": "2026-12-12-stroomstoring-raalte",
    "title": "Raalte na ruim 40 uur weer volledig aan het net",
-   "sub": "De berichtgeving klopte grotendeels, maar de lange uitval trof vooral een staart van enkele duizenden aansluitingen, en de oorzaak is nog onbekend.",
+   "sub": "De lange uitval trof vooral een staart van enkele duizenden aansluitingen; de oorzaak is nog onbekend.",
    "lead": "Na een brand door kortsluiting in een stroomstation in Raalte zaten vrijdag 11 december volgens netbeheerder Enexis zo'n 22.000 klanten zonder stroom. Zaterdagavond om 22:15 was de stroomvoorziening overal hersteld, ruim 42 uur na het begin. Wat de kortsluiting veroorzaakte, is nog niet bekend, en een deel van het station moet worden vervangen.",
    "region": "Nederland",
    "regionKey": "nl",
@@ -52,22 +52,22 @@
    "catKey": "energie",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-15T22:57"
+   "updated": "2026-12-16T00:09"
   }
  },
  "2026-12-11-tijdelijke-huurcontracten": {
   "status": "gepubliceerd",
   "titel": "Kabinet wil tijdelijke huurcontracten weer beperkt toestaan; shortstay max. 30 nachten",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-15T22:57",
+  "updated": "2026-12-16T00:09",
   "corrections": [],
   "oordeel": "Klopt, maar mist context",
   "last_checked": "2026-12-14T17:00",
-  "hash": "464df0269ca6",
+  "hash": "823f00bc6fb6",
   "card": {
    "id": "2026-12-11-tijdelijke-huurcontracten",
    "title": "Kabinet wil tijdelijke huur weer toestaan op tijdelijke plekken",
-   "sub": "Het plan werd juist gemeld, maar is op punten minder tijdelijk dan eerdere voorstellen, en de belofte van meer aanbod is niet met cijfers onderbouwd.",
+   "sub": "Het plan is op punten minder tijdelijk dan eerdere voorstellen, en de belofte van meer woningaanbod is niet met cijfers onderbouwd.",
    "lead": "Het kabinet wil tijdelijke huurcontracten weer toestaan op plekken waar permanent wonen niet mag, zoals omgebouwde scholen en kantoren, mits de gemeente een vergunning geeft. Studenten krijgen volgens het kabinet een eigen contract voor de duur van hun studie en short stay wordt beperkt tot 30 nachten. Dit maakte het kabinet vrijdag 11 december bekend; het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie en moet daarna nog door beide Kamers.",
    "region": "Nederland",
    "regionKey": "nl",
@@ -75,7 +75,7 @@
    "catKey": "wonen",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-15T22:57"
+   "updated": "2026-12-16T00:09"
   }
  },
  "2026-12-11-match-act-asml": {
@@ -188,7 +188,7 @@
   "status": "gepubliceerd",
   "titel": "Trump: feestdagen-gevechtspauzes en ruil van 3.404 gevangenen in Oekraïne; Poetin online bij G20 in Miami, Zelensky niet uitgenodigd",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-15T22:57",
+  "updated": "2026-12-16T00:09",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -197,11 +197,11 @@
   ],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "7cc7b6bb19f3",
+  "hash": "e6a14adc10f9",
   "card": {
    "id": "2026-12-11-feestdagenpauzes-g20",
    "title": "Twee feestdagenpauzes in Oekraïne, Poetin online bij G20",
-   "sub": "Er zijn twee gevechtspauzes van samen zes dagen afgesproken; een pauze op 24 tot 26 december is niet bevestigd, ook al meldde de NOS dat wel.",
+   "sub": "Er zijn twee gevechtspauzes van samen zes dagen afgesproken; of er ook van 24 tot 26 december een pauze komt, is niet bevestigd.",
    "lead": "Na een telefoongesprek van 45 minuten op 11 december zei Trump dat Poetin instemt met twee gevechtspauzes in Oekraïne, van 31 december tot 2 januari en van 6 tot 8 januari, en met een ruil van 3.404 krijgsgevangenen. Poetin neemt volgens het Kremlin online deel aan de G20-top in Miami; Zelensky is niet uitgenodigd. Of de pauzes standhouden en de ruil doorgaat, is nog open.",
    "region": "Internationaal",
    "regionKey": "int",
@@ -209,7 +209,7 @@
    "catKey": "conflict",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-15T22:57"
+   "updated": "2026-12-16T00:09"
   }
  },
  "2026-12-11-luchtaanval-saada": {
@@ -294,14 +294,14 @@
   "titel": "EU-landen: Russische (ex-)militairen krijgen geen Schengenvisum meer; Nederland wil ook toeristenverbod, Italie verzet zich",
   "published": "2026-12-15T18:36",
   "last_checked": null,
-  "updated": "2026-12-15T22:57",
+  "updated": "2026-12-16T00:09",
   "corrections": [],
-  "hash": "83f480fe74ff",
+  "hash": "44450bd31927",
   "oordeel": "Overdreven gebracht",
   "card": {
    "id": "2026-12-14-eu-visumverbod-russen",
    "title": "Visumverbod voor Russische strijders: politiek akkoord, geen eindtekst",
-   "sub": "Het 22e sanctiepakket is niet \"aangenomen\" maar politiek goedgekeurd, en het verbod geldt alleen voor wie meevocht; de definitieve tekst volgt naar verwachting donderdag.",
+   "sub": "Het 22e sanctiepakket is politiek goedgekeurd, maar de rechtstekst moet nog komen; het visumverbod geldt voor Russen die meevochten, niet voor toeristen.",
    "lead": "EU-ministers gaven op 14 december politieke goedkeuring aan het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten voor kort verblijf. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus de precieze reikwijdte is voorlopig.",
    "region": "Internationaal",
    "regionKey": "int",
@@ -309,7 +309,7 @@
    "catKey": "politiek",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-15T18:36",
-   "updated": "2026-12-15T22:57"
+   "updated": "2026-12-16T00:09"
   }
  },
  "2026-12-14-iran-koeweit-hormuz": {

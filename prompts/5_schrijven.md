@@ -26,6 +26,7 @@ de uitklapbare beweringen op de site geven de details.>
 
 #### Wat nog niet bekend is
 ```
+- Kop, onderkop en intro gaan over het nieuws, niet over de media: geen "is niet X", "meldde de NOS" of "de berichtgeving klopte". Correcties op de media horen in "Wat de media meldden".
 - Als de feiten onzeker zijn, draagt de intro die onzekerheid zelf. Breng een onbevestigde bewering nooit als feit,
   ook niet in de kop.
 - Klopt de berichtgeving grotendeels, zeg dat dan in "Wat de media meldden" ook kort en zonder overdrijving.

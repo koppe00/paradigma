@@ -1,6 +1,6 @@
 ### Kabinet wil tijdelijke huur weer toestaan op tijdelijke plekken
 
-**Het plan werd juist gemeld, maar is op punten minder tijdelijk dan eerdere voorstellen, en de belofte van meer aanbod is niet met cijfers onderbouwd.**
+**Het plan is op punten minder tijdelijk dan eerdere voorstellen, en de belofte van meer woningaanbod is niet met cijfers onderbouwd.**
 
 Het kabinet wil tijdelijke huurcontracten weer toestaan op plekken waar permanent wonen niet mag, zoals omgebouwde scholen en kantoren, mits de gemeente een vergunning geeft. Studenten krijgen volgens het kabinet een eigen contract voor de duur van hun studie en short stay wordt beperkt tot 30 nachten. Dit maakte het kabinet vrijdag 11 december bekend; het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie en moet daarna nog door beide Kamers.
 

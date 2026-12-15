@@ -1,6 +1,6 @@
 ### Twee feestdagenpauzes in Oekraïne, Poetin online bij G20
 
-**Er zijn twee gevechtspauzes van samen zes dagen afgesproken; een pauze op 24 tot 26 december is niet bevestigd, ook al meldde de NOS dat wel.**
+**Er zijn twee gevechtspauzes van samen zes dagen afgesproken; of er ook van 24 tot 26 december een pauze komt, is niet bevestigd.**
 
 Na een telefoongesprek van 45 minuten op 11 december zei Trump dat Poetin instemt met twee gevechtspauzes in Oekraïne, van 31 december tot 2 januari en van 6 tot 8 januari, en met een ruil van 3.404 krijgsgevangenen. Poetin neemt volgens het Kremlin online deel aan de G20-top in Miami; Zelensky is niet uitgenodigd. Of de pauzes standhouden en de ruil doorgaat, is nog open.
 

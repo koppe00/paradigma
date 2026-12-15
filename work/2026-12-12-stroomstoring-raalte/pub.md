@@ -1,6 +1,6 @@
 ### Raalte na ruim 40 uur weer volledig aan het net
 
-**De berichtgeving klopte grotendeels, maar de lange uitval trof vooral een staart van enkele duizenden aansluitingen, en de oorzaak is nog onbekend.**
+**De lange uitval trof vooral een staart van enkele duizenden aansluitingen; de oorzaak is nog onbekend.**
 
 Na een brand door kortsluiting in een stroomstation in Raalte zaten vrijdag 11 december volgens netbeheerder Enexis zo'n 22.000 klanten zonder stroom. Zaterdagavond om 22:15 was de stroomvoorziening overal hersteld, ruim 42 uur na het begin. Wat de kortsluiting veroorzaakte, is nog niet bekend, en een deel van het station moet worden vervangen.
 

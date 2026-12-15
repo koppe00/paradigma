@@ -36,7 +36,7 @@ nav a:hover,nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
 <div class="draft" id="draft" hidden>Conceptversie, niet openbaar. Inhoud is door AI-agents gemaakt en nog niet door een redacteur gecontroleerd.</div>
 <header><div class="wrap">
   <div class="mast">
-    <div><span class="tab"></span><a class="logo" href="#home">Paradigma</a><div class="tag">het nieuws van alle kanten</div></div>
+    <div><span class="tab"></span><a class="logo" href="#home">Paradigma</a><div class="tag" id="tag"></div></div>
     <div class="meta" id="date"></div>
   </div>
   <nav><a href="#home" id="n-home">Voorpagina</a><a href="#nl" id="n-nl">Nederland</a><a href="#int" id="n-int">Internationaal</a><a href="#methode" id="n-methode">Werkwijze</a></nav>
@@ -219,7 +219,7 @@ function route(){
 }
 let last='';
 addEventListener('hashchange',()=>{if(location.hash==='#claims'){document.getElementById('claims')?.scrollIntoView({behavior:'smooth'});try{history.replaceState(null,'',last||'#home')}catch(e){}return}last=location.hash;route()});
-fetch('data.json').then(r=>r.json()).then(j=>{D=j;document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;document.getElementById('tag').textContent=C().tagline||'';if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
 }
 </script>
 </body>

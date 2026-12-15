@@ -20,6 +20,8 @@
 - Bij een gebruikslimiet: schrijf direct weg wat je hebt, zet de status op onvolledig en stop.
 
 **Werkende routes (getest)**
+- Eerst `state/feeds/latest.json` (koppen en leads van de vaste medialijst). In geplande runs kan WebFetch alleen URL's
+  openen die uit een WebSearch-resultaat komen; zelf samengestelde URL's worden geweigerd.
 - Nederlandse media: Bing News RSS via WebFetch, `https://www.bing.com/news/search?q=<termen>+site%3A<domein>&format=rss`.
 - NOS: `https://feeds.nos.nl/nosnieuwsalgemeen` (en binnenland/buitenland).
 - Geblokkeerd voor agents: tweedekamer.nl, open.overheid.nl, telegraaf.nl en de meeste krantensites direct. Probeer

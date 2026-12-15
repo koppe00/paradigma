@@ -61,6 +61,8 @@ main{padding:28px 0 60px}
 .card:hover h3,.lead a:hover h2{color:var(--slate)}
 .sec{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-size:24px;font-weight:600;margin:36px 0 0;padding-top:12px;border-top:3px solid var(--ink)}
 @media(max-width:760px){.lead{grid-template-columns:1fr}}
+.intro{margin:8px 0 28px;padding:18px 20px;background:var(--panel);border-left:4px solid var(--red);font-size:16px;line-height:1.55}.intro p{margin:0 0 8px}.intro p:last-of-type{margin-bottom:0}.intro a{font-size:14px}
+@media(max-width:760px){.intro{font-size:15px;padding:14px 16px}}
 </style>
 
 <style>
@@ -152,7 +154,7 @@ function home(filter){
   const r=recent(list);if(r.length>=4)list=r;
   const L=list.find(a=>a.id===D.lead)||list[0],rest=list.filter(a=>a!==L);
   const nl=rest.filter(a=>a.regionKey==='nl'),int=rest.filter(a=>a.regionKey==='int');
-  view.innerHTML=`<section class="lead"><a href="#a-${esc(L.id)}" style="text-decoration:none"><div class="vline"><span class="kick">${esc(kick(L))}</span>${vtag(L.verdict)}</div><h2>${esc(L.title)}</h2><p class="s">${esc(L.sub)}</p><p style="margin:0">${esc(L.lead)}</p></a>
+  view.innerHTML=`${D.intro?`<section class="intro">${D.intro}<a href="#methode">Zo werken we</a></section>`:''}<section class="lead"><a href="#a-${esc(L.id)}" style="text-decoration:none"><div class="vline"><span class="kick">${esc(kick(L))}</span>${vtag(L.verdict)}</div><h2>${esc(L.title)}</h2><p class="s">${esc(L.sub)}</p><p style="margin:0">${esc(L.lead)}</p></a>
   <aside><h3>Hoe de media het brachten</h3><p>Bij elk artikel staat ons oordeel over de berichtgeving in de gevestigde media: klopt het, mist het context, is het overdreven of op onderdelen onjuist?</p><p>In het artikel klapt u elke bewering open, met de bronnen. Daaronder ligt het volledige onderzoek.</p><p style="margin:0"><a href="#methode">Over onze werkwijze</a></p>${slot('home')}</aside></section>
   ${nl.length?`<h2 class="sec">Nederland</h2><div class="grid">${nl.map(card).join('')}</div>`:''}
   ${int.length?`<h2 class="sec">Internationaal</h2><div class="grid">${int.map(card).join('')}</div>`:''}

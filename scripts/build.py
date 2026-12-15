@@ -130,6 +130,7 @@ corr = [{'id': k, 'title': v.get('card', {}).get('title', k), **c} for k, v in t
 corr.sort(key=lambda x: x['date'], reverse=True)
 cfg = json.loads((ROOT / 'site' / 'config.json').read_text())
 (D / 'data.json').write_text(json.dumps({'built': NOW, 'lead': lead, 'articles': index, 'balans': bal, 'corrections': corr,
+    'intro': md((ROOT / 'site' / 'intro.md').read_text()) if (ROOT / 'site' / 'intro.md').exists() else '',
     'methode': md((ROOT / 'site' / 'methode.md').read_text()), 'colofon': md((ROOT / 'site' / 'colofon.md').read_text()),
     'config': cfg}, ensure_ascii=False))
 (S / 'topics.json').write_text(json.dumps(topics, ensure_ascii=False, indent=1))

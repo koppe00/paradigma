@@ -20,6 +20,8 @@
    "lead": "Het kabinet heeft vrijdag 11 december Terneuzen aangewezen als locatie voor de eerste nieuwe grote kerncentrales in Nederland. De twee Groningse opties in de Eemshaven vallen voorlopig af. Het formele besluit volgt in de tweede helft van 2027, en of het twee centrales worden of één, staat nog niet vast.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Klimaat & energie",
+   "catKey": "energie",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -46,6 +48,8 @@
    "lead": "Na een brand in een stroomstation in Raalte zaten vrijdag 11 december zo'n 22.000 klanten van netbeheerder Enexis zonder stroom. Zaterdagavond om 22:15 was de stroomvoorziening volgens Enexis overal hersteld, ruim 42 uur na het begin. Wat de kortsluiting veroorzaakte, is nog niet bekend, en een deel van het station moet worden vervangen.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Klimaat & energie",
+   "catKey": "energie",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -67,6 +71,8 @@
    "lead": "Minister Boekholt-O'Sullivan (Volkshuisvesting) wil tijdelijke huurcontracten weer toestaan op plekken waar permanent wonen niet mag, zoals omgebouwde scholen en kantoren. Studenten krijgen een eigen contract voor de duur van hun studie en short stay wordt beperkt tot 30 nachten. Het kabinet maakte dat vrijdag 11 december bekend; het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Wonen",
+   "catKey": "wonen",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -93,6 +99,8 @@
    "lead": "Het Amerikaanse Huis van Afgevaardigden heeft op 10 december de behandeling van de defensiewet (NDAA) voorlopig geblokkeerd. Daardoor is ook de MATCH Act, die de export van chipmachines van ASML naar China verder moet beperken, nog niet aangenomen. Maandag 14 december probeert de Rules Committee van het Huis het pakket vlot te trekken.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Economie",
+   "catKey": "economie",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -114,6 +122,8 @@
    "lead": "De laatste zorgvilla's van Villa ExpertCare sluiten eind december: Rijswijk op 24 december, Wezep op 31 december. Volgens de minister van VWS was half november voor zestien ernstig zieke kinderen nog geen passende vervolgplek gevonden. Een oplossing voor de sector als geheel is er niet; nieuwe tarieven voor medische kindzorg komen pas in 2028.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Zorg",
+   "catKey": "zorg",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -144,6 +154,8 @@
    "lead": "Bij een reeks explosies in de springstoffenfabriek Prva Iskra in het dorp Barič, bij Belgrado, zijn in de nacht van zaterdag 12 december veertien mensen omgekomen. Ruim 1.700 mensen zochten medische hulp. Volgens NOS zijn 6.600 inwoners van Barič geëvacueerd; zij kunnen voorlopig niet terug.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Veiligheid & recht",
+   "catKey": "veiligheid",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-15T18:36"
@@ -165,6 +177,8 @@
    "lead": "Koning Filip heeft zaterdag 12 december het ontslag aanvaard van de Belgische regering van premier Bart De Wever (N-VA). Een laatste onderhandelingsronde over ruim 10 miljard euro aan besparingen liep in de nacht ervoor vast. De regering handelt nu alleen de lopende zaken af.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Politiek",
+   "catKey": "politiek",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -191,6 +205,8 @@
    "lead": "De Amerikaanse president Trump heeft na een telefoongesprek met de Russische president Poetin twee gevechtspauzes in Oekraïne rond de jaarwisseling aangekondigd, plus een grote gevangenenruil. Poetin neemt online deel aan de G20-top die op 14 december in Miami begon. De Oekraïense president Zelensky is niet uitgenodigd.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Oorlog & conflict",
+   "catKey": "conflict",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-15T18:36"
@@ -212,6 +228,8 @@
    "lead": "Een luchtaanval heeft vrijdag 11 december een detentiecentrum in Saada in Noord-Jemen verwoest. Volgens de Houthi's kwamen zeker 55 mensen om, later bijgesteld naar 57, en raakten 27 mensen gewond. Zij wijten de aanval aan Saudi-Arabië, dat tot en met 14 december niet heeft gereageerd.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Oorlog & conflict",
+   "catKey": "conflict",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -238,6 +256,8 @@
    "lead": "Tweede Kamerleden zijn niet overtuigd door Snapchat, TikTok en Meta, die zeggen hard te werken om schadelijke content bij kinderen weg te houden. Dat bleek woensdag 9 december tijdens een rondetafelgesprek van de Kamercommissie Digitale Zaken over sociale media en kinderrechten. Woensdag 16 december debatteert de Kamer erover met staatssecretaris Aerdts (Digitale Economie en Soevereiniteit).",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Tech & privacy",
+   "catKey": "tech",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
    "updated": "2026-12-14T17:46"
@@ -258,6 +278,8 @@
    "lead": "Op maandag 14 december, rond 11.30 uur, vond een steekincident plaats op een school aan de Patersweg in Dordrecht, volgens de media een mbo-school. Een 17-jarige jongen werd gereanimeerd maar overleed ter plaatse. De politie hield twee 17-jarige jongens aan; zij zijn verdachten, en wie wat deed is niet bekendgemaakt. Het motief wordt nog onderzocht.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Veiligheid & recht",
+   "catKey": "veiligheid",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T06:51",
    "updated": "2026-12-15T22:23"
@@ -283,6 +305,8 @@
    "lead": "EU-ministers hebben op 14 december politiek ingestemd met het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus alles over de precieze reikwijdte is voorlopig.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Politiek",
+   "catKey": "politiek",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-15T18:36",
    "updated": null
@@ -304,6 +328,8 @@
    "lead": "Iran stelt op 14 december een communicatiecentrum voor Amerikaanse drones op de Koeweitse basis Ali Al Salem te hebben vernietigd. Een Amerikaanse functionaris noemt dat onwaar en volgens Koeweit werden drones onderschept. Wel bevestigd door UKMTO is dat een tanker bij Limah werd geraakt; een Qatarees LNG-schip is een apart voorval.",
    "region": "Internationaal",
    "regionKey": "int",
+   "cat": "Oorlog & conflict",
+   "catKey": "conflict",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T18:36",
    "updated": null
@@ -325,6 +351,8 @@
    "lead": "Zeven Nederlandse deelnemers aan de Global Sumud Flotilla (GSF) doen aangifte tegen Israëlische militairen en politici. Volgens de organisatie beschuldigen alle zeven Israël van vrijheidsberoving en foltering, twee ook van aanranding en één ook van verkrachting. Dat zijn beweringen van de aangevers: de aangifte zelf is niet openbaar, en de Israëlische kant heeft nog niet op deze aangifte gereageerd.",
    "region": "Nederland",
    "regionKey": "nl",
+   "cat": "Veiligheid & recht",
+   "catKey": "veiligheid",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T18:36",
    "updated": null

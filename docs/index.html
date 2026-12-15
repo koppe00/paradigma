@@ -30,6 +30,7 @@ header{border-bottom:1px solid var(--rule)}
 .logo{font-family:"Iowan Old Style","Charter","Source Serif Pro",Georgia,serif;font-weight:700;font-size:clamp(34px,6vw,50px);letter-spacing:-.01em;text-decoration:none;line-height:1}
 .meta{color:var(--soft);font-size:14px}
 nav{display:flex;gap:4px 16px;font-size:14px;padding-bottom:6px;flex-wrap:wrap}
+header nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}header nav::-webkit-scrollbar{display:none}header nav a{flex:none}
 nav a{text-decoration:none;color:var(--soft);padding:8px 0}
 nav a:hover,nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
 </style>
@@ -39,7 +40,7 @@ nav a:hover,nav a.on{color:var(--ink);box-shadow:inset 0 -2px var(--red)}
     <div><span class="tab"></span><a class="logo" href="#home">Paradigma</a><div class="tag" id="tag"></div></div>
     <div class="meta" id="date"></div>
   </div>
-  <nav><a href="#home" id="n-home">Voorpagina</a><a href="#nl" id="n-nl">Nederland</a><a href="#int" id="n-int">Internationaal</a><a href="#methode" id="n-methode">Werkwijze</a></nav>
+  <nav><a href="#home" id="n-home">Voorpagina</a><a href="#nl" id="n-nl">Nederland</a><a href="#int" id="n-int">Internationaal</a><span id="n-cats" style="display:contents"></span><a href="#methode" id="n-methode">Werkwijze</a></nav>
 </div></header>
 
 <style>
@@ -136,8 +137,12 @@ function slot(where){
   if(c.steun_url)return`<div class="slot"><b>Steun onafhankelijk nieuws</b><p>${esc(C().naam)} heeft geen adverteerders die meelezen. Met een kleine bijdrage houdt u het onafhankelijk.</p><a class="btn" href="${esc(c.steun_url)}" target="_blank" rel="noopener">Steun ${esc(C().naam)}</a></div>`;
   return'';
 }
-const card=a=>`<a class="card" href="#a-${esc(a.id)}"><div class="vline"><span class="kick">${esc(a.region)}</span>${vtag(a.verdict)}</div><h3>${esc(a.title)}</h3><p>${esc(a.sub)}</p></a>`;
-function nav(h){for(const k of ['home','nl','int','methode'])document.getElementById('n-'+k).classList.toggle('on',h===k)}
+const kick=a=>a.cat&&a.catKey!=='samenleving'?a.cat+' · '+a.region:a.region;
+const cats=()=>{const s={};for(const a of D.articles)if(a.catKey)s[a.catKey]=a.cat;return s};
+function catNav(){const s=cats();document.getElementById('n-cats').innerHTML=Object.keys(s).sort((x,y)=>s[x].localeCompare(s[y])).map(k=>`<a href="#r-${k}" id="n-r-${k}">${esc(s[k])}</a>`).join('')}
+const card=a=>`<a class="card" href="#a-${esc(a.id)}"><div class="vline"><span class="kick">${esc(kick(a))}</span>${vtag(a.verdict)}</div><h3>${esc(a.title)}</h3><p>${esc(a.sub)}</p></a>`;
+function nav(h){for(const k of ['home','nl','int','methode'])document.getElementById('n-'+k).classList.toggle('on',h===k);document.querySelectorAll('#n-cats a').forEach(e=>e.classList.toggle('on',e.id==='n-'+h));document.querySelector('header nav a.on')?.scrollIntoView({inline:'center',block:'nearest'})}
+function rubriek(k){const l=D.articles.filter(a=>a.catKey===k);view.innerHTML=l.length?`<h2 class="sec">${esc(l[0].cat)}</h2><div class="grid">${l.slice(0,30).map(card).join('')}</div><p><a href="#archief">Naar het archief</a></p>`:'<p>Nog geen artikelen in deze rubriek.</p>'}
 function recent(list){const cut=new Date(Date.now()-4*864e5);return list.filter(a=>new Date(a.published)>=cut)}
 function home(filter){
   let list=D.articles.filter(a=>!filter||a.regionKey===filter);
@@ -146,7 +151,7 @@ function home(filter){
   const r=recent(list);if(r.length>=4)list=r;
   const L=list.find(a=>a.id===D.lead)||list[0],rest=list.filter(a=>a!==L);
   const nl=rest.filter(a=>a.regionKey==='nl'),int=rest.filter(a=>a.regionKey==='int');
-  view.innerHTML=`<section class="lead"><a href="#a-${esc(L.id)}" style="text-decoration:none"><div class="vline"><span class="kick">${esc(L.region)}</span>${vtag(L.verdict)}</div><h2>${esc(L.title)}</h2><p class="s">${esc(L.sub)}</p><p style="margin:0">${esc(L.lead)}</p></a>
+  view.innerHTML=`<section class="lead"><a href="#a-${esc(L.id)}" style="text-decoration:none"><div class="vline"><span class="kick">${esc(kick(L))}</span>${vtag(L.verdict)}</div><h2>${esc(L.title)}</h2><p class="s">${esc(L.sub)}</p><p style="margin:0">${esc(L.lead)}</p></a>
   <aside><h3>Hoe de media het brachten</h3><p>Bij elk artikel staat ons oordeel over de berichtgeving in de gevestigde media: klopt het, mist het context, is het overdreven of op onderdelen onjuist?</p><p>In het artikel klapt u elke bewering open, met de bronnen. Daaronder ligt het volledige onderzoek.</p><p style="margin:0"><a href="#methode">Over onze werkwijze</a></p>${slot('home')}</aside></section>
   ${nl.length?`<h2 class="sec">Nederland</h2><div class="grid">${nl.map(card).join('')}</div>`:''}
   ${int.length?`<h2 class="sec">Internationaal</h2><div class="grid">${int.map(card).join('')}</div>`:''}
@@ -162,8 +167,8 @@ function tline(a){const t=a.toetsing;if(!t)return'';
 function mediaHtml(a){return a.media.length?`<details class="mk"><summary>Koppen in de media (${a.media.length})</summary><ul>${a.media.map(m=>`<li><b>${esc(m.medium)}</b>: ${m.url?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.kop)}</a>`:esc(m.kop)}</li>`).join('')}</ul></details>`:''}
 function article(a){
   const corr=a.corrections||[];
-  view.innerHTML=`<article class="art read"><div class="crumbs"><a href="#home">Voorpagina</a>›<a href="#${a.regionKey}">${esc(a.region)}</a></div>
-  <span class="kick">${esc(a.region)}</span><h1>${esc(a.title)}</h1><p class="s">${esc(a.sub)}</p>
+  view.innerHTML=`<article class="art read"><div class="crumbs"><a href="#home">Voorpagina</a>›<a href="#${a.regionKey}">${esc(a.region)}</a>${a.catKey?`›<a href="#r-${a.catKey}">${esc(a.cat)}</a>`:''}</div>
+  <span class="kick">${esc(kick(a))}</span><h1>${esc(a.title)}</h1><p class="s">${esc(a.sub)}</p>
   <div class="stamp">Gepubliceerd ${fmt(a.published)}${a.updated?` · Bijgewerkt ${fmt(a.updated)}`:''}</div>
   <div class="verdict"><b>Hoe de media het brachten</b>${vtag(a.verdict)}<p>${esc(a.verdictWhy)}</p>
   ${a.good.length?`<p class="vs"><b>Goed gebracht door</b> ${a.good.map(g=>esc(g.medium)).join(', ')}.</p>`:''}
@@ -204,7 +209,7 @@ function corrections(){
 }
 function archive(){
   const by={};for(const a of D.articles){const k=a.published.split('T')[0];(by[k]=by[k]||[]).push(a)}
-  view.innerHTML=`<article class="art read"><h1>Archief</h1>${Object.keys(by).sort().reverse().map(k=>`<h2 class="part">${cap(fmt(k))}</h2><ul class="arch">${by[k].map(a=>`<li><a href="#a-${esc(a.id)}"><b>${esc(a.title)}</b></a> ${vtag(a.verdict)}<small>${esc(a.region)}${a.updated?' · bijgewerkt':''}</small></li>`).join('')}</ul>`).join('')}</article>`;
+  view.innerHTML=`<article class="art read"><h1>Archief</h1>${Object.keys(by).sort().reverse().map(k=>`<h2 class="part">${cap(fmt(k))}</h2><ul class="arch">${by[k].map(a=>`<li><a href="#a-${esc(a.id)}"><b>${esc(a.title)}</b></a> ${vtag(a.verdict)}<small>${esc(kick(a))}${a.updated?' · bijgewerkt':''}</small></li>`).join('')}</ul>`).join('')}</article>`;
 }
 function load(id){if(A[id])return Promise.resolve(A[id]);return fetch('a/'+encodeURIComponent(id)+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>A[id]=j)}
 function route(){
@@ -215,11 +220,12 @@ function route(){
   if(m){nav('');view.innerHTML='<p class="meta">Laden…</p>';load(m[2]).then(a=>{m[1]==='d'?dossier(a):article(a);document.title=a.title+' – '+(C().naam||'Paradigma');if(m[1]==='t')document.getElementById('claims')?.scrollIntoView();else scrollTo(0,0)}).catch(()=>{view.innerHTML='<p>Dit artikel is niet gevonden.</p>'});return}
   document.title=C().naam||'Paradigma';scrollTo(0,0);
   const pages={methode:()=>{nav('methode');view.innerHTML=`<article class="art read"><div class="body">${D.methode}</div></article>`},colofon:()=>{nav('');view.innerHTML=`<article class="art read"><div class="body">${D.colofon}${C().uitgever?`<p><b>Uitgever:</b> ${esc(C().uitgever)}</p>`:''}${C().contact?`<p><b>Contact en correcties:</b> ${esc(C().contact)}</p>`:''}</div></article>`},correcties:()=>{nav('');corrections()},balans:()=>{nav('');balans()},archief:()=>{nav('');archive()},nl:()=>{nav('nl');home('nl')},int:()=>{nav('int');home('int')}};
+  const rm=h.match(/^r-([a-z]+)$/);if(rm){nav('r-'+rm[1]);rubriek(rm[1]);return}
   (pages[h]||(()=>{nav('home');home()}))();
 }
 let last='';
 addEventListener('hashchange',()=>{if(location.hash==='#claims'){document.getElementById('claims')?.scrollIntoView({behavior:'smooth'});try{history.replaceState(null,'',last||'#home')}catch(e){}return}last=location.hash;route()});
-fetch('data.json').then(r=>r.json()).then(j=>{D=j;document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;document.getElementById('tag').textContent=C().tagline||'';if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;catNav();document.getElementById('date').textContent=cap(fmt(j.built.split('T')[0]));document.getElementById('draft').hidden=!C().concept;document.getElementById('tag').textContent=C().tagline||'';if(C().contact)document.getElementById('fcontact').textContent='Contact en correcties: '+C().contact;last=location.hash;route()}).catch(()=>{view.innerHTML='<p>De artikelen konden niet worden geladen.</p>'});
 }
 </script>
 </body>

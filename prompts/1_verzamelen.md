@@ -21,7 +21,7 @@ Lees eerst prompts/00_principes.md.
 ## Output
 - Per nieuw onderwerp een map `work/<id>/` met `story.json` en `media.json`.
   id = `JJJJ-MM-DD-<kort-slug>` (bijv. 2026-12-15-terneuzen-kerncentrales).
-  story.json: {id, titel, regio: "NL"|"Internationaal", gangbare_framing (3 zinnen), kernclaims [..], bronnen [{medium,titel,url,datum}], ontbrekend_perspectief}
+  story.json: {id, titel, regio: "NL"|"Internationaal", rubriek: politiek|economie|tech|energie|wonen|zorg|veiligheid|conflict|samenleving (één, het hoofdonderwerp), gangbare_framing (3 zinnen), kernclaims [..], bronnen [{medium,titel,url,datum}], ontbrekend_perspectief}
   media.json: [{medium, soort, gevonden, kop, lead, datum, url, route}]
 - `state/run.json`: {"nieuw": [ids], "update": [{"id":..., "ontwikkeling":"...", "bron":"url"}]}
 - Voeg nieuwe onderwerpen toe aan state/topics.json met status "nieuw".

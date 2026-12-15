@@ -5,6 +5,10 @@
 - Schrijft docs/data.json (index) en docs/a/<id>.json (per artikel, op aanvraag geladen).
 """
 import json, re, hashlib, datetime
+
+RUBRIEKEN = {'politiek': 'Politiek', 'economie': 'Economie', 'tech': 'Tech & privacy', 'energie': 'Klimaat & energie',
+             'wonen': 'Wonen', 'zorg': 'Zorg', 'veiligheid': 'Veiligheid & recht', 'conflict': 'Oorlog & conflict',
+             'samenleving': 'Samenleving'}
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import markdown
@@ -88,6 +92,7 @@ for d in sorted(W.iterdir()):
             t['corrections'].append({'date': NOW, 'text': f'Oordeel over de berichtgeving gewijzigd van "{t["oordeel"]}" naar "{c["oordeel"]}" na nieuwe informatie. Het artikel is bijgewerkt.'})
     t['hash'], t['oordeel'] = h, c['oordeel']
 
+    rk = story.get('rubriek') if story.get('rubriek') in RUBRIEKEN else 'samenleving'
     region = 'Nederland' if str(story.get('regio', '')).upper().startswith('NL') else 'Internationaal'
     for x in c.get('claims', []):
         x['toelichting'] = blank(markdown.markdown(x.get('toelichting', '')))
@@ -95,6 +100,7 @@ for d in sorted(W.iterdir()):
     lees = d / 'lees.md'
     card = {'id': ident, 'title': kop, 'sub': sub.group(1).strip() if sub else '', 'lead': lead,
             'region': region, 'regionKey': 'nl' if region == 'Nederland' else 'int',
+            'cat': RUBRIEKEN[rk], 'catKey': rk,
             'verdict': c['oordeel'], 'published': t['published'], 'updated': t.get('updated')}
     t['card'] = card
     art = {**card, 'verdictWhy': c.get('oordeel_uitleg', ''), 'claims': c.get('claims', []),

@@ -3,7 +3,7 @@
   "status": "gepubliceerd",
   "titel": "Kabinet kiest Terneuzen voor twee nieuwe grote kerncentrales; Eemshaven valt 'voor nu' af",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -12,26 +12,26 @@
   ],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "7271d1352ba5",
+  "hash": "f05c06e0ad21",
   "card": {
    "id": "2026-12-11-terneuzen-kerncentrales",
    "title": "Kabinet wijst Terneuzen aan voor nieuwe kerncentrales",
    "sub": "Terneuzen is een voorkeurslocatie, nog geen eindbesluit: of er twee centrales komen of één, hangt af van een duur en vol stroomnet.",
-   "lead": "Het kabinet heeft vrijdag 11 december Terneuzen aangewezen als locatie voor de eerste nieuwe grote kerncentrales in Nederland. De twee Groningse opties in de Eemshaven vallen voorlopig af. Het formele besluit volgt in de tweede helft van 2027, en of het twee centrales worden of één, staat nog niet vast.",
+   "lead": "Het kabinet heeft vrijdag 11 december Terneuzen aangewezen als voorkeurslocatie voor de eerste twee nieuwe grote kerncentrales, in de Paulinapolder bij Biervliet of op de Mosselbank. De twee Groningse opties in de Eemshaven vallen \"voor nu\" af. Het formele besluit volgt pas met de ontwerp-voorkeursbeslissing in de tweede helft van 2027, en het kan ook één centrale worden.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Klimaat & energie",
    "catKey": "energie",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-12-stroomstoring-raalte": {
   "status": "gepubliceerd",
   "titel": "Stroomstoring Raalte en omgeving na ruim 40 uur opgelost; 22.000 huishoudens getroffen",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -40,49 +40,49 @@
   ],
   "oordeel": "Klopt grotendeels",
   "last_checked": "2026-12-14T17:00",
-  "hash": "98e342a7ea27",
+  "hash": "3450be718065",
   "card": {
    "id": "2026-12-12-stroomstoring-raalte",
    "title": "Raalte na ruim 40 uur weer volledig aan het net",
    "sub": "De berichtgeving klopte grotendeels, maar de lange uitval trof vooral een staart van enkele duizenden aansluitingen, en de oorzaak is nog onbekend.",
-   "lead": "Na een brand in een stroomstation in Raalte zaten vrijdag 11 december zo'n 22.000 klanten van netbeheerder Enexis zonder stroom. Zaterdagavond om 22:15 was de stroomvoorziening volgens Enexis overal hersteld, ruim 42 uur na het begin. Wat de kortsluiting veroorzaakte, is nog niet bekend, en een deel van het station moet worden vervangen.",
+   "lead": "Na een brand door kortsluiting in een stroomstation in Raalte zaten vrijdag 11 december volgens netbeheerder Enexis zo'n 22.000 klanten zonder stroom. Zaterdagavond om 22:15 was de stroomvoorziening overal hersteld, ruim 42 uur na het begin. Wat de kortsluiting veroorzaakte, is nog niet bekend, en een deel van het station moet worden vervangen.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Klimaat & energie",
    "catKey": "energie",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-11-tijdelijke-huurcontracten": {
   "status": "gepubliceerd",
   "titel": "Kabinet wil tijdelijke huurcontracten weer beperkt toestaan; shortstay max. 30 nachten",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [],
   "oordeel": "Klopt, maar mist context",
   "last_checked": "2026-12-14T17:00",
-  "hash": "1443228fd443",
+  "hash": "464df0269ca6",
   "card": {
    "id": "2026-12-11-tijdelijke-huurcontracten",
    "title": "Kabinet wil tijdelijke huur weer toestaan op tijdelijke plekken",
    "sub": "Het plan werd juist gemeld, maar is op punten minder tijdelijk dan eerdere voorstellen, en de belofte van meer aanbod is niet met cijfers onderbouwd.",
-   "lead": "Minister Boekholt-O'Sullivan (Volkshuisvesting) wil tijdelijke huurcontracten weer toestaan op plekken waar permanent wonen niet mag, zoals omgebouwde scholen en kantoren. Studenten krijgen een eigen contract voor de duur van hun studie en short stay wordt beperkt tot 30 nachten. Het kabinet maakte dat vrijdag 11 december bekend; het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie.",
+   "lead": "Het kabinet wil tijdelijke huurcontracten weer toestaan op plekken waar permanent wonen niet mag, zoals omgebouwde scholen en kantoren, mits de gemeente een vergunning geeft. Studenten krijgen volgens het kabinet een eigen contract voor de duur van hun studie en short stay wordt beperkt tot 30 nachten. Dit maakte het kabinet vrijdag 11 december bekend; het aangepaste wetsvoorstel gaat begin 2027 in internetconsultatie en moet daarna nog door beide Kamers.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Wonen",
    "catKey": "wonen",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-11-match-act-asml": {
   "status": "gepubliceerd",
   "titel": "Amerikaanse MATCH Act met grote gevolgen voor ASML vertraagd na stemming over defensiebegroting",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -91,49 +91,49 @@
   ],
   "oordeel": "Klopt, maar mist context",
   "last_checked": "2026-12-14T17:00",
-  "hash": "d692a36048c2",
+  "hash": "58ed846344f6",
   "card": {
    "id": "2026-12-11-match-act-asml",
    "title": "Amerikaanse chipwet die ASML raakt loopt vertraging op",
    "sub": "Het uitstel komt door ruzie over surveillance en de oorlog met Iran, niet over chips; de exportregels zelf houden brede steun in het Congres.",
-   "lead": "Het Amerikaanse Huis van Afgevaardigden heeft op 10 december de behandeling van de defensiewet (NDAA) voorlopig geblokkeerd. Daardoor is ook de MATCH Act, die de export van chipmachines van ASML naar China verder moet beperken, nog niet aangenomen. Maandag 14 december probeert de Rules Committee van het Huis het pakket vlot te trekken.",
+   "lead": "Het Amerikaanse Huis van Afgevaardigden heeft op 10 december met 224 tegen 197 stemmen een procedureregel verworpen die het debat over de defensiewet (NDAA) moest openen. Daardoor is ook de MATCH Act, die de export van chipmachines van ASML naar China verder moet beperken, nog niet aangenomen. Er sneuvelde alleen een procedureregel; maandag 14 december probeert de Rules Committee van het Huis het pakket vlot te trekken.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Economie",
    "catKey": "economie",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-12-zorgvillas-kinderen": {
   "status": "gepubliceerd",
   "titel": "Medische kindzorg onder druk: zorgvilla's sluiten, zestien kinderen nog zonder plek",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:58",
   "corrections": [],
   "oordeel": "Klopt, maar mist context",
   "last_checked": "2026-12-14T17:00",
-  "hash": "49fa84b11fb8",
+  "hash": "15cc2e631380",
   "card": {
    "id": "2026-12-12-zorgvillas-kinderen",
    "title": "Zorgvilla's sluiten, zestien zieke kinderen nog zonder vaste plek",
    "sub": "Wie geen passende plek vindt, krijgt noodzorg thuis of in het ziekenhuis, en de veelgenoemde 110 procent is een tariefplafond, geen algemene verhoging.",
-   "lead": "De laatste zorgvilla's van Villa ExpertCare sluiten eind december: Rijswijk op 24 december, Wezep op 31 december. Volgens de minister van VWS was half november voor zestien ernstig zieke kinderen nog geen passende vervolgplek gevonden. Een oplossing voor de sector als geheel is er niet; nieuwe tarieven voor medische kindzorg komen pas in 2028.",
+   "lead": "De laatste zorgvilla's van Villa ExpertCare sluiten eind december: Rijswijk op 24 december, Wezep op 31 december. Volgens de minister van VWS was half november voor zestien ernstig zieke kinderen nog geen passende vervolgplek gevonden; voor hen geldt een noodscenario met thuiszorg of tijdelijke ziekenhuisopname. Een oplossing voor de sector is er niet: nieuwe tarieven volgen naar verwachting pas in 2028.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Zorg",
    "catKey": "zorg",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:58"
   }
  },
  "2026-12-12-explosie-servie": {
   "status": "gepubliceerd",
   "titel": "Explosie in Servische springstoffenfabriek Prva Iskra bij Belgrado: zeker 13 doden, ruim 1.700 gewonden",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-15T18:36",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -146,49 +146,49 @@
   ],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "a87c2d4d204d",
+  "hash": "7ac30ab67511",
   "card": {
    "id": "2026-12-12-explosie-servie",
    "title": "Veertien doden bij explosies in Servische springstoffenfabriek",
-   "sub": "Het getal van 1.700 'gewonden' gaat over mensen die hulp zochten, en voor sabotage of Russische betrokkenheid is geen bewijs.",
-   "lead": "Bij een reeks explosies in de springstoffenfabriek Prva Iskra in het dorp Barič, bij Belgrado, zijn in de nacht van zaterdag 12 december veertien mensen omgekomen. Ruim 1.700 mensen zochten medische hulp. Volgens NOS zijn 6.600 inwoners van Barič geëvacueerd; zij kunnen voorlopig niet terug.",
+   "sub": "Ruim 1.700 mensen zochten hulp, maar hoeveel van hen gewond zijn, is niet uitgesplitst; de oorzaak is onbekend en bewijs voor sabotage ontbreekt.",
+   "lead": "Bij een reeks explosies in de springstoffenfabriek Prva Iskra in het dorp Barič, bij Belgrado, zijn in de nacht van zaterdag 12 december veertien mensen omgekomen; dat is sinds de avond van 13 december de officiële stand. Ruim 1.700 mensen zochten medische hulp, van wie ongeveer 240 zijn opgenomen. Wat de explosies veroorzaakte is niet vastgesteld: sabotage wordt onderzocht naast een ongeluk of menselijke fout.",
    "region": "Internationaal",
    "regionKey": "int",
    "cat": "Veiligheid & recht",
    "catKey": "veiligheid",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-15T18:36"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-12-val-regering-de-wever": {
   "status": "gepubliceerd",
   "titel": "Belgische regering-De Wever gevallen over begroting; koning aanvaardt ontslag, verkiezingen waarschijnlijk",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "eaea4fda53a7",
+  "hash": "6528e9fc279b",
   "card": {
    "id": "2026-12-12-val-regering-de-wever",
-   "title": "Belgische regering-De Wever gevallen over begroting",
-   "sub": "Nieuwe verkiezingen liggen minder voor de hand dan sommige Nederlandse media suggereerden: de grootste coalitiepartijen zoeken een doorstart en willen het parlement niet ontbinden.",
-   "lead": "Koning Filip heeft zaterdag 12 december het ontslag aanvaard van de Belgische regering van premier Bart De Wever (N-VA). Een laatste onderhandelingsronde over ruim 10 miljard euro aan besparingen liep in de nacht ervoor vast. De regering handelt nu alleen de lopende zaken af.",
+   "title": "Belgische regering-De Wever gevallen, doorstart ligt open",
+   "sub": "Koning Filip aanvaardde het ontslag; of er nieuwe verkiezingen komen, is niet beslist, en de grootste coalitiepartijen zoeken juist een doorstart.",
+   "lead": "Koning Filip heeft zaterdag 12 december het ontslag aanvaard van premier Bart De Wever (N-VA), na een laatste onderhandelingsronde over ruim 10 miljard euro aan besparingen tot 2029. De regering handelt de lopende zaken af. Het paleis zei niets over verkiezingen: N-VA steunt geen ontbindingsmotie, en MR, CD&V en Les Engagés zoeken een doorstart, terwijl Vooruit daar voorwaarden aan stelt.",
    "region": "Internationaal",
    "regionKey": "int",
    "cat": "Politiek",
    "catKey": "politiek",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-11-feestdagenpauzes-g20": {
   "status": "gepubliceerd",
   "titel": "Trump: feestdagen-gevechtspauzes en ruil van 3.404 gevangenen in Oekraïne; Poetin online bij G20 in Miami, Zelensky niet uitgenodigd",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-15T18:36",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -197,49 +197,49 @@
   ],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "6e4958668494",
+  "hash": "7cc7b6bb19f3",
   "card": {
    "id": "2026-12-11-feestdagenpauzes-g20",
    "title": "Twee feestdagenpauzes in Oekraïne, Poetin online bij G20",
-   "sub": "Moskou stemde in met zes dagen rond de eigen feestdagen; een kerstpauze op 24 tot 26 december is niet afgesproken, ook al meldde de NOS dat wel.",
-   "lead": "De Amerikaanse president Trump heeft na een telefoongesprek met de Russische president Poetin twee gevechtspauzes in Oekraïne rond de jaarwisseling aangekondigd, plus een grote gevangenenruil. Poetin neemt online deel aan de G20-top die op 14 december in Miami begon. De Oekraïense president Zelensky is niet uitgenodigd.",
+   "sub": "Er zijn twee gevechtspauzes van samen zes dagen afgesproken; een pauze op 24 tot 26 december is niet bevestigd, ook al meldde de NOS dat wel.",
+   "lead": "Na een telefoongesprek van 45 minuten op 11 december zei Trump dat Poetin instemt met twee gevechtspauzes in Oekraïne, van 31 december tot 2 januari en van 6 tot 8 januari, en met een ruil van 3.404 krijgsgevangenen. Poetin neemt volgens het Kremlin online deel aan de G20-top in Miami; Zelensky is niet uitgenodigd. Of de pauzes standhouden en de ruil doorgaat, is nog open.",
    "region": "Internationaal",
    "regionKey": "int",
    "cat": "Oorlog & conflict",
    "catKey": "conflict",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-15T18:36"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-11-luchtaanval-saada": {
   "status": "gepubliceerd",
   "titel": "Houthi's: zeker 55 doden bij Saudische luchtaanval op gevangenis in Saada, Jemen",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [],
   "oordeel": "Overdreven gebracht",
   "last_checked": "2026-12-14T17:00",
-  "hash": "d6c21b2187b7",
+  "hash": "c2b82ba82a3e",
   "card": {
    "id": "2026-12-11-luchtaanval-saada",
    "title": "Houthi's melden tientallen doden bij luchtaanval op gevangenis Saada",
-   "sub": "Dat de gevangenis is getroffen staat vast, maar dodental en dader komen alleen van de Houthi's, en Saudi-Arabië zwijgt, anders dan bij eerdere beschuldigingen.",
-   "lead": "Een luchtaanval heeft vrijdag 11 december een detentiecentrum in Saada in Noord-Jemen verwoest. Volgens de Houthi's kwamen zeker 55 mensen om, later bijgesteld naar 57, en raakten 27 mensen gewond. Zij wijten de aanval aan Saudi-Arabië, dat tot en met 14 december niet heeft gereageerd.",
+   "sub": "Dat de gevangenis is getroffen staat vast; dodental en dader komen alleen van de Houthi's, en Saudi-Arabië zwijgt, anders dan bij eerdere beschuldigingen.",
+   "lead": "Een luchtaanval verwoestte vrijdag 11 december een detentiecentrum in Saada in Noord-Jemen; dat is met satellietbeelden bevestigd. Volgens de Houthi's kwamen zeker 55 mensen om, later bijgesteld naar 57, en raakten 27 mensen gewond; dat cijfer is niet onafhankelijk te controleren. Zij wijten de aanval aan Saudi-Arabië, dat tot en met 14 december niet heeft gereageerd, zodat de dader niet vaststaat.",
    "region": "Internationaal",
    "regionKey": "int",
    "cat": "Oorlog & conflict",
    "catKey": "conflict",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-09-kamer-sociale-media": {
   "status": "gepubliceerd",
   "titel": "Kamerleden ontevreden over 'kat-en-muisspel' van Snapchat, TikTok en Meta bij bescherming kinderen",
   "published": "2026-12-14T12:31",
-  "updated": "2026-12-14T17:46",
+  "updated": "2026-12-15T22:57",
   "corrections": [
    {
     "date": "2026-12-14T17:46",
@@ -248,19 +248,19 @@
   ],
   "oordeel": "Klopt, maar mist context",
   "last_checked": "2026-12-14T17:00",
-  "hash": "529b847febbe",
+  "hash": "d2a1b16cca0c",
   "card": {
    "id": "2026-12-09-kamer-sociale-media",
-   "title": "Kamer kritisch over aanpak Snapchat, TikTok en Meta",
-   "sub": "De platforms zeggen veel te doen tegen schadelijke content, maar Brussel heeft al een wetsvoorstel klaar, en over leeftijdscontrole waarschuwen privacytoezichthouders.",
-   "lead": "Tweede Kamerleden zijn niet overtuigd door Snapchat, TikTok en Meta, die zeggen hard te werken om schadelijke content bij kinderen weg te houden. Dat bleek woensdag 9 december tijdens een rondetafelgesprek van de Kamercommissie Digitale Zaken over sociale media en kinderrechten. Woensdag 16 december debatteert de Kamer erover met staatssecretaris Aerdts (Digitale Economie en Soevereiniteit).",
+   "title": "Kamer kritisch over Snapchat, TikTok en Meta; Brussel heeft wetsvoorstel klaar",
+   "sub": "Platforms zeggen hard te werken aan kinderveiligheid; dat is hun eigen beeld, en Brussel heeft al een voorstel met een leeftijdsgrens van 15 jaar liggen.",
+   "lead": "Op woensdag 9 december zeiden Snapchat, TikTok en Meta tijdens een rondetafelgesprek van de Tweede Kamer dat zij hard werken om schadelijke content bij kinderen weg te houden; Kamerleden waren daar niet van overtuigd. Dat het werkt, is zelfrapportage: de Europese Commissie stelde bij TikTok en Meta voorlopig overtredingen van de Digital Services Act vast en voert een formele procedure tegen Snapchat. Een concreet Europees voorstel, de Kids Act, ligt er al sinds 17 september. Woensdag 16 december debatteert de Kamer erover met staatssecretaris Aerdts.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Tech & privacy",
    "catKey": "tech",
    "verdict": "Klopt, maar mist context",
    "published": "2026-12-14T12:31",
-   "updated": "2026-12-14T17:46"
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-14-dordrecht-steekpartij-school": {
@@ -294,22 +294,22 @@
   "titel": "EU-landen: Russische (ex-)militairen krijgen geen Schengenvisum meer; Nederland wil ook toeristenverbod, Italie verzet zich",
   "published": "2026-12-15T18:36",
   "last_checked": null,
-  "updated": null,
+  "updated": "2026-12-15T22:57",
   "corrections": [],
-  "hash": "8d1662f41629",
+  "hash": "83f480fe74ff",
   "oordeel": "Overdreven gebracht",
   "card": {
    "id": "2026-12-14-eu-visumverbod-russen",
    "title": "Visumverbod voor Russische strijders: politiek akkoord, geen eindtekst",
-   "sub": "Het 22e sanctiepakket is niet 'aangenomen' maar politiek goedgekeurd, en het verbod geldt alleen voor wie meevocht; de definitieve tekst volgt naar verwachting donderdag.",
-   "lead": "EU-ministers hebben op 14 december politiek ingestemd met het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus alles over de precieze reikwijdte is voorlopig.",
+   "sub": "Het 22e sanctiepakket is niet \"aangenomen\" maar politiek goedgekeurd, en het verbod geldt alleen voor wie meevocht; de definitieve tekst volgt naar verwachting donderdag.",
+   "lead": "EU-ministers gaven op 14 december politieke goedkeuring aan het 22e sanctiepakket tegen Rusland, inclusief een Schengenvisumverbod voor Russische combattanten voor kort verblijf. Een breder verbod voor Russische toeristen kreeg onvoldoende steun. De rechtstekst is nog niet gepubliceerd; volgens Agence Europe verschijnt die op donderdag 17 december, dus de precieze reikwijdte is voorlopig.",
    "region": "Internationaal",
    "regionKey": "int",
    "cat": "Politiek",
    "catKey": "politiek",
    "verdict": "Overdreven gebracht",
    "published": "2026-12-15T18:36",
-   "updated": null
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-14-iran-koeweit-hormuz": {
@@ -317,9 +317,9 @@
   "titel": "Iran valt Koeweit voor de derde keer in een maand aan; tanker bij Oman getroffen, mijnenclaim Iran door CENTCOM tegengesproken",
   "published": "2026-12-15T18:36",
   "last_checked": null,
-  "updated": null,
+  "updated": "2026-12-15T22:57",
   "corrections": [],
-  "hash": "2b07f211988a",
+  "hash": "54cba7e80826",
   "oordeel": "Klopt grotendeels",
   "card": {
    "id": "2026-12-14-iran-koeweit-hormuz",
@@ -332,7 +332,7 @@
    "catKey": "conflict",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T18:36",
-   "updated": null
+   "updated": "2026-12-15T22:57"
   }
  },
  "2026-12-14-flotilla-aangifte-israel": {
@@ -340,22 +340,22 @@
   "titel": "Zeven Nederlandse flotillavaarders doen aangifte tegen Israelische militairen en politici wegens foltering en seksueel geweld",
   "published": "2026-12-15T18:36",
   "last_checked": null,
-  "updated": null,
+  "updated": "2026-12-15T22:57",
   "corrections": [],
-  "hash": "95cbce1e7316",
+  "hash": "35fd3cd201b7",
   "oordeel": "Klopt grotendeels",
   "card": {
    "id": "2026-12-14-flotilla-aangifte-israel",
    "title": "Zeven flotillavaarders doen aangifte tegen Israëlische militairen en politici",
    "sub": "De beschuldigingen komen van de aangevers zelf, zijn niet onafhankelijk getoetst en worden door Israël afgewezen; of het OM een onderzoek begint, is nog open.",
-   "lead": "Zeven Nederlandse deelnemers aan de Global Sumud Flotilla (GSF) doen aangifte tegen Israëlische militairen en politici. Volgens de organisatie beschuldigen alle zeven Israël van vrijheidsberoving en foltering, twee ook van aanranding en één ook van verkrachting. Dat zijn beweringen van de aangevers: de aangifte zelf is niet openbaar, en de Israëlische kant heeft nog niet op deze aangifte gereageerd.",
+   "lead": "Zeven Nederlandse deelnemers aan de Global Sumud Flotilla (GSF) doen aangifte tegen Israëlische militairen en politici. Volgens de organisatie beschuldigen alle zeven Israël van vrijheidsberoving en foltering, twee ook van aanranding en één ook van verkrachting. Dat zijn beweringen van de aangevers: de aangifte zelf is niet openbaar, en Israël heeft nog niet op deze aangifte gereageerd.",
    "region": "Nederland",
    "regionKey": "nl",
    "cat": "Veiligheid & recht",
    "catKey": "veiligheid",
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T18:36",
-   "updated": null
+   "updated": "2026-12-15T22:57"
   }
  }
 }

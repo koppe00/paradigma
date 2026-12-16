@@ -1,0 +1,62 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Warmtenet fors duurder, aantal bedrijven voert maximaal toegestane prijs in",
+  "lead": "Zoals verwacht gaan huishoudens met warmtenetaansluiting volgend jaar fors meer betalen; meerdere energiebedrijven voeren de wettelijk maximale prijs per GJ in; doorsnee jaarkosten stijgen met enkele honderden euro's.",
+  "datum": "2026-12-15",
+  "url": "https://nos.nl/l/2644048",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Enorme stijging van tarieven warmtenet bij Vattenfall en Ennatuurlijk",
+  "lead": "Huishoudens bij Vattenfall met gemiddeld verbruik gaan volgend jaar 22 procent meer betalen, vanwege gestegen gas- en elektriciteitsprijzen.",
+  "datum": "2026-12-15",
+  "url": "https://www.nu.nl/economie/6419955/enorme-stijging-van-tarieven-warmtenet-bij-vattenfall-en-ennatuurlijk.html",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "ACM",
+  "soort": "bron (toezichthouder)",
+  "gevonden": true,
+  "kop": "ACM stelt maximumtarieven warmte 2027 vast",
+  "lead": "Maximaal €2.386 per jaar bij 25 GJ (ca. €534 / 28,84% meer); variabel max. €59,31/GJ (+44,77%), vast max. €903,53 (+9,13%).",
+  "datum": "2026-12-04",
+  "url": "https://www.acm.nl/nl/node/29922",
+  "route": "WebFetch, gericht gelezen (stored copy)"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "niet gevonden",
+  "lead": "feed Telegraaf leeg voor dit onderwerp",
+  "datum": "2026-12-16",
+  "url": "",
+  "route": "feed doorzocht, niets"
+ },
+ {
+  "medium": "RTL Nieuws",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "niet gevonden",
+  "lead": "niet in feed",
+  "datum": "2026-12-16",
+  "url": "",
+  "route": "feed doorzocht, niets"
+ },
+ {
+  "medium": "AD/Volkskrant/NRC/Trouw/FD",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "niet gevonden",
+  "lead": "niet in feed op kernwoord warmtenet",
+  "datum": "2026-12-16",
+  "url": "",
+  "route": "feed doorzocht, niets"
+ }
+]

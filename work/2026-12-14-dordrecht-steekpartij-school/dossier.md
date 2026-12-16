@@ -1,7 +1,9 @@
 # Dossier: dodelijke steekpartij op mbo-school in Dordrecht
 
+Wijzigt oordeel: mogelijk (zie Update 2026-12-16; ontwikkeling niet onafhankelijk bevestigd)
+
 Verantwoording: 3 rondes, 30 acties (12 zoekacties, 18 fetches, waarvan 4 mislukt: Rijnmond, RD en open.overheid.nl door robots-blokkade, Wegwijzer Jeugd en Veiligheid onbereikbaar). Opgeschaald wegens hoge impact en onuitgezocht tegengeluid/cijfers. Gestopt op het plafond van 30; de feiten over het incident zelf waren verzadigd, stand maandagavond 14 december. Op dinsdag 15 december is voor publicatie opnieuw gezocht en zijn politie- en NOS-pagina opnieuw geopend: geen nieuwe feiten of updates na maandagavond gevonden (stand dinsdag 15 december).
-Status: afgerond
+Status: onvolledig — update-ontwikkeling (NU.nl) niet te lezen en niet door een tweede bron bevestigd
 
 **Leeswijzer.** WebFetch gaf samenvattingen met korte citaten, geen volledige brontekst. Controleer een citaat bij de bron voor letterlijk gebruik.
 
@@ -75,3 +77,20 @@ Niet gevonden: een recent landelijk cijfer voor steekincidenten op mbo-scholen. 
 
 Alleen kop gezien: RD, "Dinsdag geen les op locatie Da Vinci College na dodelijk geweld" (https://www.rd.nl/a/dinsdag-geen-les-op-locatie-da-vinci-college-na-dodelijk-geweld) en "Onderwijsinspectie geschrokken door steekpartij op mbo-school" (https://rd.nl/a/onderwijsinspectie-geschrokken-door-steekpartij-op-mbo-school); wetsvoorstel 36777 (https://zoek.officielebekendmakingen.nl/kst-36777-7.html).
 Ook gelezen, zonder nieuwe feiten: ZHZActueel, Hart van Nederland, MBO-today (2018).
+
+
+## Update 2026-12-16
+**Gemelde ontwikkeling** (NU.nl, 15/16 dec, alleen als melding ontvangen): het overleden slachtoffer zou eerder verdachte zijn geweest in een dodelijke schietpartij vorig jaar. De politie zou nu geen direct verband zien met de steekpartij. Daarnaast een mededeling van de burgemeester van een andere gemeente over de woonsituatie van het slachtoffer.
+
+**Onderzoek (4 zoekacties, 1 fetch).** WebFetch voor de NU.nl-pagina werd geweigerd (geen toestemming); niet omzeild. Vier WebSearch-opdrachten (Nederlands, op de ontwikkeling, school, politie, voorgeleiding) leverden geen artikel op over dit incident of deze ontwikkeling: alleen oudere, niet-gerelateerde zaken. Er is dus geen onafhankelijke bevestiging, ook niet van politie of OM.
+
+**Claimtoets**
+| Claim | Label | Opmerking |
+|---|---|---|
+| Slachtoffer was verdachte in eerdere dodelijke schietzaak | (onbevestigd) | Alleen via NU.nl-melding; "verdachte" is geen veroordeling. Niet als feit brengen; als bewering van NU.nl, met verwijzing naar politie-informatie indien de krant dat zo toeschrijft. |
+| Politie ziet geen direct verband met de steekpartij | (onbevestigd) | Zelfde bron; politiebericht niet gevonden. Bevestigt niet dat er geen verband bestaat: alleen dat er nu geen zichtbaar is. |
+| Woonsituatie slachtoffer | (niet opnemen) | Privacygevoelig en herleidbaar voor een minderjarige; voegt niets toe aan het begrijpen van het nieuws. Bewust weggelaten. |
+
+**Gevolg voor het beeld.** Het eerdere dossier stelde: motief, rol en relatie onbekend, geen officiele informatie. Dat blijft staan. Als de melding klopt, is het slachtoffer niet louter "slachtoffer" in een publieke context, maar dat verandert niets aan de feiten van het incident en mag geen schuld- of wraakframing opleveren: er is geen bewijs voor een motief. Risico: speculatie over vergelding, tegengaan door alleen politie/OM-informatie te volgen.
+
+**Open vragen (nieuw).** Bevestigt politie of OM de eerdere verdenking en de status daarvan (zaak, uitspraak)? Is er enig verband met motief (politie: onderzoek loopt)? Controleer politie.nl, OM en NOS op een persbericht voor publicatie.

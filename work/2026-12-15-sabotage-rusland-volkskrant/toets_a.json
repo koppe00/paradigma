@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-15-sabotage-rusland-volkskrant",
+ "oordeel": "Overdreven gebracht",
+ "oordeel_uitleg": "Koppen van NU.nl en FD presenteren een onbevestigd verhaal van één krant met anonieme bronnen als feit, en de NRC-lead maakt van Defensies kwalificatie ('niet in conflict') een tegenspraak van de operaties.",
+ "claims": [
+  {
+   "claim": "MIVD en Defensie Cyber Commando voeren offensieve cyberoperaties/sabotageacties uit tegen Rusland.",
+   "media": [
+    "NOS",
+    "NRC",
+    "NU.nl",
+    "FD"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "Dit berust op anonieme bronnen van één krant; Defensie bevestigt noch ontkent. Het kort geding laat zien dat Defensie zinnen riskant vond, niet dat de operaties bewezen zijn. NOS en NRC attribueren aan de Volkskrant, NU.nl en FD brengen het in de kop als feit.",
+   "bronnen": [
+    {
+     "titel": "NOS: Volkskrant: Nederland voert met andere landen online sabotageacties uit tegen Rusland",
+     "url": "https://nos.nl/l/2644036"
+    },
+    {
+     "titel": "NRC: 'Nederland voert offensieve cyberaanvallen uit op Rusland'",
+     "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894"
+    },
+    {
+     "titel": "NU.nl: Europese landen saboteren Rusland en zijn met commando's actief in Oekraïne",
+     "url": "https://www.nu.nl/spanningen-oekraine/6419962/europese-landen-saboteren-rusland-en-zijn-met-commandos-actief-in-oekraine.html"
+    },
+    {
+     "titel": "FD: Europese inlichtingendiensten werken actief samen om Rusland te saboteren",
+     "url": "https://fd.nl/politiek/1622686/europese-inlichtingendiensten-werken-actief-samen-om-rusland-te-saboteren"
+    }
+   ]
+  },
+  {
+   "claim": "Nederland werkt samen met zeker vijf andere Noord-Europese landen in een geheim netwerk.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "niet te controleren",
+   "toelichting": "Alleen via de Volkskrant; aantallen lopen uiteen (vijf, zes) en een ledenlijst is niet gevonden. Het is dus niet onafhankelijk bevestigd.",
+   "bronnen": [
+    {
+     "titel": "NOS: Volkskrant: Nederland voert met andere landen online sabotageacties uit tegen Rusland",
+     "url": "https://nos.nl/l/2644036"
+    }
+   ]
+  },
+  {
+   "claim": "Speciale eenheden/commando's, ook Nederlandse, zijn actief in Oekraïne.",
+   "media": [
+    "NU.nl"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "overdreven",
+   "toelichting": "De NU.nl-kop stelt dit als feit. In de gelezen weergaven is het onbevestigd en blijven taak, aantal en band met het netwerk onduidelijk. Eén bron noemt 'gevechtseenheden', wat de andere stukken niet dragen.",
+   "bronnen": [
+    {
+     "titel": "NU.nl: Europese landen saboteren Rusland en zijn met commando's actief in Oekraïne",
+     "url": "https://www.nu.nl/spanningen-oekraine/6419962/europese-landen-saboteren-rusland-en-zijn-met-commandos-actief-in-oekraine.html"
+    }
+   ]
+  },
+  {
+   "claim": "Defensie spreekt de cyberoperaties tegen en zegt dat Nederland niet in conflict is met Rusland.",
+   "media": [
+    "NRC"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "onjuist",
+   "toelichting": "Dat Defensie 'niet in conflict' zegt, is gedocumenteerd. Defensie betwist echter alleen de kwalificatie (oorlog, conflict) en doet geen uitspraak over de operaties zelf. 'Spreekt dit tegen' leest als ontkenning en is daarmee misleidend.",
+   "bronnen": [
+    {
+     "titel": "NRC: 'Nederland voert offensieve cyberaanvallen uit op Rusland'",
+     "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894"
+    }
+   ]
+  },
+  {
+   "claim": "De Volkskrant publiceerde na een compromis met Defensie.",
+   "media": [
+    "Trouw"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Beide partijen bevestigen een compromis na een kort geding; de zitting was besloten. Wat is aangepast is onbekend, en er is geen rechterlijk oordeel gevonden. Trouw is alleen als kop gezien.",
+   "bronnen": [
+    {
+     "titel": "Trouw: Volkskrant publiceert verhaal na compromis met Defensie",
+     "url": "https://www.trouw.nl/binnenland/volkskrant-publiceert-verhaal-over-sabotageacties-tegen-rusland-na-compromis-met-defensie~b6bdc3c9/"
+    }
+   ]
+  },
+  {
+   "claim": "Nederland is betrokken bij de oorlog; de kans op oorlog tussen Rusland en Europa is groter.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "De kop is een duiding die steunt op één expert (Clingendael) en een onbevestigd verhaal. De lead zegt zelf dat er geen oorlogsverklaring is. Digitale verstoring, informatiedeling en militairen ter plaatse worden juridisch en politiek verschillend gewogen en lopen hier door elkaar.",
+   "bronnen": [
+    {
+     "titel": "NOS: Nederland betrokken bij oorlog Oekraïne",
+     "url": "https://nos.nl/l/2644086"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Defensie / ministerie (Yeşilgöz)",
+   "belang": "Geheimhouding; het woord 'oorlog' vermijden",
+   "argument": "Nederland voert geen oorlogshandelingen uit en is niet in conflict met Rusland; over de vermeende operaties geen uitspraak.",
+   "onderbouwing": "Kamerbrief via ANP en Defensieverklaring; zwijgen is geen bevestiging, en of het juridisch klopt is zonder details niet vast te stellen."
+  },
+  {
+   "wie": "Kamerleden Paternotte (D66) en Piri (PRO)",
+   "belang": "Politieke steun aan Oekraïne en de diensten",
+   "argument": "Zulke acties zijn bij uitzondering gerechtvaardigd en lijken binnen de wet te vallen; de Kamer was niet verrast.",
+   "onderbouwing": "ANP-weergave van Kamerreacties; de wettelijke basis (artikel 73 Wiv) is aannemelijk maar of die sabotage voor een ander land dekt is niet vastgesteld."
+  },
+  {
+   "wie": "NVJ / Volkskrant",
+   "belang": "Persvrijheid, belang bij de onthulling",
+   "argument": "Publiek en Kamer mogen niet onwetend worden gehouden van zeer relevante informatie.",
+   "onderbouwing": "Verklaring van NVJ-secretaris via ANP; de Volkskrant stemde zelf wel in met aanpassingen."
+  },
+  {
+   "wie": "Bob Deen (Clingendael)",
+   "belang": "Geen direct belang; expertrol",
+   "argument": "De kans op oorlog groeit naarmate meer landen meedoen en Nederland komt prominenter in het Russische vizier.",
+   "onderbouwing": "Nieuwsuur-weergave; één expert, een inschatting en geen feit."
+  }
+ ],
+ "open_vragen": [
+  "Wat staat er precies in het Volkskrant-stuk (aantal bronnen, documenten) en wat is na overleg met Defensie aangepast?",
+  "Is de Kamercommissie voor de diensten vertrouwelijk geïnformeerd, en houdt de CTIVD toezicht?",
+  "Wat doen Nederlandse militairen in Oekraïne en op welke grondslag?",
+  "Reageren Moskou, de NAVO en de andere genoemde landen?"
+ ],
+ "getoetste_media": [
+  "NOS (2x)",
+  "NU.nl",
+  "NRC",
+  "FD",
+  "Trouw"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "NOS",
+   "waarom": "De kop zet het verhaal expliciet neer als 'Volkskrant:' en schrijft het dus toe aan de bron in plaats van het als eigen vaststelling te brengen."
+  },
+  {
+   "medium": "Trouw",
+   "waarom": "Meldt het compromis met Defensie, wat context geeft over hoe en onder welke druk het stuk verscheen."
+  }
+ ]
+}

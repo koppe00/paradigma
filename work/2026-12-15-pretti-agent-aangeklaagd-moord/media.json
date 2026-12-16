@@ -1,0 +1,62 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
+  "lead": "Aanklagers in Minnesota hebben de agent die in januari een demonstrant doodschoot aangeklaagd voor moord. Onduidelijk waar de agent is; landelijk arrestatiebevel.",
+  "datum": "2026-12-15",
+  "url": "https://nos.nl/l/2644093",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "ICE-agent die Alex Pretti doodschoot in Minneapolis aangeklaagd voor moord",
+  "lead": "Aanklagers hebben een 44-jarige agent van de immigratiepolitie aangeklaagd; de dood van Pretti leidde tot grote ophef over het harde optreden van ICE.",
+  "datum": "2026-12-15",
+  "url": "https://www.nu.nl/buitenland/6419999/ice-agent-die-alex-pretti-doodschoot-in-minneapolis-aangeklaagd-voor-moord.html",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "De Telegraaf",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Agent aangeklaagd voor moord op Alex Pretti na protest in Minneapolis: spoorloos sinds dodelijke schietpartij",
+  "lead": "Grenspolitie-agent Jesus Ochoa is aangeklaagd voor moord; schoot Pretti begin dit jaar dood tijdens een protest.",
+  "datum": "2026-12-15",
+  "url": "https://www.telegraaf.nl/buitenland/agent-aangeklaagd-voor-moord-op-alex-pretti-na-protest-in-minneapolis-spoorloos-sinds-dodelijke-schietpartij/166218897.html",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "AD",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "ICE-agent die man doodschoot in Minneapolis aangeklaagd voor moord",
+  "lead": "Agent van de grenspolitie die Pretti doodschoot is aangeklaagd voor moord; grote woede en protesten tegen immigratiediensten.",
+  "datum": "2026-12-15",
+  "url": "https://www.ad.nl/buitenland/ice-agent-die-man-doodschoot-in-minneapolis-aangeklaagd-voor-moord~ae67dd9c/",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "Al Jazeera",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+  "lead": "Jesus Ochoa, 44, is accused of firing eight times at Pretti, a nurse who was observing immigration agents.",
+  "datum": "2026-12-15",
+  "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "Reuters/AP/BBC",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "niet in feed",
+  "lead": "niet gevonden",
+  "datum": "2026-12-16",
+  "url": "",
+  "route": "feed doorzocht, niets"
+ }
+]

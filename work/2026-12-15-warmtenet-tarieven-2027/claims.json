@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-15-warmtenet-tarieven-2027",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De getallen en de kern (fors duurder, maximumprijs per GJ ingevoerd) kloppen met ACM, maar de leads zijn kort over het verschil tussen plafond en keuze en over de vergelijkbaarheid van 22% en 29%.",
+ "claims": [
+  {
+   "claim": "Huishoudens met warmtenet betalen in 2027 fors meer; ACM-maximum €2.386 bij 25 GJ, circa €534 (28,84%) meer.",
+   "media": [
+    "NOS",
+    "ACM"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Het maximum en de percentages komen rechtstreeks uit het ACM-persbericht en rekenen na. Variabel +44,77% en vast +9,13% kloppen ook.",
+   "bronnen": [
+    {
+     "titel": "NOS: Warmtenet fors duurder, aantal bedrijven voert maximaal toegestane prijs in",
+     "url": "https://nos.nl/l/2644048"
+    },
+    {
+     "titel": "ACM: maximumtarieven 2027",
+     "url": "https://www.acm.nl/nl/node/29922"
+    }
+   ]
+  },
+  {
+   "claim": "Meerdere bedrijven voeren de wettelijk maximale prijs per GJ in.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Eneco en Ennatuurlijk rekenen €59,31/GJ. Vattenfall blijft eronder en Eneco blijft op het totaal iets onder het maximum. Het is een plafond waaronder bedrijven kunnen blijven, geen verplichting.",
+   "bronnen": [
+    {
+     "titel": "NOS: Warmtenet fors duurder, aantal bedrijven voert maximaal toegestane prijs in",
+     "url": "https://nos.nl/l/2644048"
+    },
+    {
+     "titel": "Keuze.nl: Eneco stadsverwarming 2027 duurder",
+     "url": "https://www.keuze.nl/nieuws/eneco-stadsverwarming-2027-duurder"
+    },
+    {
+     "titel": "ACM: maximumtarieven 2027",
+     "url": "https://www.acm.nl/nl/node/29922"
+    }
+   ]
+  },
+  {
+   "claim": "Huishoudens bij Vattenfall met gemiddeld verbruik betalen volgend jaar 22 procent meer.",
+   "media": [
+    "NU.nl"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De 22% is via ANP gedocumenteerd en past bij circa 21 GJ (+€371). De 22% en de 29% van ACM zijn niet vergelijkbaar: ACM rekent met 25 GJ, bij 21 GJ stijgt het maximum 27,3%. Niet bij Vattenfall zelf gecontroleerd.",
+   "bronnen": [
+    {
+     "titel": "NU.nl: Enorme stijging van tarieven warmtenet bij Vattenfall en Ennatuurlijk",
+     "url": "https://www.nu.nl/economie/6419955/enorme-stijging-van-tarieven-warmtenet-bij-vattenfall-en-ennatuurlijk.html"
+    },
+    {
+     "titel": "Transport Online/ANP: Vattenfall +22 procent",
+     "url": "https://www.transport-online.nl/148403/huishoudens-met-warmtenet-vattenfall-gaan-volgend-jaar-22-procent-meer-betalen/"
+    },
+    {
+     "titel": "Keuze.nl: Eneco stadsverwarming 2027 duurder",
+     "url": "https://www.keuze.nl/nieuws/eneco-stadsverwarming-2027-duurder"
+    }
+   ]
+  },
+  {
+   "claim": "De stijging komt door gestegen gas- en elektriciteitsprijzen.",
+   "media": [
+    "NU.nl"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Voor het maximum is de gasprijs de oorzaak, via de wettelijke gaskoppeling (ongeveer 97% van de stijging per GJ). ACM noemt elektriciteit niet als oorzaak, en per bedrijf zijn de werkelijke kosten niet openbaar. Het maximum volgt een gasketel, niet de kosten.",
+   "bronnen": [
+    {
+     "titel": "ACM: maximumtarieven 2027",
+     "url": "https://www.acm.nl/nl/node/29922"
+    },
+    {
+     "titel": "NU.nl: Enorme stijging van tarieven warmtenet bij Vattenfall en Ennatuurlijk",
+     "url": "https://www.nu.nl/economie/6419955/enorme-stijging-van-tarieven-warmtenet-bij-vattenfall-en-ennatuurlijk.html"
+    }
+   ]
+  },
+  {
+   "claim": "Stijging van enkele honderden euro's voor de doorsnee jaarkosten.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Bij circa 21 GJ gaat het om ongeveer €371 (Vattenfall) en circa €423 (Eneco). Het ACM-maximum geeft €534 bij 25 GJ.",
+   "bronnen": [
+    {
+     "titel": "Keuze.nl: Eneco stadsverwarming 2027 duurder",
+     "url": "https://www.keuze.nl/nieuws/eneco-stadsverwarming-2027-duurder"
+    },
+    {
+     "titel": "ACM: maximumtarieven 2027",
+     "url": "https://www.acm.nl/nl/node/29922"
+    }
+   ]
+  },
+  {
+   "claim": "Het is 'zoals verwacht': de stijging volgt automatisch uit de gasprijs.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Voor het plafond klopt dit, ACM kondigde het op 4 december aan. Maar bedrijven kiezen of ze dat plafond benutten, en klanten kunnen niet overstappen. Dat de rendementen over 2024 laag waren (geen onredelijke winst) speelt mee, maar de winst over 2027 wordt pas achteraf getoetst.",
+   "bronnen": [
+    {
+     "titel": "ACM: maximumtarieven 2027",
+     "url": "https://www.acm.nl/nl/node/29922"
+    },
+    {
+     "titel": "Keuze.nl: Eneco stadsverwarming 2027 duurder",
+     "url": "https://www.keuze.nl/nieuws/eneco-stadsverwarming-2027-duurder"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Woonbond",
+   "belang": "Huurders; kritiek op uitvoering van warmtebeleid",
+   "argument": "Huurders kunnen niet overstappen en vaste kosten liggen hoger dan bij een gasaansluiting; bedrijven moeten onder het maximum blijven en het Rijk meer bijdragen.",
+   "onderbouwing": "Eigen claim van de Woonbond over €487 hogere vaste kosten is niet nagerekend."
+  },
+  {
+   "wie": "Aedes",
+   "belang": "Corporaties moeten huurders voor aansluiting winnen",
+   "argument": "Vrees voor energiearmoede en vertraging van de warmtetransitie; wil prijsafspraken en een ruimer noodfonds.",
+   "onderbouwing": "Standpunt van 4 december; ondersteunt de zorg maar geeft geen eigen kostenonderbouwing."
+  },
+  {
+   "wie": "Warmtebedrijven (Vattenfall, Eneco)",
+   "belang": "Kostendekking en rendement",
+   "argument": "Tarieven volgen gasprijs en duurder beheer; de gemiddelde rendementen zijn laag, de helft van 30 bedrijven had in 2024 negatief rendement.",
+   "onderbouwing": "ACM-onderzoek (juni 2026) vond geen onredelijke winst over 2024, maar zegt niets over 2027."
+  },
+  {
+   "wie": "Critici van klimaatbeleid (Dagelijkse Standaard, Windalarm)",
+   "belang": "Afwijzing van de warmtetransitie",
+   "argument": "Beleid veroorzaakt de stijging; energiebelasting is ruim 41% van het maximum.",
+   "onderbouwing": "Cijfers kloppen met ACM, maar de directe oorzaak in 2027 is de gasprijs via een bestaande koppeling; het verschil in belasting voor bedrijven is een eigen schatting."
+  }
+ ],
+ "open_vragen": [
+  "Wat zijn de werkelijke kostenstijgingen per bedrijf?",
+  "Hoe staan de tarieven 2027 van HVC en kleinere of publieke bedrijven ervoor?",
+  "Wat is de uitkomst van de rendementstoets 2025 en de reactie van de minister?",
+  "Welk sectorrendement 2024 klopt (3,7% of -0,3%)?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "ACM"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "NOS",
+   "waarom": "Noemt expliciet dat het om een wettelijk maximum gaat en dat slechts een aantal bedrijven dat invoert, in plaats van het als algemene regel te brengen."
+  },
+  {
+   "medium": "NU.nl",
+   "waarom": "Noemt het cijfer concreet (22 procent, gemiddeld verbruik) en benoemt de bedrijven bij naam."
+  }
+ ],
+ "toetsing": {
+  "a": "Klopt grotendeels",
+  "b": "Klopt grotendeels",
+  "eind": "Klopt grotendeels"
+ },
+ "motivering": ""
+}

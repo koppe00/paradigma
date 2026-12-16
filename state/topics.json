@@ -286,8 +286,26 @@
   }
  },
  "2026-12-15-box3-eerste-kamer": {
-  "status": "nieuw",
-  "titel": "Eerste Kamer stemt over nieuwe box 3 (vermogenswinstbelasting per 2029) ondanks kritiek van Raad van State en Belastingdienst"
+  "status": "gepubliceerd",
+  "titel": "Eerste Kamer stemt over nieuwe box 3 (vermogenswinstbelasting per 2029) ondanks kritiek van Raad van State en Belastingdienst",
+  "published": "2026-12-16T06:54",
+  "updated": null,
+  "corrections": [],
+  "hash": "225528c8ce25",
+  "oordeel": "Klopt grotendeels",
+  "card": {
+   "id": "2026-12-15-box3-eerste-kamer",
+   "title": "Eerste Kamer neemt beide box 3-wetten aan",
+   "sub": "Winstbelasting op financiële instrumenten gaat in 2029 in, maar crypto in een eigen wallet blijft tot 2030 belast zonder verkoop en een vervolgwet moet het stelsel afronden.",
+   "lead": "De Eerste Kamer heeft op dinsdagavond 15 december de novelle op de Wet werkelijk rendement box 3 en die wet zelf aangenomen. Daarmee gaat in 2029 voor financiële instrumenten een belasting op gerealiseerde winst gelden, in plaats van op een verondersteld rendement. Het kabinet wil uiterlijk met Prinsjesdag 2027 een wetsvoorstel indienen dat in 2030 alle bezittingen onder winstbelasting brengt. In 2027 en 2028 blijft het huidige forfait met tegenbewijsregeling gelden. Het stemmental bij de novelle is niet bij een primaire bron bevestigd.",
+   "region": "Nederland",
+   "regionKey": "nl",
+   "cat": "Economie",
+   "catKey": "economie",
+   "verdict": "Klopt grotendeels",
+   "published": "2026-12-16T06:54",
+   "updated": null
+  }
  },
  "2026-12-14-eu-visumverbod-russen": {
   "status": "gepubliceerd",
@@ -356,6 +374,72 @@
    "verdict": "Klopt grotendeels",
    "published": "2026-12-15T18:36",
    "updated": "2026-12-15T22:57"
+  }
+ },
+ "2026-12-15-sabotage-rusland-volkskrant": {
+  "status": "gepubliceerd",
+  "titel": "Volkskrant: Nederland en andere Europese landen voeren sabotageacties uit tegen Rusland; Defensie ontkent conflict",
+  "published": "2026-12-16T06:54",
+  "updated": null,
+  "corrections": [],
+  "hash": "a6c049a3b15d",
+  "oordeel": "Overdreven gebracht",
+  "card": {
+   "id": "2026-12-15-sabotage-rusland-volkskrant",
+   "title": "Volkskrant meldt Nederlandse cyberoperaties tegen Rusland, onbevestigd",
+   "sub": "De Volkskrant baseert zich op anonieme bronnen, Defensie bevestigt noch ontkent de operaties en zegt alleen dat Nederland niet in conflict is met Rusland.",
+   "lead": "Volgens de Volkskrant voeren de Nederlandse militaire inlichtingendienst MIVD en het Defensie Cyber Commando (DCC) offensieve cyberoperaties uit tegen Rusland, samen met andere Noord-Europese landen in een geheim netwerk dat de krant \"Legoland\" noemt. Dat verhaal rust op anonieme bronnen van één krant en is niet onafhankelijk bevestigd; concrete operaties, doelwitten of schade zijn niet bekend. Defensie heeft zich niet uitgelaten over de vermeende operaties. In een Kamerbrief schrijft Yeşilgöz, zo meldt ANP, dat Nederland geen oorlogshandelingen uitvoert en niet in conflict is met Rusland.",
+   "region": "Nederland",
+   "regionKey": "nl",
+   "cat": "Veiligheid & recht",
+   "catKey": "veiligheid",
+   "verdict": "Overdreven gebracht",
+   "published": "2026-12-16T06:54",
+   "updated": null
+  }
+ },
+ "2026-12-15-warmtenet-tarieven-2027": {
+  "status": "gepubliceerd",
+  "titel": "Warmtenet fors duurder in 2027: bedrijven voeren maximale ACM-tarieven in, Vattenfall +22%",
+  "published": "2026-12-16T06:54",
+  "updated": null,
+  "corrections": [],
+  "hash": "e5689d9a458e",
+  "oordeel": "Klopt grotendeels",
+  "card": {
+   "id": "2026-12-15-warmtenet-tarieven-2027",
+   "title": "Maximumtarief warmtenet 2027 ligt 29 procent hoger",
+   "sub": "Het is een plafond dat de ACM vaststelde: bedrijven mogen tot dat bedrag gaan, maar de werkelijke stijging verschilt per bedrijf en per verbruik.",
+   "lead": "De Autoriteit Consument & Markt (ACM) heeft op 4 december het maximumtarief voor warmte in 2027 vastgesteld op €2.386 per jaar bij een verbruik van 25 gigajoule (GJ). Dat is €534 (28,84 procent) meer dan het maximum voor 2026. Volgens de ACM komt de stijging door de wettelijke koppeling van het warmtetarief aan de gasprijs, die steeg door de crisis in het Midden-Oosten. Wat huishoudens echt gaan betalen, hangt af van het bedrijf en het verbruik: niet elk bedrijf zet het plafond in, en de eigen kostenstijging per bedrijf is niet openbaar.",
+   "region": "Nederland",
+   "regionKey": "nl",
+   "cat": "Klimaat & energie",
+   "catKey": "energie",
+   "verdict": "Klopt grotendeels",
+   "published": "2026-12-16T06:54",
+   "updated": null
+  }
+ },
+ "2026-12-15-pretti-agent-aangeklaagd-moord": {
+  "status": "gepubliceerd",
+  "titel": "Agent die Alex Pretti doodschoot in Minneapolis aangeklaagd voor moord (second-degree)",
+  "published": "2026-12-16T06:54",
+  "updated": null,
+  "corrections": [],
+  "hash": "6451807fb5b8",
+  "oordeel": "Op onderdelen onjuist",
+  "card": {
+   "id": "2026-12-15-pretti-agent-aangeklaagd-moord",
+   "title": "Border Patrol-agent aangeklaagd voor dood van Alex Pretti",
+   "sub": "Het is een aanklacht voor moord in de tweede graad, geen veroordeling; of de agent wist dat Pretti volgens de aanklacht al ontwapend was, is de kern van de zaak.",
+   "lead": "Het openbaar ministerie van Hennepin County (Minnesota) heeft Jesus Ochoa (44), agent van de Border Patrol, aangeklaagd voor de dood van de Amerikaanse ic-verpleegkundige Alex Pretti, die in januari in Minneapolis werd doodgeschoten. Volgens de aanklagers schoot Ochoa acht keer, en een collega twee keer. Er geldt een landelijk arrestatiebevel; waar Ochoa verblijft, was bij de aanklacht niet bekend.",
+   "region": "Internationaal",
+   "regionKey": "int",
+   "cat": "Veiligheid & recht",
+   "catKey": "veiligheid",
+   "verdict": "Op onderdelen onjuist",
+   "published": "2026-12-16T06:54",
+   "updated": null
   }
  }
 }

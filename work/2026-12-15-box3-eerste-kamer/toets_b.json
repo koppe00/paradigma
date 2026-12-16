@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-15-box3-eerste-kamer",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De gelezen koppen en leads kloppen voor het moment van publicatie (vóór de stemming van 15 december), maar sommige details missen context en de Newsbit-kop over crypto suggereert meer dekking door de nieuwe heffing dan er is.",
+ "claims": [
+  {
+   "claim": "De Eerste Kamer behandelt dinsdag de vermogenswinstbelasting per 2029; of die het haalt is nog de vraag.",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Op 14 december juist; beide wetten zijn op 15 december aangenomen (41-33 voor de novelle is onbevestigd). Het stuk is daarmee achterhaald maar niet fout.",
+   "bronnen": [
+    {
+     "titel": "Accountancy Vanmorgen, 14 dec",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    },
+    {
+     "titel": "Eerste Kamer, 'Senaat kiest voor vermogenswinstbelasting'",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    }
+   ]
+  },
+  {
+   "claim": "De Eerste Kamer stemt op 15 december over het nieuwe box 3-stelsel dat vanaf 2029 moet ingaan.",
+   "media": [
+    "Newsbit",
+    "Investing Nomads",
+    "BNR"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Stemming en 2029 kloppen. Context: in 2027 en 2028 blijft het forfait gelden; het stelsel voor alle bezittingen volgt per 2030 via een nog in te dienen wet.",
+   "bronnen": [
+    {
+     "titel": "Eerste Kamer, dossier 37.053",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding"
+    },
+    {
+     "titel": "Eerste Kamer, 'Senaat kiest voor vermogenswinstbelasting'",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    },
+    {
+     "titel": "PwC",
+     "url": "https://www.pwc.nl/nl/actueel-en-publicaties/belastingnieuws/inkomen/tweede-kamer-stemt-in-met-novelle-box-3.html"
+    }
+   ]
+  },
+  {
+   "claim": "Je betaalt straks over spaargeld, aandelen en crypto onder het nieuwe stelsel.",
+   "media": [
+    "Newsbit"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Crypto in een eigen wallet valt tot 2030 nog onder de aanwasbelasting (ook zonder verkoop); alleen een fonds met crypto valt onder de winstbelasting. Goud valt er ook nog buiten. De inhoud van het stuk is niet apart in het dossier getoetst.",
+   "bronnen": [
+    {
+     "titel": "Nota naar aanleiding van het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "Eerste Kamer, 'Senaat kiest voor vermogenswinstbelasting'",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    }
+   ]
+  },
+  {
+   "claim": "Tarieven 35,5% tot 60.000 en 38,5% daarboven; heffingsvrij 1.800 per persoon.",
+   "media": [
+    "Newsbit",
+    "Investing Nomads"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Gedocumenteerd via de nota en PwC; afkomstig uit het amendement bij het Belastingplan 2027, niet uit de novelle. De 60.000 is jaarinkomen uit box 3 en de 1.800 is heffingsvrij resultaat, geen vermogen.",
+   "bronnen": [
+    {
+     "titel": "Nota naar aanleiding van het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "PwC",
+     "url": "https://www.pwc.nl/nl/actueel-en-publicaties/belastingnieuws/inkomen/tweede-kamer-stemt-in-met-novelle-box-3.html"
+    }
+   ]
+  },
+  {
+   "claim": "De derving bedraagt ruim 20 miljard (Financiën) tot 30 miljard (andere schattingen).",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "mist context",
+   "toelichting": "De nota noemt cumulatief tot 2040 circa 18 miljard na dekking (21,8 voor dekking); de 30 miljard staat alleen hier met onbekende herkomst. Het is vooral uitstel van belasting tot verkoop, geen verlies.",
+   "bronnen": [
+    {
+     "titel": "Nota naar aanleiding van het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "De Belegger",
+     "url": "https://www.debelegger.nl/post/cpb-raming-box-3-belasting-beleggers"
+    },
+    {
+     "titel": "Accountancy Vanmorgen, 14 dec",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    }
+   ]
+  },
+  {
+   "claim": "De CPB heeft de uitbreiding naar financiële instrumenten nog niet gecertificeerd.",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt",
+   "toelichting": "CPB (3 december): detailonderbouwing nog niet volledig ontvangen; niet getoetst, niet afgekeurd. Twee box 2-maatregelen en het uitstel zijn wel gecertificeerd; de Eerste Kamer verwierp een motie om te wachten.",
+   "bronnen": [
+    {
+     "titel": "CPB, certificering Belastingplan 2027",
+     "url": "https://www.cpb.nl/publicatie/certificering-maatregelen-uit-notas-van-wijziging-bij-het-belastingplan-2027"
+    },
+    {
+     "titel": "Accountancy Vanmorgen, 14 dec",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    },
+    {
+     "titel": "Eerste Kamer, 'Senaat kiest voor vermogenswinstbelasting'",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    }
+   ]
+  },
+  {
+   "claim": "De Eerste Kamer kan alleen aannemen of verwerpen; VVD steunt, JA21 en BBB neigen naar steun.",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt",
+   "toelichting": "De Eerste Kamer heeft geen recht van amendement. JA21 en BBB stemden inderdaad voor; ook CDA, SGP, D66, VVD en 50PLUS.",
+   "bronnen": [
+    {
+     "titel": "Eerste Kamer, 'Senaat kiest voor vermogenswinstbelasting'",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    },
+    {
+     "titel": "Eerste Kamer, dossier 37.053",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding"
+    }
+   ]
+  },
+  {
+   "claim": "Raad van State raadt de route af en de Belastingdienst noemt 2028 onuitvoerbaar.",
+   "media": [
+    "NieuwRechts.nl (alternatief)"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Het advies ging over een versie met start in 2028; het kabinet verschoof naar 2029. Op 24 november noemde de Belastingdienst 2029 realistisch, mits banken gegevens kunnen leveren. De bezwaren tegen een novelle als instrument en tijdelijk onderscheid blijven staan.",
+   "bronnen": [
+    {
+     "titel": "Raad van State, advies novelle",
+     "url": "https://www.raadvanstate.nl/adviezen/@161212/w06-26-00330-iii/"
+    },
+    {
+     "titel": "Eerste Kamer, deskundigenbijeenkomst",
+     "url": "https://www.eerstekamer.nl/nieuws/20261125/deskundigenbijeenkomst_over"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Kabinet (Eerenberg, Heinen)",
+   "belang": "Wil stemming vóór 31 december; dekkingsmaatregelen moeten in 2027 ingaan",
+   "argument": "Winstbelasting volgt de verkoop; uitstel vergt een nieuwe novelle.",
+   "onderbouwing": "Nota en Eerste Kamer; tijdsdruk is deels gevolg van eigen planning."
+  },
+  {
+   "wie": "NOB en NVB",
+   "belang": "Beroepsgroep en banken (tijd, één systeem)",
+   "argument": "Wel het doel, maar verschillende behandeling van bezittingen is riskant; systemen voor 2029 moeten in 2030 weer om.",
+   "onderbouwing": "Deskundigenbijeenkomst 24 november."
+  },
+  {
+   "wie": "PRO, SP, Volt",
+   "belang": "Linkse kritiek op dekking",
+   "argument": "'Ongedekte cheque van 17,5 miljard'; kleine spaarders betalen.",
+   "onderbouwing": "Eerste Kamer-samenvatting; SP-toeschrijving gedocumenteerd, PRO onbevestigd."
+  },
+  {
+   "wie": "PVV en FVD",
+   "belang": "Afwijzing van deze route",
+   "argument": "Voor winstbelasting maar niet zo; FVD wil box 3 afschaffen.",
+   "onderbouwing": "Eerste Kamer-samenvatting; PVV stemde tegen."
+  }
+ ],
+ "open_vragen": [
+  "Precies stemmental bij de novelle (41-33 onbevestigd) in het verslag van de vergadering.",
+  "Herkomst van de 30 miljard en CPB-oordeel over de uitbreiding.",
+  "Verdeling van het voordeel per vermogensgroep.",
+  "Hoe dekt Newsbit crypto precies in het stuk zelf?"
+ ],
+ "getoetste_media": [
+  "Accountancy Vanmorgen",
+  "Newsbit",
+  "Investing Nomads",
+  "BNR (alleen kop)"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Accountancy Vanmorgen",
+   "waarom": "Houdt de uitkomst open ('of die het haalt is nog de vraag') en noemt zowel de 20 als de 30 miljard als schatting, niet als feit."
+  }
+ ]
+}

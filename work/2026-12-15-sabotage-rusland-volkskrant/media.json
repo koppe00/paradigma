@@ -1,0 +1,82 @@
+[
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Volkskrant: Nederland voert met andere landen online sabotageacties uit tegen Rusland",
+  "lead": "Nederlandse hackers van de MIVD en het Defensie Cyber Commando voeren actief sabotageacties uit om Oekraïne te helpen; samen met zeker vijf andere Noord-Europese landen.",
+  "datum": "2026-12-15",
+  "url": "https://nos.nl/l/2644036",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "NU.nl",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Europese landen saboteren Rusland en zijn met commando's actief in Oekraïne",
+  "lead": "Europese landen, waaronder Nederland, werken samen in een geheim netwerk dat sabotageacties tegen Rusland uitvoert, blijkt uit onderzoek van de Volkskrant; verder dan tot nu toe bekend.",
+  "datum": "2026-12-15",
+  "url": "https://www.nu.nl/spanningen-oekraine/6419962/europese-landen-saboteren-rusland-en-zijn-met-commandos-actief-in-oekraine.html",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "NRC",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "'Nederland voert offensieve cyberaanvallen uit op Rusland'",
+  "lead": "De MIVD voert volgens de Volkskrant offensieve cyberoperaties uit tegen Rusland. Defensie spreekt dit tegen en zegt dat Nederland niet in conflict is met Rusland.",
+  "datum": "2026-12-15",
+  "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "FD",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "'Europese inlichtingendiensten werken actief samen om Rusland te saboteren'",
+  "lead": "Volkskrant-onderzoek: Europese landen helpen Oekraïne niet alleen verdedigen maar ondersteunen ook offensieve sabotageacties.",
+  "datum": "2026-12-15",
+  "url": "https://fd.nl/politiek/1622686/europese-inlichtingendiensten-werken-actief-samen-om-rusland-te-saboteren",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "Trouw",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Volkskrant publiceert verhaal over sabotageacties tegen Rusland na compromis met Defensie",
+  "lead": "(geen lead in feed; kop wijst op afspraak met Defensie over publicatie)",
+  "datum": "2026-12-15",
+  "url": "https://www.trouw.nl/binnenland/volkskrant-publiceert-verhaal-over-sabotageacties-tegen-rusland-na-compromis-met-defensie~b6bdc3c9/",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "NOS",
+  "soort": "gevestigd",
+  "gevonden": true,
+  "kop": "Nederland betrokken bij oorlog Oekraïne: 'Kans op oorlog Rusland en Europa groter'",
+  "lead": "Geen officiële oorlogsverklaring, maar grenzen in de strijd met Rusland vervagen; Nederland voert met zeker vijf Noord-Europese landen sabotageacties uit.",
+  "datum": "2026-12-15",
+  "url": "https://nos.nl/l/2644086",
+  "route": "alleen kop+lead uit feed (latest.json), pagina niet gelezen"
+ },
+ {
+  "medium": "De Volkskrant",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "(oorspronkelijk onderzoek)",
+  "lead": "niet apart opgehaald; alleen via doorverwijzingen van NOS/NU/NRC/FD gezien",
+  "datum": "2026-12-15",
+  "url": "",
+  "route": "niet bereikbaar / niet opgehaald"
+ },
+ {
+  "medium": "Reuters/AP/AFP/BBC",
+  "soort": "gevestigd",
+  "gevonden": false,
+  "kop": "geen bevestiging gezocht in feed",
+  "lead": "niet gevonden in latest.json (Reuters 1 item, AP sport/VS)",
+  "datum": "2026-12-16",
+  "url": "",
+  "route": "feed doorzocht op kernwoorden, niets"
+ }
+]

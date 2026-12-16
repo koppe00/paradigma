@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-15-sabotage-rusland-volkskrant",
+ "titel": "Volkskrant: Nederland en andere Europese landen voeren sabotageacties uit tegen Rusland; Defensie ontkent conflict",
+ "regio": "NL",
+ "rubriek": "veiligheid",
+ "gangbare_framing": "Media brengen het als onthulling van een Volkskrant-onderzoek: Nederlandse MIVD- en DCC-hackers voeren samen met zeker vijf Noord-Europese landen offensieve sabotage uit tegen Rusland. De steun aan Oekraïne gaat verder dan bekend. NOS duidt dat als vervagende grens met oorlog; Defensie zegt dat Nederland niet in conflict is met Rusland.",
+ "kernclaims": [
+  "MIVD en Defensie Cyber Commando voeren offensieve cyberoperaties uit tegen Rusland (Volkskrant, via NOS/NRC)",
+  "Samenwerking met zeker vijf andere Noord-Europese landen (Volkskrant, via NOS)",
+  "Commando's actief in Oekraïne (NU.nl, via Volkskrant)",
+  "Defensie: Nederland is niet in conflict met Rusland (NRC)",
+  "Volkskrant publiceerde na een compromis met Defensie (Trouw, alleen kop)"
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Volkskrant: Nederland voert met andere landen online sabotageacties uit tegen Rusland",
+   "url": "https://nos.nl/l/2644036",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "NU.nl",
+   "titel": "Europese landen saboteren Rusland en zijn met commando's actief in Oekraïne",
+   "url": "https://www.nu.nl/spanningen-oekraine/6419962/europese-landen-saboteren-rusland-en-zijn-met-commandos-actief-in-oekraine.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "NRC",
+   "titel": "'Nederland voert offensieve cyberaanvallen uit op Rusland'",
+   "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "FD",
+   "titel": "'Europese inlichtingendiensten werken actief samen om Rusland te saboteren'",
+   "url": "https://fd.nl/politiek/1622686/europese-inlichtingendiensten-werken-actief-samen-om-rusland-te-saboteren",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "Trouw",
+   "titel": "Volkskrant publiceert verhaal over sabotageacties tegen Rusland na compromis met Defensie",
+   "url": "https://www.trouw.nl/binnenland/volkskrant-publiceert-verhaal-over-sabotageacties-tegen-rusland-na-compromis-met-defensie~b6bdc3c9/",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "NOS",
+   "titel": "Nederland betrokken bij oorlog Oekraïne: 'Kans op oorlog Rusland en Europa groter'",
+   "url": "https://nos.nl/l/2644086",
+   "datum": "2026-12-15"
+  }
+ ],
+ "ontbrekend_perspectief": "Het originele Volkskrant-stuk en de precieze Defensie-reactie zijn niet gelezen; Russische reactie, juridische beoordeling (volkenrecht, proportionaliteit) en onafhankelijke bevestiging ontbreken. Alle bronnen berusten op één onderzoek."
+}

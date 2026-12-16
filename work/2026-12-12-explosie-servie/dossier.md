@@ -10,7 +10,7 @@ Wijzigt oordeel: mogelijk
 - **Totaal run 3:** 44 zoek/fetch-acties, waarvan 39 met resultaat (3× gebruikslimiet, Wikipedia niet gevonden, Balkan Insight robots-blokkade). Cumulatief over run 2 en 3: 68 acties.
 - **Reden van stoppen:** plafond (~45 voor deze run) bereikt. Verzadiging was niet volledig: de laatste acties leverden nog details op (parlementaire commissies, extra Ponoš-claim), maar geen nieuwe kernlijnen of stemmen. Alle kernclaims zijn getoetst en alle aangewezen partijen uit punt 4 en 5 zijn gericht doorzocht. Wat openligt staat onder **Open vragen**.
 
-Status: afgerond
+Status: onvolledig — update 2026-12-16: NOS-pagina (nos.nl/l/2644084) door WebFetch geweigerd, kernclaim oktober-inspectie niet zelf getoetst
 
 ---
 
@@ -249,3 +249,11 @@ Verantwoording update: 1 ronde, 4 acties (NOS-bericht, 2 zoekopdrachten, Wikiped
 - **Beveiliging:** na de Nationale Veiligheidsraad opdracht tot hogere beveiliging van militaire en defensie-industriele locaties (NOS).
 - **Evacuatie:** NOS meldt 6.600 geevacueerde inwoners van Baric (claim 4: ca. 6.000 bijstellen naar 6.600). Kort naar huis op 14 dec: niet gevonden in gelezen bronnen (onbevestigd).
 - Open vragen 3 en 5 blijven open; de WSJ-claim is nu een zesde punt: primaire tekst niet gelezen.
+
+## Update 2026-12-16
+Verantwoording: 1 ronde, 6 acties (1 WebFetch geweigerd, 5 WebSearch). Gestopt: verzadiging, zoekresultaten geven alleen titels en geen tekst over de inspectie.
+**Beperking:** WebFetch voor https://nos.nl/l/2644084 is geweigerd (geen toestemming). Dit is niet omzeild; verder alleen WebSearch gebruikt. Het Trouw-stuk is niet gevonden.
+- **Ontwikkeling (NOS, onbevestigd door mij):** de Servische overheid zou sinds een inspectie in oktober 2025 hebben geweten dat bij Barič honderdduizenden kilo's meer explosieven lagen dan toegestaan, deels niet correct opgeslagen (alleen lead gelezen). Trouw: de directeur erkent meer explosieven dan toegestaan. Ik kon geen van beide teksten lezen en vond via zoeken geen onafhankelijke bevestiging van de inspectie of de hoeveelheid. Status: **eenbronsclaim, ongetoetst**.
+- **Wat het wel raakt:** claim 6 en open vraag 2 (overschrijding vergunde capaciteit). Reeds bekend: directeur, vakbond (Tešić), twee FT-bronnen en VBA-"procena" wezen op overvolle opslag; Vreme (14 dec) zei dat overschrijding niet was vastgesteld. Als de NOS-lezing klopt, is dat nu vastgesteld en met een overheidsinspectie als bron. Dat verschuift de verantwoordelijkheid van de directie (zoals VBA-directeur Nešović stelde) naar toezicht door de overheid, en sluit aan bij Antić ("notorna laž" dat VBA niet bevoegd is).
+- **Mogelijk relevant, niet gelezen:** Novosti, directeur "Prve iskre" in tranen: "spreman sam da odgovaram" (titel via zoeken; inhoud niet gelezen). N1 "Pištaljka" over Slobodu Čačak (ministerie wist van onjuiste opslag) gaat over een andere fabriek; geen bewijs voor Prva Iskra.
+- **Open vragen:** wat stond er in het inspectierapport (datum, hoeveelheid, instantie), wie ontving het, welke maatregelen volgden; bevestiging door NOS-primaire tekst of Servische media.

@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-15-pretti-agent-aangeklaagd-moord",
+ "oordeel": "Op onderdelen onjuist",
+ "oordeel_uitleg": "NU.nl en AD noemen in de kop een 'ICE-agent', terwijl Ochoa bij de Border Patrol (CBP) werkt, en de Telegraaf-kop 'spoorloos' wordt niet onderbouwd.",
+ "claims": [
+  {
+   "claim": "Agent Jesus Ochoa (44) is aangeklaagd voor moord in de tweede graad.",
+   "media": [
+    "NOS",
+    "NU.nl",
+    "AD",
+    "Al Jazeera",
+    "Telegraaf"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Het persbericht noemt twee punten: opzettelijke doding zonder voorbedachte raad en felony murder. 'Moord' is een vertaalkeuze, want second-degree murder vereist geen voorbedachte raad zoals het Nederlandse moord. Een aanklacht is geen veroordeling.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney: Ochoa charges",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "Al Jazeera: US immigration agent who shot Alex Pretti charged with second-degree murder",
+     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+    },
+    {
+     "titel": "NOS: Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
+     "url": "https://nos.nl/l/2644093"
+    }
+   ]
+  },
+  {
+   "claim": "De agent is een ICE-agent.",
+   "media": [
+    "NU.nl",
+    "AD"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "onjuist",
+   "toelichting": "Ochoa is van de Border Patrol, die onder CBP valt, niet onder ICE. Beide vallen onder DHS. Het zit in de kop van twee gevestigde media; NOS, Telegraaf (grenspolitie) en Al Jazeera ('immigration agent') zijn correcter.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney: Ochoa charges",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "NU.nl: ICE-agent die Alex Pretti doodschoot aangeklaagd voor moord",
+     "url": "https://www.nu.nl/buitenland/6419999/ice-agent-die-alex-pretti-doodschoot-in-minneapolis-aangeklaagd-voor-moord.html"
+    },
+    {
+     "titel": "AD: ICE-agent die man doodschoot in Minneapolis aangeklaagd voor moord",
+     "url": "https://www.ad.nl/buitenland/ice-agent-die-man-doodschoot-in-minneapolis-aangeklaagd-voor-moord~ae67dd9c/"
+    }
+   ]
+  },
+  {
+   "claim": "Ochoa schoot acht keer op Pretti.",
+   "media": [
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Dit is de beschuldiging van de aanklagers: tien schoten in ongeveer vijf seconden, acht van Ochoa en twee van een collega. Het is niet bewezen. Al Jazeera schrijft 'is accused', wat juist is.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera: US immigration agent who shot Alex Pretti charged with second-degree murder",
+     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+    },
+    {
+     "titel": "Fox News: Border Patrol agent charged with murder",
+     "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+    },
+    {
+     "titel": "Ynet (op basis van AP)",
+     "url": "https://www.ynetnews.com/article/hyu9lukwmx"
+    }
+   ]
+  },
+  {
+   "claim": "Pretti was verpleegkundige die agenten observeerde (Telegraaf: 'tijdens een protest').",
+   "media": [
+    "Al Jazeera",
+    "Telegraaf"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Hij was ic-verpleegkundige en filmde en observeerde, maar ging ook tussen een agent en een omver geduwde vrouw staan en kreeg pepperspray. Hij droeg een wapen met vergunning, dat voor het eerste schot al was weggenomen. 'Tijdens een protest' is onnauwkeurig: het was een immigratieactie op straat.",
+   "bronnen": [
+    {
+     "titel": "Al Jazeera: US immigration agent who shot Alex Pretti charged with second-degree murder",
+     "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+    },
+    {
+     "titel": "Wikipedia: Killing of Alex Pretti",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+    },
+    {
+     "titel": "Fox News: Border Patrol agent charged with murder",
+     "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+    }
+   ]
+  },
+  {
+   "claim": "Er is een landelijk arrestatiebevel en de verblijfplaats van de agent is onbekend.",
+   "media": [
+    "NOS"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Het bevel staat in het persbericht van de aanklager en de verblijfplaats was niet bekend. Dat betekent niet dat hij voortvluchtig is.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney: Ochoa charges",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "NOS: Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
+     "url": "https://nos.nl/l/2644093"
+    }
+   ]
+  },
+  {
+   "claim": "De agent is 'spoorloos sinds de dodelijke schietpartij'.",
+   "media": [
+    "Telegraaf"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "onjuist",
+   "toelichting": "Ochoa legde op 29 juni nog een verklaring af. Dat zijn verblijfplaats nu onbekend is, is iets anders dan spoorloos sinds januari of voortvluchtig. Er is geen onderbouwing voor die suggestie gevonden.",
+   "bronnen": [
+    {
+     "titel": "Ynet (op basis van AP)",
+     "url": "https://www.ynetnews.com/article/hyu9lukwmx"
+    },
+    {
+     "titel": "De Telegraaf: Agent aangeklaagd voor moord op Alex Pretti na protest",
+     "url": "https://www.telegraaf.nl/buitenland/agent-aangeklaagd-voor-moord-op-alex-pretti-na-protest-in-minneapolis-spoorloos-sinds-dodelijke-schietpartij/166218897.html"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Ochoa / vakbond Border Patrol",
+   "belang": "Eigen vervolging en positie als federaal ambtenaar",
+   "argument": "Hij hoorde 'He's got a gun!', zag een grijpbeweging en had het pistool niet gezien; alles speelde in seconden.",
+   "onderbouwing": "Wel stelt de aanklacht dat het pistool al was weggenomen en twee geweldsdeskundigen noemen het geweld voorlopig onredelijk; een collega zag geen directe dreiging."
+  },
+  {
+   "wie": "DOJ en DHS",
+   "belang": "Bescherming van federale agenten en beleid",
+   "argument": "De zaak hoort bij de federale rechter en de vervolging is politiek gemotiveerd.",
+   "onderbouwing": "Een staat mag een federale agent aanklagen, die kan zich op immuniteit beroepen; 'alleen federale instanties' is als absolute regel onjuist."
+  },
+  {
+   "wie": "Ouders van Pretti",
+   "belang": "Gerechtigheid voor hun zoon",
+   "argument": "Het was 'the execution of our son' en de federale overheid houdt bewijs achter waardoor de tweede schutter vrijuit gaat.",
+   "onderbouwing": "De bewijsstrijd is deels bevestigd door een rechtszaak van Minnesota, maar de datums vanaf september komen van een kleine site."
+  },
+  {
+   "wie": "Townhall (rechts-activistisch)",
+   "belang": "Steun aan agenten",
+   "argument": "Sceptisch over de aanklacht, maar noemt de typering van Pretti als 'domestic terrorist' onjuist.",
+   "onderbouwing": "Dat laatste gaat tegen de eigen kant in en weegt daarom zwaarder."
+  }
+ ],
+ "open_vragen": [
+  "Waar is Ochoa, heeft hij een advocaat en meldt hij zich?",
+  "Wist hij dat het pistool al was weggenomen?",
+  "Vraagt hij verplaatsing naar de federale rechter?",
+  "Werkt Texas mee aan uitlevering en wordt de tweede schutter vervolgd?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "De Telegraaf",
+  "AD",
+  "Al Jazeera"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Al Jazeera",
+   "waarom": "Schrijft 'is accused' van acht schoten, noemt Pretti's rol precies en kiest 'immigration agent' en 'second-degree murder' in plaats van een foutieve dienst of vereenvoudigde vertaling."
+  },
+  {
+   "medium": "NOS",
+   "waarom": "Spreekt neutraal over 'de agent' en meldt het arrestatiebevel zonder 'voortvluchtig' of 'spoorloos' te suggereren."
+  }
+ ],
+ "toetsing": {
+  "a": "Op onderdelen onjuist",
+  "b": "Op onderdelen onjuist",
+  "eind": "Op onderdelen onjuist"
+ },
+ "motivering": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-15-pretti-agent-aangeklaagd-moord",
+ "titel": "Agent die Alex Pretti doodschoot in Minneapolis aangeklaagd voor moord (second-degree)",
+ "regio": "Internationaal",
+ "rubriek": "veiligheid",
+ "gangbare_framing": "Media melden dat Minnesotaanse aanklagers de 44-jarige agent Jesus Ochoa hebben aangeklaagd voor moord op Alex Pretti, een verpleegkundige die immigratieagenten observeerde en in januari werd doodgeschoten. De zaak wordt geplaatst in de ophef over het harde ICE-optreden. De agent is onvindbaar en er geldt een landelijk arrestatiebevel.",
+ "kernclaims": [
+  "Ochoa (44) aangeklaagd voor moord in de tweede graad (Al Jazeera, lead)",
+  "Zou acht keer hebben geschoten (Al Jazeera, lead)",
+  "Pretti was intensivecareverpleegkundige en observeerde agenten (Al Jazeera)",
+  "Landelijk arrestatiebevel; verblijfplaats onbekend (NOS)",
+  "Media verschillen in dienst: ICE (NU, AD) vs. Border Patrol (Telegraaf, Al Jazeera video) - (onbevestigd)"
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Agent die in Minneapolis Alex Pretti doodschoot aangeklaagd voor moord",
+   "url": "https://nos.nl/l/2644093",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "NU.nl",
+   "titel": "ICE-agent die Alex Pretti doodschoot in Minneapolis aangeklaagd voor moord",
+   "url": "https://www.nu.nl/buitenland/6419999/ice-agent-die-alex-pretti-doodschoot-in-minneapolis-aangeklaagd-voor-moord.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "De Telegraaf",
+   "titel": "Agent aangeklaagd voor moord op Alex Pretti na protest in Minneapolis: spoorloos sinds dodelijke schietpartij",
+   "url": "https://www.telegraaf.nl/buitenland/agent-aangeklaagd-voor-moord-op-alex-pretti-na-protest-in-minneapolis-spoorloos-sinds-dodelijke-schietpartij/166218897.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "AD",
+   "titel": "ICE-agent die man doodschoot in Minneapolis aangeklaagd voor moord",
+   "url": "https://www.ad.nl/buitenland/ice-agent-die-man-doodschoot-in-minneapolis-aangeklaagd-voor-moord~ae67dd9c/",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "Al Jazeera",
+   "titel": "US immigration agent who shot Alex Pretti charged with second-degree murder",
+   "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder",
+   "datum": "2026-12-15"
+  }
+ ],
+ "ontbrekend_perspectief": "Standpunt van de verdediging, DHS/federale overheid en de agent zelf; juridisch conflict tussen staats- en federale jurisdictie; de feitelijke toedracht van de schietpartij. Alleen leads gezien, geen volledige artikelen."
+}

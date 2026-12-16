@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-15-box3-eerste-kamer",
+ "oordeel": "Klopt grotendeels",
+ "oordeel_uitleg": "De gevonden vak- en nichemedia brengen de procedure en de hoofdlijnen juist, maar er zijn geen gevestigde kranten of omroepen gevonden en sommige details (tarieven, derving, Belastingdienst) missen een update.",
+ "claims": [
+  {
+   "claim": "De Eerste Kamer debatteert op 14 december en stemt op dinsdag 15 december over de box 3-novelle.",
+   "media": [
+    "Accountancy Vanmorgen",
+    "Newsbit",
+    "Investing Nomads",
+    "BNR"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Het debat vond plaats op 14 en 15 december en beide box 3-wetten zijn op 15 december 's avonds aangenomen. Dat de uitslag 'nog de vraag' was (Accountancy Vanmorgen, 14 december) is nu achterhaald maar was op het moment juist.",
+   "bronnen": [
+    {
+     "titel": "Eerste Kamer: dossier 37.053",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding"
+    },
+    {
+     "titel": "Eerste Kamer: dossier 36.748",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/36748_wet_werkelijk_rendement_box"
+    },
+    {
+     "titel": "Eerste Kamer: Senaat kiest voor vermogenswinstbelasting",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    },
+    {
+     "titel": "Accountancy Vanmorgen: Eerste Kamer heeft nog waslijst aan vragen over novelle box 3",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    }
+   ]
+  },
+  {
+   "claim": "Vermogenswinstbelasting op financiële instrumenten gaat in per 1 januari 2029; crypto en overige bezittingen vallen er gedeeltelijk buiten.",
+   "media": [
+    "Newsbit",
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De 2029-start is gedocumenteerd. Crypto in een eigen wallet blijft tot 2030 onder de aanwasbelasting en wordt dus belast zonder verkoop, een beleggingsfonds met crypto valt er wel onder. Een uitleg dat iedereen met crypto vanaf 2029 pas bij verkoop betaalt is misleidend.",
+   "bronnen": [
+    {
+     "titel": "Eerste Kamer: dossier 37.053",
+     "url": "https://www.eerstekamer.nl/wetsvoorstel/37053_novelle_uitbreiding"
+    },
+    {
+     "titel": "Nota n.a.v. het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "Newsbit: Eerste Kamer stemt 15 december over box 3",
+     "url": "https://newsbit.nl/eerste-kamer-stemt-15-december-over-box-3-zoveel-betaal-je-straks-over-spaargeld-aandelen-en-crypto/"
+    }
+   ]
+  },
+  {
+   "claim": "Tarieven 35,5% tot 60.000 en 38,5% daarboven; heffingsvrij 1.800 per persoon.",
+   "media": [
+    "Newsbit",
+    "Investing Nomads"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "De tarieven staan in de nota, maar komen uit het amendement bij het Belastingplan 2027, niet uit de novelle. De 60.000 is jaarinkomen uit box 3 en de 1.800 is heffingsvrij resultaat (rendement), geen vermogen. Wie dat verwart, leest een verkeerd bedrag.",
+   "bronnen": [
+    {
+     "titel": "Nota n.a.v. het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "Newsbit: Eerste Kamer stemt 15 december over box 3",
+     "url": "https://newsbit.nl/eerste-kamer-stemt-15-december-over-box-3-zoveel-betaal-je-straks-over-spaargeld-aandelen-en-crypto/"
+    },
+    {
+     "titel": "Investing Nomads: Box 3 in de Eerste Kamer",
+     "url": "https://investingnomads.nl/box-3-eerste-kamer/"
+    }
+   ]
+  },
+  {
+   "claim": "De belastingderving bedraagt ruim 20 miljard (Financiën) tot 30 miljard (andere schattingen).",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "overdreven",
+   "toelichting": "De nota noemt circa 18 miljard cumulatief tot 2040 na dekking, en de oppositie noemt 17,5 miljard. De 30 miljard komt alleen bij Accountancy Vanmorgen voor, zonder herkomst, en de derving is vooral uitstel van belasting tot bij verkoop.",
+   "bronnen": [
+    {
+     "titel": "Nota n.a.v. het verslag, 27 nov",
+     "url": "https://www.eerstekamer.nl/brief_in/20261127/nota_naar_aanleiding_van_het_2/f=/vn33iatzfnng.pdf"
+    },
+    {
+     "titel": "Accountancy Vanmorgen: Eerste Kamer heeft nog waslijst aan vragen over novelle box 3",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    }
+   ]
+  },
+  {
+   "claim": "Het CPB heeft de uitbreiding naar financiële instrumenten nog niet gecertificeerd.",
+   "media": [
+    "Accountancy Vanmorgen"
+   ],
+   "in_kop_of_lead": false,
+   "oordeel": "klopt",
+   "toelichting": "Op 3 december was de detailonderbouwing nog niet volledig ontvangen, wat niet getoetst betekent en niet afgekeurd. Een motie om op certificering te wachten is op 15 december verworpen.",
+   "bronnen": [
+    {
+     "titel": "CPB: certificering Belastingplan 2027",
+     "url": "https://www.cpb.nl/publicatie/certificering-maatregelen-uit-notas-van-wijziging-bij-het-belastingplan-2027"
+    },
+    {
+     "titel": "Accountancy Vanmorgen: Eerste Kamer heeft nog waslijst aan vragen over novelle box 3",
+     "url": "https://www.accountancyvanmorgen.nl/2026/12/14/eerste-kamer-heeft-nog-waslijst-aan-vragen-over-novelle-box-3"
+    },
+    {
+     "titel": "Eerste Kamer: Senaat kiest voor vermogenswinstbelasting",
+     "url": "https://www.eerstekamer.nl/nieuws/20261215/senaat_kiest_voor"
+    }
+   ]
+  },
+  {
+   "claim": "Raad van State raadt de route af en de Belastingdienst noemt 2028 onuitvoerbaar.",
+   "media": [
+    "NieuwRechts.nl"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Het advies is gedocumenteerd, maar ging over een start in 2028. Het kabinet verschoof die naar 2029, en de programmadirecteur van de Belastingdienst noemde 2029 op 24 november realistisch mits banken gegevens leveren. 'De Belastingdienst waarschuwt' zonder die update is misleidend.",
+   "bronnen": [
+    {
+     "titel": "Raad van State: advies novelle box 3",
+     "url": "https://www.raadvanstate.nl/adviezen/@161212/w06-26-00330-iii/"
+    },
+    {
+     "titel": "Eerste Kamer: deskundigenbijeenkomst 24 november",
+     "url": "https://www.eerstekamer.nl/nieuws/20261125/deskundigenbijeenkomst_over"
+    },
+    {
+     "titel": "NieuwRechts.nl: Box 3: Eerste Kamer moet binnen een paar weken beslissen",
+     "url": "https://nieuwrechts.nl/114845-box-3-eerste-kamer-moet-binnen-een-paar-weken-beslissen-terwijl-raad-van-state-en-belastingdienst-waarschuwen"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Kabinet (Eerenberg, Heinen)",
+   "belang": "Stemming voor 31 december, dekking in 2027",
+   "argument": "De Kamers willen geen belasting op papieren winst; winstbelasting volgt de verkoop en uitstel vergt een nieuwe novelle.",
+   "onderbouwing": "Het kabinet noemt het saldo-effect binnen de kabinetsperiode nihil; de tijdsdruk is deels eigen planning (novelle 3 november ingediend)."
+  },
+  {
+   "wie": "NOB en NVB (banken en adviseurs)",
+   "belang": "Tijd en één systeem voor banken",
+   "argument": "Wel het doel, niet de uitvoering: verschillende behandeling van bezittingen is risicovol en systemen die in 2029 worden gebouwd moeten in 2030 weer om.",
+   "onderbouwing": "Deskundigenbijeenkomst 24 november; banken hebben circa anderhalf jaar nodig."
+  },
+  {
+   "wie": "Oppositie (SP, PRO, Volt, ChristenUnie, PVV, FVD)",
+   "belang": "Politiek en electoraal; links vreest dat spaarders en werkenden het gat betalen",
+   "argument": "De novelle is een 'ongedekte cheque van 17,5 miljard' en past niet als instrument voor een stelselwijziging.",
+   "onderbouwing": "Kamerverslagen; PVV en ChristenUnie zijn wel voor winstbelasting maar niet zo."
+  },
+  {
+   "wie": "De Dagelijkse Standaard",
+   "belang": "Opinie, kritiek op D66/VVD",
+   "argument": "Afrekenen bij overlijden en scheiding is graaien.",
+   "onderbouwing": "De kern is juist (afrekenmoment bij overlijden, huwelijk, scheiding en emigratie, circa 8.000 huishoudens per jaar), de berekening van 456 euro per huishouden is een eigen deling."
+  }
+ ],
+ "open_vragen": [
+  "Wat is het exacte stemmental bij de novelle (41-33 onbevestigd)?",
+  "Hoe verdeelt het voordeel van de winstbelasting zich per vermogensgroep?",
+  "Wat is het CPB-oordeel over de uitbreiding en de herkomst van de 30 miljard?",
+  "Hoe wordt het Kerstarrest-risico (gelijke behandeling) juridisch getoetst?"
+ ],
+ "getoetste_media": [
+  "Accountancy Vanmorgen",
+  "Newsbit",
+  "Investing Nomads",
+  "BNR"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "Accountancy Vanmorgen",
+   "waarom": "Meldt de onzekerheid ('of die het haalt, is nog de vraag') en de CPB-stand correct, in plaats van een uitkomst voor te sorteren."
+  },
+  {
+   "medium": "BNR",
+   "waarom": "Kop volgt het debat zonder de uitslag voor te zijn."
+  }
+ ]
+}

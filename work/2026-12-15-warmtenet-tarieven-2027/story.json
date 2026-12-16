@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-15-warmtenet-tarieven-2027",
+ "titel": "Warmtenet fors duurder in 2027: bedrijven voeren maximale ACM-tarieven in, Vattenfall +22%",
+ "regio": "NL",
+ "rubriek": "energie",
+ "gangbare_framing": "Media melden dat huishoudens op een warmtenet volgend jaar fors meer betalen omdat bedrijven de wettelijk maximale prijs invoeren; doorsnee stijging enkele honderden euro's, bij Vattenfall 22 procent. De verklaring: gestegen gas- en elektriciteitsprijzen. De stijging wordt als 'zoals verwacht' gebracht.",
+ "kernclaims": [
+  "ACM-maximum 2027: €2.386 per jaar bij 25 GJ, ca. €534 (28,84%) meer (ACM, gelezen)",
+  "Variabel maximum €59,31/GJ, +44,77%; vast maximum +9,13% (ACM)",
+  "Vattenfall-klanten met gemiddeld verbruik +22% (NU.nl, alleen lead)",
+  "Oorzaak volgens bedrijven: hogere gas- en elektriciteitsprijzen (NU.nl, alleen lead)"
+ ],
+ "bronnen": [
+  {
+   "medium": "NOS",
+   "titel": "Warmtenet fors duurder, aantal bedrijven voert maximaal toegestane prijs in",
+   "url": "https://nos.nl/l/2644048",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "NU.nl",
+   "titel": "Enorme stijging van tarieven warmtenet bij Vattenfall en Ennatuurlijk",
+   "url": "https://www.nu.nl/economie/6419955/enorme-stijging-van-tarieven-warmtenet-bij-vattenfall-en-ennatuurlijk.html",
+   "datum": "2026-12-15"
+  },
+  {
+   "medium": "ACM",
+   "titel": "ACM stelt maximumtarieven warmte 2027 vast",
+   "url": "https://www.acm.nl/nl/node/29922",
+   "datum": "2026-12-04"
+  }
+ ],
+ "ontbrekend_perspectief": "Verschil tussen maximumtarief en werkelijk tarief per bedrijf; standpunt van consumentenorganisaties en bewoners; kosten- en rendementsbasis van warmtebedrijven (belang van aanbieders); vergelijking met gas. NOS- en NU-artikel niet volledig gelezen."
+}

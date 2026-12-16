@@ -1,0 +1,198 @@
+{
+ "id": "2026-12-15-pretti-agent-aangeklaagd-moord",
+ "oordeel": "Op onderdelen onjuist",
+ "oordeel_uitleg": "NU.nl en AD noemen de agent in de kop een ICE-agent terwijl het een Border Patrol-agent (CBP) is, en de Telegraaf-kop noemt hem 'spoorloos sinds de schietpartij' zonder onderbouwing.",
+ "claims": [
+  {
+   "claim": "De agent die Alex Pretti doodschoot is aangeklaagd voor moord (second-degree murder).",
+   "media": [
+    "NOS",
+    "NU.nl",
+    "Telegraaf",
+    "AD",
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt grotendeels",
+   "toelichting": "Het persbericht noemt twee punten (opzettelijke moord zonder voorbedachte raad en felony murder), maximaal 40 jaar per punt. Het Nederlandse 'moord' impliceert voorbedachte raad die hier niet vereist is, en een aanklacht is geen veroordeling.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney, persbericht",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "ynet (persbureaus)",
+     "url": "https://www.ynetnews.com/article/hyu9lukwmx"
+    }
+   ]
+  },
+  {
+   "claim": "De aangeklaagde is een ICE-agent.",
+   "media": [
+    "NU.nl",
+    "AD"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "onjuist",
+   "toelichting": "Ochoa is Border Patrol-agent; die valt onder CBP, niet onder ICE (beide onder DHS). De AD-lead zegt zelf 'grenspolitie', dus kop en lead spreken elkaar tegen.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney, persbericht",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+    }
+   ]
+  },
+  {
+   "claim": "Het gaat om een grenspolitie-agent (Border Patrol), Jesus Ochoa, 44.",
+   "media": [
+    "Telegraaf",
+    "AD",
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Het persbericht van de aanklager bevestigt Border Patrol en leeftijd 44.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney, persbericht",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    }
+   ]
+  },
+  {
+   "claim": "Ochoa zou acht keer hebben geschoten.",
+   "media": [
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "klopt",
+   "toelichting": "Als beschuldiging gedocumenteerd: tien schoten in circa vijf seconden, acht van Ochoa en twee van collega Gutierrez, die niet is aangeklaagd. Dat laatste ontbreekt in de lead.",
+   "bronnen": [
+    {
+     "titel": "Fox News",
+     "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+    },
+    {
+     "titel": "ynet (persbureaus)",
+     "url": "https://www.ynetnews.com/article/hyu9lukwmx"
+    }
+   ]
+  },
+  {
+   "claim": "Onduidelijk waar de agent is; landelijk arrestatiebevel. Telegraaf: 'spoorloos sinds de dodelijke schietpartij'.",
+   "media": [
+    "NOS",
+    "Telegraaf"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "overdreven",
+   "toelichting": "Het bevel en de onbekende verblijfplaats nu kloppen (NOS). 'Spoorloos sinds de schietpartij' is misleidend: Ochoa legde op 29 juni nog een verklaring af, en dat hij zich verbergt is nergens onderbouwd.",
+   "bronnen": [
+    {
+     "titel": "Hennepin County Attorney, persbericht",
+     "url": "https://www.hennepinattorney.org/news/news/2026/December/ochoa-charges"
+    },
+    {
+     "titel": "ynet (persbureaus)",
+     "url": "https://www.ynetnews.com/article/hyu9lukwmx"
+    },
+    {
+     "titel": "Sahan Journal",
+     "url": "https://sahanjournal.com/public-safety/border-patrol-agent-charged-murder-jesus-ochoa-alex-pretti/"
+    }
+   ]
+  },
+  {
+   "claim": "Pretti was een verpleegkundige die immigratieagenten observeerde.",
+   "media": [
+    "Al Jazeera"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Beroep en observeren kloppen, maar hij filmde ook, regelde verkeer en stapte tussen een agent en een omgeduwde vrouw; hij droeg een wapen met vergunning en was al ontwapend bij het eerste schot. Dat laatste is de kern van de zaak maar ontbreekt.",
+   "bronnen": [
+    {
+     "titel": "Wikipedia, Killing of Alex Pretti (secundair)",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+    },
+    {
+     "titel": "Fox News",
+     "url": "https://www.foxnews.com/us/border-patrol-agent-charged-murder-fatal-shooting-alex-pretti-during-minnesota-operation"
+    }
+   ]
+  },
+  {
+   "claim": "Pretti was een demonstrant en werd doodgeschoten tijdens een protest.",
+   "media": [
+    "NOS",
+    "Telegraaf"
+   ],
+   "in_kop_of_lead": true,
+   "oordeel": "mist context",
+   "toelichting": "Het was een immigratieactie op straat, geen georganiseerd protest; hij werd door DHS later onterecht als terrorist neergezet, wat video's tegenspreken.",
+   "bronnen": [
+    {
+     "titel": "Wikipedia, Killing of Alex Pretti (secundair)",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti"
+    },
+    {
+     "titel": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/15/border-patrol-agent-charged-with-murder-in-alex-pretti-killing-during-minnesota-ice-surge"
+    }
+   ]
+  }
+ ],
+ "andere_kant": [
+  {
+   "wie": "Ochoa en vakbond Border Patrol",
+   "belang": "Verdediging van agent en beroepsgroep",
+   "argument": "Hij hoorde 'He's got a gun!', zag een grijpbeweging en handelde op onvolledige informatie.",
+   "onderbouwing": "Law Officer, ynet; maar twee deskundigen van de aanklagers noemen het geweld voorlopig onredelijk en collega R.S. zag geen directe dreiging."
+  },
+  {
+   "wie": "DOJ en DHS",
+   "belang": "Federale overheid is werkgever en partij",
+   "argument": "Zaak hoort bij de federale rechter; aanklacht is politiek gemotiveerd.",
+   "onderbouwing": "Fox News, TMZ; staat mag wel aanklagen, agent kan zich beroepen op immuniteit."
+  },
+  {
+   "wie": "Ouders van Pretti",
+   "belang": "Rechtsvinding voor hun zoon",
+   "argument": "'Execution'; federale overheid houdt bewijs achter zodat de tweede schutter vrijuit gaat.",
+   "onderbouwing": "ynet, Sahan Journal."
+  },
+  {
+   "wie": "Townhall (alternatief)",
+   "belang": "Steun voor agenten",
+   "argument": "Sceptisch over de aanklacht, maar noemt Noems 'domestic terrorist'-typering 'flat-out wrong'.",
+   "onderbouwing": "Townhall; weegt zwaarder omdat het tegen de eigen kant ingaat."
+  }
+ ],
+ "open_vragen": [
+  "Waar is Ochoa en heeft hij een advocaat?",
+  "Wist hij dat het pistool al weg was?",
+  "Vraagt hij verplaatsing naar de federale rechter?",
+  "Wordt Gutierrez vervolgd en werkt Texas mee aan uitlevering?"
+ ],
+ "getoetste_media": [
+  "NOS",
+  "NU.nl",
+  "De Telegraaf",
+  "AD",
+  "Al Jazeera"
+ ],
+ "goed_gebracht": [
+  {
+   "medium": "NOS",
+   "waarom": "Noemt geen dienst bij naam, dus geen ICE/CBP-fout, en meldt arrestatiebevel en onbekende verblijfplaats zonder 'spoorloos'-suggestie."
+  },
+  {
+   "medium": "Al Jazeera",
+   "waarom": "Formuleert 'is accused of firing eight times' als beschuldiging, niet als feit."
+  }
+ ]
+}

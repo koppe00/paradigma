@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-17T23:39+00:00",
+ "opgehaald": "2026-12-18T05:26+00:00",
  "feeds": {
   "https://feeds.nos.nl/nosnieuwsalgemeen": {
    "medium": "NOS",
@@ -39,12 +39,12 @@
   "https://www.volkskrant.nl/voorpagina/rss.xml": {
    "medium": "de Volkskrant",
    "ok": true,
-   "items": 69
+   "items": 68
   },
   "https://www.trouw.nl/voorpagina/rss.xml": {
    "medium": "Trouw",
    "ok": true,
-   "items": 72
+   "items": 73
   },
   "https://www.telegraaf.nl/rss": {
    "medium": "De Telegraaf",
@@ -54,7 +54,7 @@
   "https://www.nrc.nl/rss/": {
    "medium": "NRC",
    "ok": true,
-   "items": 97
+   "items": 100
   },
   "https://www.bing.com/news/search?q=site%3Artl.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "RTL Nieuws",
@@ -78,8 +78,8 @@
   },
   "https://www.bing.com/news/search?q=site%3Aanp.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "ANP",
-   "ok": true,
-   "items": 12
+   "ok": false,
+   "fout": "not well-formed (invalid token): line 1, column 41"
   },
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
    "medium": "BBC",
@@ -104,7 +104,7 @@
   "https://www.bing.com/news/search?q=site%3Aapnews.com&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "AP",
    "ok": true,
-   "items": 12
+   "items": 10
   }
  }
 }

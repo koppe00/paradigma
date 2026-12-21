@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-20T23:35+00:00",
+ "opgehaald": "2026-12-21T05:43+00:00",
  "feeds": {
   "https://feeds.nos.nl/nosnieuwsalgemeen": {
    "medium": "NOS",
@@ -19,7 +19,7 @@
   "https://feeds.nos.nl/nosnieuwspolitiek": {
    "medium": "NOS",
    "ok": true,
-   "items": 4
+   "items": 3
   },
   "https://feeds.nos.nl/nosnieuwseconomie": {
    "medium": "NOS",
@@ -29,7 +29,7 @@
   "https://www.nu.nl/rss/Algemeen": {
    "medium": "NU.nl",
    "ok": true,
-   "items": 29
+   "items": 30
   },
   "https://www.ad.nl/home/rss.xml": {
    "medium": "AD",
@@ -39,12 +39,12 @@
   "https://www.volkskrant.nl/voorpagina/rss.xml": {
    "medium": "de Volkskrant",
    "ok": true,
-   "items": 52
+   "items": 51
   },
   "https://www.trouw.nl/voorpagina/rss.xml": {
    "medium": "Trouw",
    "ok": true,
-   "items": 61
+   "items": 60
   },
   "https://www.telegraaf.nl/rss": {
    "medium": "De Telegraaf",
@@ -54,12 +54,12 @@
   "https://www.nrc.nl/rss/": {
    "medium": "NRC",
    "ok": true,
-   "items": 73
+   "items": 74
   },
   "https://www.bing.com/news/search?q=site%3Artl.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "RTL Nieuws",
    "ok": true,
-   "items": 11
+   "items": 12
   },
   "https://www.bing.com/news/search?q=site%3Afd.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "FD",

@@ -1,10 +1,746 @@
 [
 {
 "medium": "NRC",
+"kop": "Briljant",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/briljant/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Aan Zet",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/aan-zet/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Koprol",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/koprol/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Cijferblok",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/cijferblok/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Woordzoeker",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/woordzoeker/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Cinco",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/cinco/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Precies vier",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/precies-vier/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Vorto",
+"lead": "",
+"link": "https://www.nrc.nl/puzzels/vorto/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Hoe kijken de Klimaatjongeren van 2016 naar het verslapte klimaatdebat? ‘We lijken wel immuun geworden’",
+"lead": "Zij hoorden bij de voorhoede. Toen jongeren zich in 2016 massaal lieten horen omdat ze ambitieuzer klimaatbeleid wilden, vormden zij het eerste bestuur van de Jonge Klimaatbeweging. Zes twintigers die daadkracht wilden zien en eisten dat ze mee mochten praten over de klimaatplannen. Er was optimisme…",
+"link": "https://www.nrc.nl/nieuws/2026/12/24/als-twintigers-eisten-ze-strenger-klimaatbeleid-nu-als-dertigers-blikken-ze-terug-mensen-liggen-nog-steeds-te-slapen-a4944047",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Sudoku",
+"lead": "Je krijgt een paar cijfers cadeau, maar het grid van 9x9 moet foutloos ingevuld worden.",
+"link": "https://www.nrc.nl/puzzels/sudoku/2026/12/24/",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Papiercontainer",
+"lead": "Naast de papiercontainer tegenover mijn huis staan altijd lege dozen. Soms is de bak vol, meestal is het lamlendigheid.",
+"link": "https://www.nrc.nl/nieuws/2026/12/24/papiercontainer-a4944553",
+"datum": "2026-12-24T01:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "VS en China verlengen handelsakkoord met zes maanden",
+"lead": "De Verenigde Staten en China hebben hun handelsakkoord met zes maanden verlengd, tot 10 juli 2027. Dat heeft de regering-Trump bekendgemaakt. Daarmee lijkt de handelsoorlog tussen China en de VS voorlopig bezworen. De landen hebben afgesproken de wederzijdse importheffingen laag te houden en exportb…",
+"link": "https://nos.nl/l/2645189",
+"datum": "2026-12-24T00:16+01:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Gaan Iran en VS escaleren? 'De huidige situatie is onhoudbaar'",
+"lead": "Wat gaat de volgende fase zijn van de oorlog in het Midden-Oosten? De nieuwe Israëlische premier Gadi Eisenkot bracht gisteren een bezoek aan de Amerikaanse president Donald Trump. Trump gaf daarbij aan dat de VS en Israël \"geen plannen\" hebben om Iran weer aan te vallen, omdat Iran zowel economisch…",
+"link": "https://nos.nl/l/2645188",
+"datum": "2026-12-24T00:16+01:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Advocaten van oud-voetballer Quincy Promes gaan in cassatie na uitspraak hof",
+"lead": "De advocaten van oud-voetballer Quincy Promes gaan in cassatie bij de Hoge Raad tegen de uitspraak van het gerechtshof. Dat hebben de advocaten Geert-Jan en Carry Knoops bij het tv-programma Pauw & De Wit laten weten. Volgens de advocaten ging het hof \"op eigen gevoel af\" nadat de oud-voetballer ver…",
+"link": "https://nos.nl/l/2645187",
+"datum": "2026-12-24T00:13+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+"lead": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+"link": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+"datum": "2026-12-24T00:01+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+"lead": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+"link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+"datum": "2026-12-24T00:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "BBC",
+"kop": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+"lead": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+"link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+"datum": "2026-12-23T23:54+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Tim de Wit sluit laatste aflevering van het jaar af met woorden voor Jeroen Pauw",
+"lead": "In Pauw & De Wit stond presentator Tim de Wit woensdagavond stil bij het fietsongeluk waarbij Jeroen Pauw ernstig gewond raakte. De Wit sloot de laatste uitzending van het jaar af door te zeggen dat de hele ploeg aan hem denkt.",
+"link": "https://www.nu.nl/media/6420863/tim-de-wit-sluit-laatste-aflevering-van-het-jaar-af-met-woorden-voor-jeroen-pauw.html",
+"datum": "2026-12-23T23:45+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Myanmar to pause offensives over Christmas as air strikes continue",
+"lead": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+"link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+"datum": "2026-12-23T23:37+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+"lead": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+"link": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss",
+"datum": "2026-12-23T23:36+00:00",
+"bron": "rss"
+},
+{
+"medium": "BBC",
+"kop": "Severe weather sweeps across US on busiest travel day before Christmas",
+"lead": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+"link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+"datum": "2026-12-23T23:35+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Daghoroscoop 24 december: Kerstmis wordt wat je er zelf van maakt, Leeuw!",
+"lead": "Wil jij weten wat er vandaag voor jou in de sterren geschreven staat? Lees hier de daghoroscoop voor jouw sterrenbeeld.",
+"link": "https://www.telegraaf.nl/vrouw/psyche/daghoroscoop-24-december-kerstmis-wordt-wat-je-er-zelf-van-maakt-leeuw/166472747.html",
+"datum": "2026-12-23T23:30+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+"lead": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+"datum": "2026-12-23T23:23+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Advocaten Quincy Promes gaan in cassatie na uitspraak hof",
+"lead": "Advocaten Geert-Jan en Carry Knoops willen dat de Hoge Raad naar de strafzaak van Quincy Promes gaat kijken. Het tweetal liet woensdagavond bij Pauw & De Wit weten dat ze in cassatie gaan na de uitspraak van het gerechtshof.",
+"link": "https://www.nu.nl/misdaad/6420861/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof.html",
+"datum": "2026-12-23T23:20+01:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Geen Nieuwsuur tijdens de feestdagen",
+"lead": "De redactie van Nieuwsuur wenst iedereen fijne feestdagen. Tijdens de kerstdagen zijn er geen uitzendingen. Zondag 27 december zijn we er weer: 22.00 uur op NPO2. Bekijk ondertussen onze verhalen op YouTube , zoals de nieuwste video over het kerstbestand in tussen Rusland en Oekraïne:",
+"link": "https://nos.nl/l/2645182",
+"datum": "2026-12-23T23:13+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+"lead": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+"datum": "2026-12-23T23:08+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "AD Voetbalpodcast | ‘De ondergrond bij Feyenoord is wel heel giftig momenteel’",
+"lead": "Het voetbaljaar 2026 zit er bijna op. Tijd voor de AD Voetbalpodcast om in twee delen terug te blikken op wat we dit hele jaar gezien hebben. Van de titel voor PSV tot de verrassing NEC en van ontslagen trainers tot zij die ons ontvallen zijn. In deel 2 praten Etienne Verhoeff, Maarten Wijffels, Sjo…",
+"link": "https://www.ad.nl/voetbal/ad-voetbalpodcast-de-ondergrond-bij-feyenoord-is-wel-heel-giftig-momenteel~a42af5cd9/",
+"datum": "2026-12-23T23:03+00:00",
+"bron": "rss"
+},
+{
+"medium": "BBC",
+"kop": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+"lead": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+"link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+"datum": "2026-12-23T23:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "BBC",
+"kop": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+"lead": "Japan has its version of Christmas - with lights, cake and, often, a date",
+"link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+"datum": "2026-12-23T23:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "WK darten | Michael van Gerwen als laatste Nederlander door naar derde ronde, nu kerstbreak",
+"lead": "Bij het WK darten is de tweede ronde afgewerkt. Woensdag kwamen twee Nederlanders in actie. Wessel Nijman redde het niet. Michael van Gerwen gaat wel door. Volg alle ontwikkelingen en partijen hier op de voet via ons liveblog.",
+"link": "https://www.telegraaf.nl/sport/darts/wk-darten-michael-van-gerwen-als-laatste-nederlander-door-naar-derde-ronde-nu-kerstbreak/166454487.html",
+"datum": "2026-12-23T22:54+00:00",
+"bron": "rss"
+},
+{
+"medium": "BBC",
+"kop": "The doctor taking on India's healthcare giants to save children",
+"lead": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+"link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+"datum": "2026-12-23T22:54+00:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Tiener spot zeldzame vogel, nu staan er de hele dag vogelaars voor het raam",
+"lead": "In het normaal gesproken rustige buitengebied van Breukelen staan sinds een paar dagen rijen met geparkeerde auto's in de berm en tientallen mensen met grote cameralenzen. Ze komen allemaal voor de maskergors, een vogel die zelden in Nederland wordt gezien. De eigenaar van de boerderij heeft een afz…",
+"link": "https://nos.nl/l/2645181",
+"datum": "2026-12-23T22:50+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Zes Nederlanders na kerst terug in Ally Pally, bekijk hier de wedstrijden van de derde ronde",
+"lead": "Nog zeven van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de wereldkampioen van 2027 mag noemen. Pakt Luke Littler opnieuw de hoofdprijs, of krijgen we een Nederlandse winnaar? Lees hier alles over het programma en het prij…",
+"link": "https://www.ad.nl/darts/zes-nederlanders-na-kerst-terug-in-ally-pally-bekijk-hier-de-wedstrijden-van-de-derde-ronde~a67d3fee/",
+"datum": "2026-12-23T22:49+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Michael van Gerwen nadert bij vlagen zijn topvorm en bereikt derde ronde WK, Wessel Nijman kansloos",
+"lead": "Geel en ontstoken oog of niet: Michael van Gerwen heeft zich geplaatst voor de derde ronde van het WK darts. De ijzersterk spelende Ierse nummer 54 van de wereld Keane Barry werd met 3-1 verslagen. Alle reden voor optimisme bij Mighty Mike, want in zijn deel van het speelschema vallen sterke namen, …",
+"link": "https://www.ad.nl/darts/michael-van-gerwen-nadert-bij-vlagen-zijn-topvorm-en-bereikt-derde-ronde-wk-wessel-nijman-kansloos~a534e770a/",
+"datum": "2026-12-23T22:48+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Van Gerwen overleeft test tegen Barry en staat in derde ronde op WK darts",
+"lead": "Michael van Gerwen heeft woensdag de derde ronde van het WK darts bereikt. De drievoudig wereldkampioen had het niet gemakkelijk tegen de Ier Keane Barry, maar zegevierde wel: 3-1.",
+"link": "https://www.nu.nl/darts/6420858/van-gerwen-overleeft-test-tegen-barry-en-staat-in-derde-ronde-op-wk-darts.html",
+"datum": "2026-12-23T22:38+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Chile shuts down major copper mine amid environmental contamination crisis",
+"lead": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+"link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+"datum": "2026-12-23T22:32+00:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars",
+"lead": "Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen. Het UMC Groningen meldt een akkoord met verzekeraar Menzis en het Amsterdam UMC met Zilveren Kruis. De twee academische ziekenhuizen waarschuwden onlangs dat…",
+"link": "https://nos.nl/l/2645179",
+"datum": "2026-12-23T22:29+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Advocaten Quincy Promes gaan in cassatie na uitspraak hof",
+"lead": "Advocaten Geert-Jan en Carry Knoops willen dat de Hoge Raad naar de strafzaak van Quincy Promes gaat kijken. Het tweetal liet woensdagavond bij Pauw & De Wit weten dat ze in cassatie gaan na de uitspraak van het gerechtshof. Volgens de advocaten ging het hof ‘op eigen gevoel af’ nadat Promes verklar…",
+"link": "https://www.ad.nl/binnenland/advocaten-quincy-promes-gaan-in-cassatie-na-uitspraak-hof~a6458bff/",
+"datum": "2026-12-23T22:17+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Walter uit B&B Vol liefde gaat trouwen met vriendin Anna: ’Het lijkt haast te mooi om waar te zijn’",
+"lead": "Walter Spangenberg, bekend van zijn deelname aan het derde seizoen van B&B vol liefde, gaat trouwen. Hij is verloofd met zijn 28 jaar jongere vriendin Anna, zo meldt hij op Instagram.",
+"link": "https://www.telegraaf.nl/entertainment/sterren/walter-uit-bb-vol-liefde-gaat-trouwen-met-vriendin-anna-het-lijkt-haast-te-mooi-om-waar-te-zijn/166713317.html",
+"datum": "2026-12-23T22:12+00:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Are we ready for a world without work?",
+"lead": "If the optimists are right about AI, brace yourselves.",
+"link": "https://www.nrc.nl/nieuws/2026/12/23/are-we-ready-for-a-world-without-work-a4944137",
+"datum": "2026-12-23T22:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+"lead": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+"datum": "2026-12-23T21:54+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "VN krijgt met Catherine Pollard voor het eerst vrouwelijke secretaris-generaal",
+"lead": "De Guyanese diplomaat Catherine Pollard is gekozen als interim-secretaris-generaal van de Verenigde Naties. Het samenwerkingsverband van landen heeft eigenlijk een nieuwe secretaris-generaal nodig, maar de VN-Veiligheidsraad is het niet eens over wie dat moet worden.",
+"link": "https://www.nu.nl/buitenland/6420855/vn-krijgt-met-catherine-pollard-voor-het-eerst-vrouwelijke-secretaris-generaal.html",
+"datum": "2026-12-23T21:50+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Michael van Gerwen verder op WK darten, maar moest toch even zweten tegen Keane Barry",
+"lead": "Michael van Gerwen is doorgedrongen tot de laatste 32 van het wereldkampioenschap darts. De drievoudig wereldkampioen won in de tweede ronde na een sterk begin met de nodige moeite van de Ier Keane Barry, de nummer 54 van de wereld: 3-1.",
+"link": "https://www.telegraaf.nl/sport/darts/michael-van-gerwen-verder-op-wk-darten-maar-moest-toch-even-zweten-tegen-keane-barry/166711784.html",
+"datum": "2026-12-23T21:48+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "South Korean students protest ousting of Supreme Court chief justice",
+"lead": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+"datum": "2026-12-23T21:43+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "International force to deploy to Gaza by February: Board of Peace official",
+"lead": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+"link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+"datum": "2026-12-23T21:43+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Moeder Ghaith (6) 'erg blij' met uitspraak dat kabinet moet helpen bij reis uit Gaza",
+"lead": "De moeder van de zesjarige Ghaith uit Gaza heeft aan de NOS laten weten dat ze \"erg blij\" is met de uitspraak van het hof, dat het kabinet woensdag verplichtte om Ghaith te helpen naar Nederland te komen voor medische hulp.",
+"link": "https://www.nu.nl/politiek/6420853/moeder-ghaith-6-erg-blij-met-uitspraak-dat-kabinet-moet-helpen-bij-reis-uit-gaza.html",
+"datum": "2026-12-23T21:36+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Grote brand bij bedrijfspand in Huissen, NL-Alert verzonden",
+"lead": "Bij een bedrijfspand aan de Fresialaan in Huissen is woensdagavond brand uitgebroken, meldt de veiligheidsregio. De brandweer spreekt van een uitslaande brand en roept omwonenden op om ramen en deuren te sluiten wegens de rook die bij de brand vrijkomt. Hiervoor is ook een NL-Alert uitgestuurd.",
+"link": "https://www.telegraaf.nl/binnenland/grote-brand-bij-bedrijfspand-in-huissen-nl-alert-verzonden/166713046.html",
+"datum": "2026-12-23T21:34+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Borrowing to eat: How Yemeni families are surviving on credit",
+"lead": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+"link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+"datum": "2026-12-23T21:34+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Beirut port blast: Are victims’ families closer to justice?",
+"lead": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
+"link": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+"datum": "2026-12-23T21:33+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Is Trump planning to invade Cuba? What we know",
+"lead": "US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.",
+"link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+"datum": "2026-12-23T21:33+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Record El Nino unleashes deadly South American floods ahead of holidays",
+"lead": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
+"link": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+"datum": "2026-12-23T21:32+00:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Twee mannen en een vrouw veroordeeld voor delen van IS-filmpjes op TikTok",
+"lead": "Twee mannen en een vrouw uit Syrië zijn deze week in de rechtbank in Den Haag veroordeeld voor het delen van IS-filmpjes op TikTok. Het drietal werd begin dit jaar samen met nog eens twaalf anderen gearresteerd vanwege de verspreiding van propaganda van terreurgroep IS op sociale media. Door het del…",
+"link": "https://nos.nl/l/2645175",
+"datum": "2026-12-23T21:31+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "LIVE | Kerstbestand tussen Oekraïne en Rusland ingegaan: staakt-het-vuren duurt 48 uur",
+"lead": "De Oekraïense bevolking leeft al ruim vier jaar in onzekerheid door de Russische terreur. Vredesgesprekken leverden tot nu toe weinig op, de gevechten gaan door. Volg de laatste ontwikkelingen rond de oorlog in Oekraïne in ons liveblog.",
+"link": "https://www.telegraaf.nl/buitenland/live-kerstbestand-tussen-oekrane-en-rusland-ingegaan-staakt-het-vuren-duurt-48-uur/166662260.html",
+"datum": "2026-12-23T21:25+00:00",
+"bron": "rss"
+},
+{
+"medium": "de Volkskrant",
+"kop": "Staakt-het-vuren van kracht, Zelensky wil bestand ook na 8 januari verlengen",
+"lead": "",
+"link": "https://www.volkskrant.nl/buitenland/staakt-het-vuren-van-kracht-zelensky-wil-bestand-ook-na-8-januari-verlengen~bbecbf32/",
+"datum": "2026-12-23T21:21+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Test Opel Astra: rijdt sportief, krap achterin",
+"lead": "De Opel Astra is er tegenwoordig als hybride met én zonder stekker, of volledig elektrisch. De plug-inhybride heeft een 1,6 liter grote viercilinder benzinemotor en biedt veel vermogen.",
+"link": "https://www.ad.nl/auto/test-opel-astra-rijdt-sportief-krap-achterin~af4c1324/",
+"datum": "2026-12-23T21:15+00:00",
+"bron": "rss"
+},
+{
+"medium": "de Volkskrant",
+"kop": "Vlak voor nieuwe Democratische onderzoeken trekt investeringsfonds van Emiratisch politiek kopstuk plots handen af van Trumps cryptobedrijf",
+"lead": "",
+"link": "https://www.volkskrant.nl/buitenland/vlak-voor-nieuwe-democratische-onderzoeken-trekt-investeringsfonds-van-emiratisch-politiek-kopstuk-plots-handen-af-van-trumps-cryptobedrijf~b4ab22bbe/",
+"datum": "2026-12-23T21:07+00:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Politie met drones en honden op vuurwerkjacht langs Belgische grens, ruim 200 kilo onderschept",
+"lead": "De politie heeft vandaag langs de Belgische grens vuurwerkcontroles uitgevoerd. Met onder meer drones werd jacht gemaakt op Nederlanders die over de grens vuurwerk insloegen en dat vervolgens mee naar huis wilden nemen. Bij de controles, verspreid over dertien controleposten, nam de politie ruim 200…",
+"link": "https://nos.nl/l/2645171",
+"datum": "2026-12-23T21:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Uitdaging van de zorg: ‘Geef mensen het gevoel dat ze écht worden gezien als persoon met een eigen verhaal’",
+"lead": "",
+"link": "https://www.trouw.nl/binnenland/uitdaging-van-de-zorg-geef-mensen-het-gevoel-dat-ze-echt-worden-gezien-als-persoon-met-een-eigen-verhaal~bc07094b/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Eat the rich! Of laten we ons in slaap sussen door series over miljonairs?",
+"lead": "",
+"link": "https://www.trouw.nl/cultuur-media/eat-the-rich-of-laten-we-ons-in-slaap-sussen-door-series-over-miljonairs~b7e6675f/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Zijn vriend werd opgepakt voor sextortion, podcastmaker Lars van Eijden zocht uit wat hij al die tijd niet had gezien",
+"lead": "",
+"link": "https://www.trouw.nl/cultuur-media/zijn-vriend-werd-opgepakt-voor-sextortion-podcastmaker-lars-van-eijden-zocht-uit-wat-hij-al-die-tijd-niet-had-gezien~ba1ac4d0/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Waar blijft de AI die onze banen gaat overnemen?",
+"lead": "",
+"link": "https://www.trouw.nl/duurzaamheid-economie/waar-blijft-de-ai-die-onze-banen-gaat-overnemen~b8f0dae0/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Trainen tussen de opa’s en oma’s: de bizarre realiteit van zwemmer Sean Niewold",
+"lead": "",
+"link": "https://www.trouw.nl/sport/trainen-tussen-de-opa-s-en-oma-s-de-bizarre-realiteit-van-zwemmer-sean-niewold~b44f5a51/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Van Trumps belletje naar Infantino tot het goud van Femke Kok: de sportmomenten van 2026",
+"lead": "",
+"link": "https://www.trouw.nl/sport/van-trumps-belletje-naar-infantino-tot-het-goud-van-femke-kok-de-sportmomenten-van-2026~bc18524c/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Hoe de gediskwalificeerde skeletonner Vladyslav Heraskevytsj het geweten van de sportwereld werd",
+"lead": "",
+"link": "https://www.trouw.nl/sport/hoe-de-gediskwalificeerde-skeletonner-vladyslav-heraskevytsj-het-geweten-van-de-sportwereld-werd~b61c7c55/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Al die vastgelopen oorlogen zijn een waarschuwing voor agressors",
+"lead": "",
+"link": "https://www.trouw.nl/opinie/al-die-vastgelopen-oorlogen-zijn-een-waarschuwing-voor-agressors~b65d1a42/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Opinie: Graag iets meer protest tegen de absurd lange wachtlijsten in de ggz",
+"lead": "",
+"link": "https://www.trouw.nl/opinie/opinie-graag-iets-meer-protest-tegen-de-absurd-lange-wachtlijsten-in-de-ggz~b3408271/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Zo’n rijk land als het onze mag geen mensen buiten laten slapen",
+"lead": "",
+"link": "https://www.trouw.nl/opinie/zo-n-rijk-land-als-het-onze-mag-geen-mensen-buiten-laten-slapen~b51a9a9e/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Lezersreacties: Die os en ezel zijn niet zo onschuldig als je denkt",
+"lead": "",
+"link": "https://www.trouw.nl/opinie/lezersreacties-die-os-en-ezel-zijn-niet-zo-onschuldig-als-je-denkt~b0295b43/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "Kijk door de ogen van schoolhond Djara, en je ziet: de Nederlandse jeugd doet het zo slecht nog niet",
+"lead": "",
+"link": "https://www.trouw.nl/onderwijs/kijk-door-de-ogen-van-schoolhond-djara-en-je-ziet-de-nederlandse-jeugd-doet-het-zo-slecht-nog-niet~bed8a249/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "Trouw",
+"kop": "De kribbe van Jezus is verwant aan de crèche",
+"lead": "",
+"link": "https://www.trouw.nl/cultuur-media/de-kribbe-van-jezus-is-verwant-aan-de-creche~b3a96421/",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Wall Street wint, AEX nadert record",
+"lead": "Met bijna alle opgenomen bedrijven in de plus, boekte de AEX vandaag opnieuw een mooie vooruitgang. De Amsterdamse beursgraadmeter is nog maar ruim 1 procent verwijderd van het in oktober neergezette record. Ook op Wall Street was de stemming positief.",
+"link": "https://www.telegraaf.nl/financieel/wall-street-wint-aex-nadert-record/166626191.html",
+"datum": "2026-12-23T21:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "‘Eiffeltoren’ deze kerst helemaal in de spotlights gezet",
+"lead": "In het Franse Elancourt, dat ten westen van Parijs ligt, loopt deze winter een lichtjesroute langs allemaal miniaturen van Franse gebouwen en monumenten. Elancourt werd in 1991 opgericht, geïnspireerd door Madurodam.",
+"link": "https://www.telegraaf.nl/video/eiffeltoren-deze-kerst-helemaal-in-de-spotlights-gezet/166710350.html",
+"datum": "2026-12-23T20:59+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Nick Cannon is megabedrag kwijt aan opvoeding van twaalf kinderen bij zes vrouwen: ‘Houd ik geen twintig jaar vol’",
+"lead": "Twaalf kinderen bij zes verschillende vrouwen, daar hangt een stevig prijskaartje aan vast. Dat onthult de Amerikaanse presentator Nick Cannon (46) in de podcast Aspire with Emma Grede . Op een bepaald moment gaf de ex-man van Mariah Carey maandelijks zo’n 468.000 euro uit om zijn kroost te onderhou…",
+"link": "https://www.ad.nl/show/nick-cannon-is-megabedrag-kwijt-aan-opvoeding-van-twaalf-kinderen-bij-zes-vrouwen-houd-ik-geen-twintig-jaar-vol~a69746f8/",
+"datum": "2026-12-23T20:56+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "'Tv-vloek' houdt aan voor Wessel Nijman na verlies tegen Max Hopp op WK darts",
+"lead": "Wessel Nijman is woensdag verrassend uitgeschakeld in de tweede ronde van het WK darts in Londen. De nummer elf van de wereld verloor kansloos van de Duitser Max Hopp: 3-0.",
+"link": "https://www.nu.nl/darts/6420851/tv-vloek-houdt-aan-voor-wessel-nijman-na-verlies-tegen-max-hopp-op-wk-darts.html",
+"datum": "2026-12-23T20:55+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Zus vertelt hoe het met Christa Pike gaat na mislukte executie: ‘Ze is weer een bang klein meisje’",
+"lead": "De zus van Christa Pike heeft voor het eerst een interview gegeven. In een gesprek op de radio vertelde Alicia Wills eerder deze week hoe het met haar zus gaat na de mislukte executie in september. „Ze vraagt zich af waarom ze wordt gemarteld.’’",
+"link": "https://www.ad.nl/buitenland/zus-vertelt-hoe-het-met-christa-pike-gaat-na-mislukte-executie-ze-is-weer-een-bang-klein-meisje~aa4bf50b/",
+"datum": "2026-12-23T20:49+00:00",
+"bron": "rss"
+},
+{
+"medium": "NOS",
+"kop": "Frankrijk vervroegt presidentsverkiezingen, eerste ronde valt samen met Parijs-Roubaix",
+"lead": "De Franse presidentsverkiezingen volgend jaar zijn met een week vervroegd. Dat heeft het Élysée, het presidentiële paleis in Parijs, besloten . De eerste ronde is op zondag 11 april, de tweede volgt op zondag 25 april. Aanvankelijk stonden de twee verkiezingsrondes gepland op 17 april en 2 mei. Dat …",
+"link": "https://nos.nl/l/2645169",
+"datum": "2026-12-23T20:48+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Bolton Wanderers-speler Richard Taylor aangeklaagd voor verkrachting",
+"lead": "Richard Taylor, speler van Bolton Wanderers, is na onderzoek door de politie aangeklaagd voor verkrachting.",
+"link": "https://www.telegraaf.nl/sport/voetbal/bolton-wanderers-speler-richard-taylor-aangeklaagd-voor-verkrachting/166712258.html",
+"datum": "2026-12-23T20:46+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+"lead": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+"datum": "2026-12-23T20:45+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Kerstbestand tussen Oekraïne en Rusland van start na bloedige dag",
+"lead": "Het kerstbestand tussen Rusland en Oekraïne is woensdagavond ingegaan. Het idee van het bestand is dat beide landen tijdens de feestdagen geen geweld plegen. De dag voordat het bestand van kracht werd, verliep nog bijzonder bloedig.",
+"link": "https://www.nu.nl/spanningen-oekraine/6420814/kerstbestand-tussen-oekraine-en-rusland-van-start-na-bloedige-dag.html",
+"datum": "2026-12-23T20:43+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Bonnie St. Claire (77) wil voor haar dood nog één keer aan de alcohol: ’Pannenkoek met een flinke scheut likeur’",
+"lead": "Bonnie St. Claire hoopt op haar sterfbed nog één keer alcohol te mogen proeven. De 77-jarige zangeres wil dan aan de likeur, vertelde ze woensdag in het SBS6-programma Het waren 2 fantastische dagen.",
+"link": "https://www.telegraaf.nl/entertainment/sterren/bonnie-st.-claire-77-wil-voor-haar-dood-nog-een-keer-aan-de-alcohol-pannenkoek-met-een-flinke-scheut-likeur/166712473.html",
+"datum": "2026-12-23T20:42+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+"lead": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
+"link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+"datum": "2026-12-23T20:42+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "AfD maakt veroordeelde die over linkse betoger reed stafchef in Saksen-Anhalt",
+"lead": "AfD in Saksen-Anhalt heeft een omstreden figuur benoemd tot stafchef binnen het ministerie van Justitie in die Duitse deelstaat. Felix Cassel werd veroordeeld tot een voorwaardelijke celstraf nadat hij over een linkse demonstrant was gereden.",
+"link": "https://www.nu.nl/buitenland/6420850/afd-maakt-veroordeelde-die-over-linkse-betoger-reed-stafchef-in-saksen-anhalt.html",
+"datum": "2026-12-23T20:39+01:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Glazen Huis-dj's met tussenstand van 12 miljoen euro nog op koers voor record",
+"lead": "De NPO 3FM-dj's in het Glazen Huis in Arnhem hebben tot en met woensdagavond al iets meer dan 12 miljoen euro opgehaald. Serious Request ligt daarmee op koers om dicht bij het recordbedrag van vorig jaar te komen.",
+"link": "https://www.nu.nl/media/6420847/glazen-huis-djs-met-tussenstand-van-12-miljoen-euro-nog-op-koers-voor-record.html",
+"datum": "2026-12-23T20:31+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "VN benoemt voor het eerst interim-topvrouw na elf mislukte stemmingen voor nieuwe leider",
+"lead": "De Guyanese diplomaat Catherine Pollard is gekozen als interim-secretaris-generaal van de Verenigde Naties. Het samenwerkingsverband van landen heeft eigenlijk een nieuwe secretaris-generaal nodig, maar de VN-Veiligheidsraad is het niet eens over wie dat moet worden.",
+"link": "https://www.ad.nl/buitenland/vn-benoemt-voor-het-eerst-interim-topvrouw-na-elf-mislukte-stemmingen-voor-nieuwe-leider~a20d7251/",
+"datum": "2026-12-23T20:31+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Is Iran’s influence in the Middle East waning?",
+"lead": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+"link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+"datum": "2026-12-23T20:29+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Wisselt Parijs-Roubaix met Amstel Gold Race, nu stemronde Franse presidentsverkiezingen vervroegd is?",
+"lead": "Moet Parijs-Roubaix op zoek naar een nieuwe datum? De kasseienklassieker staat op dit moment gepland op zondag 11 april, maar de Franse presidentsverkiezingen strooien mogelijk roet in het eten.",
+"link": "https://www.telegraaf.nl/sport/wielrennen/wisselt-parijs-roubaix-met-amstel-gold-race-nu-stemronde-franse-presidentsverkiezingen-vervroegd-is/166711955.html",
+"datum": "2026-12-23T20:17+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Schokkende dashcambeelden: automobilist schept bestuurder op zebrapad",
+"lead": "Een automobilist heeft in de Poolse stad Żary een bestuurder op een elektrische step aangereden op een kruising. Op dashcambeelden is te zien hoe de auto met hoge snelheid op de man afrijdt en hem op een oversteekplaats raakt.",
+"link": "https://www.telegraaf.nl/video/schokkende-dashcambeelden-automobilist-schept-bestuurder-op-zebrapad/166685430.html",
+"datum": "2026-12-23T20:15+00:00",
+"bron": "rss"
+},
+{
+"medium": "de Volkskrant",
+"kop": "Live: Buschauffeurs in Haifa dreigen met staking na aanval Arabische collega",
+"lead": "",
+"link": "https://www.volkskrant.nl/buitenland/live-buschauffeurs-in-haifa-dreigen-met-staking-na-aanval-arabische-collega~bef8db53/",
+"datum": "2026-12-23T20:09+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
+"kop": "Veertien jaar cel en tbs voor man die ex doodde met keukenmessen in IJsselstein",
+"lead": "De rechtbank in Utrecht heeft de 32-jarige Issam A. uit Zeist woensdag veroordeeld tot veertien jaar cel en tbs met dwangverpleging voor het doden van zijn 25-jarige ex-partner. A. stak de vrouw in haar woning dood met twee keukenmessen.",
+"link": "https://www.nu.nl/misdaad/6420835/veertien-jaar-cel-en-tbs-voor-man-die-ex-doodde-met-keukenmessen-in-ijsselstein.html",
+"datum": "2026-12-23T20:02+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "‘Toyflation’ hits Christmas gift prices in US",
+"lead": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+"datum": "2026-12-23T20:01+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Vuurwerkliefhebbers gepakt bij grenscontrole: 'Ze kunnen de pleuris krijgen'",
+"lead": "Bij een grootschalige grenscontrole tussen Nederland en België heeft de politie ruim 200 kilo vuurwerk in beslag genomen. Hoewel De Telegraaf in een videoreportage eerder al aantoonde dat veel Nederlanders het vuurwerk allang zonder problemen de grens over konden krijgen, liep donderdag toch een aan…",
+"link": "https://www.telegraaf.nl/video/vuurwerkliefhebbers-gepakt-bij-grenscontrole-ze-kunnen-de-pleuris-krijgen/166711732.html",
+"datum": "2026-12-23T20:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "NRC",
 "kop": "Hek zonder dam",
 "lead": "Of Nederland een witte Kerst krijgt? Dat hangt een beetje van Bolle Jos af. Kan hij leveren nu er boven allerlei Nederlandse en Belgische havens ingenieuze drones de boel in de…",
 "link": "https://www.nrc.nl/nieuws/2026/12/23/hek-zonder-dam-a4944535",
 "datum": "2026-12-23T19:55+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Nederlander (64) overleden in Thailand nadat hij op motor met 140 kilometer per uur uit bocht vloog",
+"lead": "Een 64-jarige Nederlander is in de Thaise stad Pattaya om het leven gekomen nadat hij met zijn motor uit de bocht vloog en hard op het wegdek terechtkwam. Onze landgenoot Chris verloor de controle over het stuur rond half drie in de ochtend.",
+"link": "https://www.telegraaf.nl/binnenland/nederlander-64-overleden-in-thailand-nadat-hij-op-motor-met-140-kilometer-per-uur-uit-bocht-vloog/166711175.html",
+"datum": "2026-12-23T19:52+00:00",
 "bron": "rss"
 },
 {
@@ -13,6 +749,22 @@
 "lead": "Dit voorjaar werd RTL Tonight -presentator Beau van Erven Dorens „báf bij het grofvuil” gezet. Dat deed even pijn, maar na een week had hij „alweer honderd plannen”, zoals een handboek voor empty-nesters schrijven. „Ik ben, heel larmoyant, in het bed van Bram gaan liggen, de lakens nog warm.”",
 "link": "https://www.nrc.nl/nieuws/2026/12/23/beau-van-erven-dorens-ik-ben-voor-commerciele-tv-gemaakt-ik-ben-namelijk-ook-een-opportunist-a4942709",
 "datum": "2026-12-23T19:50+01:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+"lead": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+"link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+"datum": "2026-12-23T19:50+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Dozens dead in second landslide to hit Peru in a week",
+"lead": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+"datum": "2026-12-23T19:48+00:00",
 "bron": "rss"
 },
 {
@@ -32,6 +784,14 @@
 "bron": "rss"
 },
 {
+"medium": "AD",
+"kop": "Linda was meteen verkocht toen ze Tanja zag, maar ze zei wel direct dat ze nooit wil samenwonen",
+"lead": "Tanja (52) zou haar liefst vaker zien dan nu het geval is, maar gunt Linda (54) de rust die zij nodig heeft. Lees in de rubriek BV De Liefde in ons zaterdagmagazine Mezza waarom Linda haar vanaf het begin duidelijk maakte dat ze alleen wilde latten.",
+"link": "https://www.ad.nl/mezza/linda-was-meteen-verkocht-toen-ze-tanja-zag-maar-ze-zei-wel-direct-dat-ze-nooit-wil-samenwonen~a78a561b/",
+"datum": "2026-12-23T19:45+00:00",
+"bron": "rss"
+},
+{
 "medium": "NRC",
 "kop": "Thom van Campen: ‘Ja, kijk… ik ben níét de politieagent van de Tweede Kamer’",
 "lead": "Qua omgangsvormen moet het parlement een voorbeeld zijn voor de rest van Nederland, vindt Thom van Campen. In zijn eerste jaar als Kamervoorzitter is dat nog niet helemaal gelukt. „We hadden laatst een debat hier waarvan ik dacht: ik hoop niet dat dít is wat bij mensen beklijft.”",
@@ -40,11 +800,51 @@
 "bron": "rss"
 },
 {
+"medium": "De Telegraaf",
+"kop": "Nederlander vecht in Oekraïne: ‘Mensen aan de frontlinie dood zien liggen’",
+"lead": "Wat is er gebeurd met de Nederlandse Oekraïne-strijder Lucas Groen? Na eerdere berichten over zijn mogelijke overlijden is hij nog altijd vermist. Defensieverslaggever Silvan Schoonhoven vertelt in Nieuws van de dag over de onduidelijkheid rond zijn lot en de Nederlanders die aan Oekraïense zijde ve…",
+"link": "https://www.telegraaf.nl/video/nederlander-vecht-in-oekrane-mensen-aan-de-frontlinie-dood-zien-liggen/166709931.html",
+"datum": "2026-12-23T19:40+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "US confirms death of Mahmood Habibi after more than four years missing",
+"lead": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
+"link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+"datum": "2026-12-23T19:40+00:00",
+"bron": "rss"
+},
+{
 "medium": "NRC",
 "kop": "Chanan Hertzberger: ‘Ik kan heus zelfkritisch zijn, hoor’",
 "lead": "In zijn speech bij de Kristallnacht-herdenking uitte voorzitter Chanan Hertzberger van het Centraal Joods Overleg harde kritiek op deelnemers aan Rode Lijn-demonstraties en gebruikte hij het woord ‘genocideleugen’. Nu zegt hij: „Ik heb óók niet gezegd dat er géén genocide plaatsvindt in Gaza.”",
 "link": "https://www.nrc.nl/nieuws/2026/12/23/chanan-hertzberger-ik-kan-heus-zelfkritisch-zijn-hoor-a4943766",
 "datum": "2026-12-23T19:38+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Jake Paul en Cédric Doumbé gaan elkaar te lijf tijdens weging, maar stoppen op tijd: ‘Er staat een vrouw tussen’",
+"lead": "Het échte gevecht is pas donderdagavond, maar Jake Paul en Cédric Doumbé gingen elkaar al tijdens de weging te lijf. De Amerikaan en de Fransman stonden neus aan neus, terwijl ze wat aan het praten waren, totdat Paul ineens een duw uitdeelde. Veiligheidspersoneel kwam er snel tussen.",
+"link": "https://www.ad.nl/vechtsport/jake-paul-en-cedric-doumbe-gaan-elkaar-te-lijf-tijdens-weging-maar-stoppen-op-tijd-er-staat-een-vrouw-tussen~a7682327/",
+"datum": "2026-12-23T19:36+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+"lead": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+"link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+"datum": "2026-12-23T19:34+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+"lead": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+"link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+"datum": "2026-12-23T19:33+00:00",
 "bron": "rss"
 },
 {
@@ -57,6 +857,30 @@
 },
 {
 "medium": "NU.nl",
+"kop": "Video | Neergeschoten Russische drone komt recht op Oekraïense vrouw af",
+"lead": "",
+"link": "https://www.nu.nl/333516/video/neergeschoten-russische-drone-komt-recht-op-oekraiense-vrouw-af.html",
+"datum": "2026-12-23T19:32+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "ABN Amro is gezwicht voor Amerikaanse druk, maar dat zou elke bank doen",
+"lead": "Özcan Akyol schrijft drie keer per week over wat hem bezighoudt.",
+"link": "https://www.ad.nl/binnenland/abn-amro-is-gezwicht-voor-amerikaanse-druk-maar-dat-zou-elke-bank-doen~afd1208e5/",
+"datum": "2026-12-23T19:30+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Cesar Zuiderwijk (78) denkt door prostaatkanker vaker over de dood: ‘Ik hoop nog lang en gelukkig te leven’",
+"lead": "Hij nam dit jaar afscheid van het Golden Earring-tijdperk, maar is totaal ‘niet voorbij zijn houdbaarheidsdatum’. Cesar Zuiderwijk (78) drumt er komend voorjaar gewoon weer op los in de Ziggo Dome. In onze kerstserie ‘27 vragen over 2026’ neemt de bekendste drummer van Nederland stelling: ‘Webwinkel…",
+"link": "https://www.ad.nl/show/cesar-zuiderwijk-78-denkt-door-prostaatkanker-vaker-over-de-dood-ik-hoop-nog-lang-en-gelukkig-te-leven~ade5a5a0/",
+"datum": "2026-12-23T19:30+00:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
 "kop": "Politie vindt ruim 420 kilo illegaal vuurwerk in bedrijfspand Enschede",
 "lead": "De politie heeft maandag 427 kilo illegaal vuurwerk in beslag genomen op een bedrijfslocatie in Enschede, meldt ze woensdag. Het gaat om vuurwerk uit de zwaarste categorie professioneel vuurwerk. De politie spreekt van explosieven.",
 "link": "https://www.nu.nl/binnenland/6420825/politie-vindt-ruim-420-kilo-illegaal-vuurwerk-in-bedrijfspand-enschede.html",
@@ -65,10 +889,42 @@
 },
 {
 "medium": "NU.nl",
+"kop": "Live | WK darts | Van Gerwen slaat afspraak met oogarts over na zege op Barry",
+"lead": "Goedenavond en welkom in dit liveblog. Hier houden we je op de hoogte van de avondsessie van het WK darts. Veel plezier!",
+"link": "https://www.nu.nl/darts/6420842/wk-darts-van-gerwen-slaat-afspraak-met-oogarts-over-na-zege-op-barry.html",
+"datum": "2026-12-23T19:25+01:00",
+"bron": "rss"
+},
+{
+"medium": "NU.nl",
 "kop": "Zware winterstorm teistert miljoenen Amerikanen in aanloop naar Kerst",
 "lead": "Een zware winterstorm veroorzaakt problemen in de Verenigde Staten. Door hevige sneeuwval, wind, regen en tornado's is het verkeer op veel plekken ontregeld. Miljoenen Amerikanen hebben last van het extreme weer tijdens de drukste reisdagen van het jaar.",
 "link": "https://www.nu.nl/buitenland/6420844/zware-winterstorm-teistert-miljoenen-amerikanen-in-aanloop-naar-kerst.html",
 "datum": "2026-12-23T19:24+01:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Acht kinderen bij zes vrouwen: het turbulente liefdesleven van Clint Eastwood (96)",
+"lead": "Clint Eastwood is op 22 december op 96-jarige leeftijd overleden. Naast zijn succesvolle carrière als acteur en filmmaker had Eastwood ook op romantisch gebied een turbulent leven. De welbekende ’cowboy’ zette maar liefst acht ’erkende’ kinderen op de wereld bij zes verschillende vrouwen. De nalaten…",
+"link": "https://www.telegraaf.nl/entertainment/sterren/acht-kinderen-bij-zes-vrouwen-het-turbulente-liefdesleven-van-clint-eastwood-96/166681570.html",
+"datum": "2026-12-23T19:20+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "Six killed in South Africa by lightning strike during football match",
+"lead": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
+"link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+"datum": "2026-12-23T19:19+00:00",
+"bron": "rss"
+},
+{
+"medium": "Al Jazeera",
+"kop": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+"lead": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+"link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+"datum": "2026-12-23T19:10+00:00",
 "bron": "rss"
 },
 {
@@ -101,6 +957,54 @@
 "lead": "Soms volgen woorden de werkelijkheid, soms vormen ze de werkelijkheid. Arjen Fortuin kiest zeven spraakmakende citaten uit 2026 en probeert uit te vinden wat ze eigenlijk betekenen.",
 "link": "https://www.nrc.nl/nieuws/2026/12/23/kamp-westerbork-maakt-je-stil-en-zes-andere-uitspraken-die-het-jaar-bepaalden-a4943452",
 "datum": "2026-12-23T19:00+01:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Ze stond op punt wethouder te worden, maar verliet stadhuis via de achteruitgang: ‘Weet niet of ik hier iets van wil leren’",
+"lead": "Ze had haar baan opgezegd, haar kinderen verheugden zich op haar installatie en haar agenda als wethouder zat al vol. Een onverwachte wending in het Rotterdamse stadhuis zette het leven van Eva Heijblom op zijn kop. Voor één keer vertelt ze haar verhaal.",
+"link": "https://www.ad.nl/binnenland/ze-stond-op-punt-wethouder-te-worden-maar-verliet-stadhuis-via-de-achteruitgang-weet-niet-of-ik-hier-iets-van-wil-leren~af8887b8/",
+"datum": "2026-12-23T19:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "de Volkskrant",
+"kop": "Van Goghs Bloeiende kastanjebomen was voor de Joodse familie overlevingskunst",
+"lead": "",
+"link": "https://www.volkskrant.nl/columns-opinie/opinie-van-goghs-bloeiende-kastanjebomen-was-voor-de-joodse-familie-overlevingskunst~b4e8746f/",
+"datum": "2026-12-23T19:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "de Volkskrant",
+"kop": "Het jaar waarin de oppositie de kansen ontdekte van het politieke experiment",
+"lead": "",
+"link": "https://www.volkskrant.nl/columns-opinie/het-jaar-waarin-de-oppositie-de-kansen-ontdekte-van-het-politieke-experiment~be3fabe5/",
+"datum": "2026-12-23T19:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Prins Harry hint met adreswijziging op permanente terugkeer naar VK",
+"lead": "Prins Harry lijkt voor de lange termijn terug te zijn verhuisd naar het Verenigd Koninkrijk. Volgens The Telegraph heeft de hertog van Sussex zijn officiële woonadres veranderd naar het VK, in plaats van de Verenigde Staten.",
+"link": "https://www.telegraaf.nl/entertainment/royals/prins-harry-hint-met-adreswijziging-op-permanente-terugkeer-naar-vk/166710336.html",
+"datum": "2026-12-23T19:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "De Telegraaf",
+"kop": "Fixatie op Wierd Duk is soms beangstigend: roep hulp in",
+"lead": "Eerder dit jaar verzuchtte ik aan de talkshowtafel bij Jeroen Pauw – die ik ook vanaf deze plek een voorspoedig herstel wens na zijn fietsongeluk – dat er drie onderwerpen zijn waar ik wekelijks op word aangesproken of aan herinnerd: het oorlogsverleden van onze krant, de aankoop van Hyves en Wierd …",
+"link": "https://www.telegraaf.nl/opinie/fixatie-op-wierd-duk-is-soms-beangstigend-roep-hulp-in/166660381.html",
+"datum": "2026-12-23T19:00+00:00",
+"bron": "rss"
+},
+{
+"medium": "AD",
+"kop": "Glazen Huis-dj’s nog op koers voor recordbe­drag Serious Request: dit is de tussenstand",
+"lead": "Met nog 24 uur te gaan staat de tussenstand van 3FM Serious Request op 12.008.657 euro. Met deze tussentijdse score staat Arnhem net onder de stand op de zesde dag in Den Bosch, waar de teller toen op 12.288.653 euro stond.",
+"link": "https://www.ad.nl/show/glazen-huis-djs-nog-op-koers-voor-recordbedrag-serious-request-dit-is-de-tussenstand~a0759e36/",
+"datum": "2026-12-23T18:57+00:00",
 "bron": "rss"
 },
 {
@@ -256,6 +1160,14 @@
 "bron": "rss"
 },
 {
+"medium": "AD",
+"kop": "Kerstbestand tussen Oekraïne en Rusland ingegaan",
+"lead": "Het aangekondigde tijdelijke bestand tussen Rusland en Oekraïne is om 22.00 uur Nederlandse tijd ingegaan. Het staakt-het-vuren duurt 48 uur en zal worden herhaald rond oudjaar en begin januari, wanneer de Russisch-orthodoxe kerk kerst viert. Volg alle ontwikkelingen in de oorlog in Oekraïne in ons …",
+"link": "https://www.ad.nl/buitenland/kerstbestand-tussen-oekraine-en-rusland-ingegaan~adfb97be/",
+"datum": "2026-12-23T18:18+00:00",
+"bron": "rss"
+},
+{
 "medium": "De Telegraaf",
 "kop": "Cristiano Ronaldo nog acht goals verwijderd van magische mijlpaal",
 "lead": "Cristiano Ronaldo is nog maar acht goals verwijderd van zijn 1000e doelpunt in zijn carrière, de magische grens die hij wil slechten.",
@@ -282,7 +1194,7 @@
 {
 "medium": "NOS",
 "kop": "Gerechtshof: Nederland moet Gazaanse Ghaith naar Nederland helpen komen",
-"lead": "Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een hartoperatie. Dat bepaalde het hof vandaag in een spoedzitting. Vorige week kreeg een voorstel om de 6-jarige jongen in Nederland te laten komen voor zijn operatie…",
+"lead": "Het gerechtshof in Den Haag verplicht de Nederlandse staat om het Gazaanse jongetje Ghaith te helpen om naar Nederland te komen voor een hartoperatie. Dat bepaalde het hof vandaag in een spoedzitting. Het ministerie van Buitenlandse Zaken laat weten dat de eerste stappen daarvoor inmiddels zijn geze…",
 "link": "https://nos.nl/l/2645154",
 "datum": "2026-12-23T18:11+01:00",
 "bron": "rss"
@@ -306,7 +1218,7 @@
 {
 "medium": "NU.nl",
 "kop": "Kabinet moet Ghaith (6) uit Gaza helpen naar Nederland te komen voor operatie",
-"lead": "Het hof verplicht het kabinet om de zesjarige Ghaith uit Gaza te helpen naar Nederland te komen voor medische hulp. De jongen heeft een levensbedreigende hartafwijking en moet zo snel mogelijk geopereerd worden.",
+"lead": "Het hof verplicht het kabinet om de zesjarige Ghaith uit Gaza te helpen naar Nederland te komen voor medische hulp. De jongen heeft een levensbedreigende hartafwijking en moet zo snel mogelijk worden geopereerd.",
 "link": "https://www.nu.nl/politiek/6420837/kabinet-moet-ghaith-6-uit-gaza-helpen-naar-nederland-te-komen-voor-operatie.html",
 "datum": "2026-12-23T18:00+01:00",
 "bron": "rss"
@@ -321,7 +1233,7 @@
 },
 {
 "medium": "AD",
-"kop": "Trotse vader Jutta Leerdam: 'Ze heeft een risico genomen, maar dat maakte goud alleen maar mooier'",
+"kop": "Trotse vader Jutta Leerdam: ‘Ze heeft een risico genomen, maar dat maakte goud alleen maar mooier’",
 "lead": "Jutta Leerdam (27) zorgde voor hét sportmoment van 2026. Onder de grootst mogelijke druk won ze goud op de 1000 meter op de Winterspelen in Milaan. Die magische 9 februari herbeleefd door de ogen van vader Ruud.",
 "link": "https://www.ad.nl/schaatsen/trotse-vader-jutta-leerdam-ze-heeft-een-risico-genomen-maar-dat-maakte-goud-alleen-maar-mooier~acd1a27f/",
 "datum": "2026-12-23T18:00+00:00",
@@ -338,7 +1250,7 @@
 {
 "medium": "De Telegraaf",
 "kop": "Moord op Herman Rouwenhorst (55) door zijn vrouw op verjaardagsfeest gesmeed: ’Ruzie om alcohol en condoom’",
-"lead": "De moord op Herman Rouwenhorst, de 55-jarige Nederlander die ruim vijf jaar geleden werd afgeslacht in Kenia, is op een verjaardagsfeest gesmeed. Dat zegt een verdachte, die haar rol in het misdrijf heeft bekend. Onze landgenoot zou ruzie hebben gekregen met zijn Afrikaanse echtgenote om haar alcoho…",
+"lead": "De moord op Herman Rouwenhorst, de 55-jarige Nederlander die ruim vijf jaar geleden werd afgeslacht in Kenia, is op een verjaardagsfeest gesmeed. Dat zegt een verdachte die haar rol in het misdrijf heeft bekend. Onze landgenoot zou ruzie hebben gekregen met zijn Afrikaanse echtgenote over haar alcoh…",
 "link": "https://www.telegraaf.nl/binnenland/moord-op-herman-rouwenhorst-55-door-zijn-vrouw-op-verjaardagsfeest-gesmeed-ruzie-om-alcohol-en-condoom/166660542.html",
 "datum": "2026-12-23T17:57+00:00",
 "bron": "rss"
@@ -362,7 +1274,7 @@
 {
 "medium": "De Telegraaf",
 "kop": "Doodgeschoten Yassin (29) klom langzaam op de criminele ladder en voelde zich bedreigd: ’Zakken leeg, opschieten!’",
-"lead": "De 29-jarige Yassin die zondagavond, net als zijn vriendin Tutku (28), werd doodgeschoten in een galerijflat aan de Rotterdamse Ghijsenlaan, heeft de voorbije jaren meermaals voor de rechter gestaan. Voor een beroving, een inbraak en wapenbezit. De omgekomen twintiger met Marokkaanse wortels voelde …",
+"lead": "De 29-jarige Yassin, die zondagavond, net als zijn vriendin Tutku (28), werd doodgeschoten in een galerijflat aan de Rotterdamse Ghijsenlaan, heeft de voorbije jaren meermaals voor de rechter gestaan. Voor een beroving, een inbraak en wapenbezit. De omgekomen twintiger met Marokkaanse wortels voelde…",
 "link": "https://www.telegraaf.nl/misdaad/doodgeschoten-yassin-29-klom-langzaam-op-de-criminele-ladder-en-voelde-zich-bedreigd-zakken-leeg-opschieten/166675678.html",
 "datum": "2026-12-23T17:40+00:00",
 "bron": "rss"
@@ -560,6 +1472,14 @@
 "bron": "rss"
 },
 {
+"medium": "de Volkskrant",
+"kop": "Zo jaagt AI de huidige hackgolf aan: ‘Cybercriminelen kopen specifieke modellen die zijn gemaakt om te hacken – ze hoeven die niet eens te begrijpen’",
+"lead": "",
+"link": "https://www.volkskrant.nl/binnenland/zo-jaagt-ai-de-huidige-hackgolf-aan-cybercriminelen-kopen-specifieke-modellen-die-zijn-gemaakt-om-te-hacken-ze-hoeven-die-niet-eens-te-begrijpen~bf16d4f1/",
+"datum": "2026-12-23T16:59+00:00",
+"bron": "rss"
+},
+{
 "medium": "AD",
 "kop": "‘Als u de reconstructie over Oranje heeft gelezen, moet u eigenlijk dit filmpje zien’",
 "lead": "Reconstructies komen tot stand na gesprekken met zoveel mogelijk betrokkenen. AD-columnist en -journalist Sjoerd Mossou laat dagelijks zijn licht schijnen over de wereld van het (top)voetbal. Soms rechtstreeks vanuit de coulissen, soms door een heel persoonlijke bril. Lees hier de bijdrages van de a…",
@@ -578,7 +1498,7 @@
 {
 "medium": "De Telegraaf",
 "kop": "Hof verplicht Staat om Palestijnse Ghaith te helpen naar Nederland te komen voor hartoperatie",
-"lead": "Het hof verplicht de Staat om om het Palestijnse jongetje Ghaith te helpen naar Nederland te komen voor een hartoperatie.",
+"lead": "Het hof verplicht de Staat om het Palestijnse jongetje Ghaith te helpen naar Nederland te komen voor een hartoperatie.",
 "link": "https://www.telegraaf.nl/binnenland/hof-verplicht-staat-om-palestijnse-ghaith-te-helpen-naar-nederland-te-komen-voor-hartoperatie/166705569.html",
 "datum": "2026-12-23T16:56+00:00",
 "bron": "rss"
@@ -736,6 +1656,14 @@
 "bron": "rss"
 },
 {
+"medium": "AP",
+"kop": "Officer who shocked 70-year-old woman had Taser training but was not fully certified, records show",
+"lead": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2foklahoma-taser-police-b1387c7b606839c3a9c46e37e05a3961&c=11291787475280270618&mkt=en-us",
+"datum": "2026-12-23T16:18+00:00",
+"bron": "bing"
+},
+{
 "medium": "NRC",
 "kop": "Opeens stond een vier meter lange bronzen stier aan deze Rotterdamse kade, balancerend op zijn rechtervoorpoot en met de god van de handel op zijn rug",
 "lead": "In stilte en zonder vergunning zette een kunstenaar in Rotterdam een standbeeld van een stier neer, net als in 1989 bij de beurs van New York. Het stadhuis buigt zich over de vraag of het beeld mag blijven.",
@@ -750,6 +1678,14 @@
 "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
 "datum": "2026-12-23T16:12+00:00",
 "bron": "rss"
+},
+{
+"medium": "AP",
+"kop": "Rams WR Davante Adams ruled out for Seahawks showdown. He’ll miss his 9th straight game",
+"lead": "The Rams (8-6) opened Adams’ practice window Monday for his possible return from a two-month absence with a hamstring injury. Adams participated in the Rams’ walkthrough and practice on a limited ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fdavante-adams-la-rams-86a216fa8000b6e641e3844ea4662edf&c=14607050163823152386&mkt=en-us",
+"datum": "2026-12-23T16:09+00:00",
+"bron": "bing"
 },
 {
 "medium": "De Telegraaf",
@@ -776,12 +1712,44 @@
 "bron": "rss"
 },
 {
+"medium": "AP",
+"kop": "Deadly blast rips through a chemical plant in northern China, killing at least 1",
+"lead": "An explosion has torn through a chemical plant in northern China, killing at least one person and injuring others, according to Chinese state media.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fchina-explosion-chemical-plant-shanxi-dexin-yuncheng-d01b7036356b9b1ea9f406787e017bca&c=10357586365586700638&mkt=en-us",
+"datum": "2026-12-23T16:05+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "Verenigde Staten voeren militaire druk op Cuba op – geruchten over aanval",
+"lead": "De Amerikaanse krijgsmacht houdt oefeningen in het Caribisch gebied. Honderden mariniers en commando’s zouden naar de Amerikaanse basis Guantánamo Bay zijn gestuurd. Die acties voeden sluimerende geruchten over een aanval.",
+"link": "https://www.nrc.nl/nieuws/2026/12/23/verenigde-staten-voeren-militaire-druk-op-cuba-op-geruchten-over-aanval-a4944542",
+"datum": "2026-12-23T16:03+01:00",
+"bron": "rss"
+},
+{
+"medium": "AP",
+"kop": "Court closes case against Mexican vampire author accused of inciting real-life murder",
+"lead": "Prosecutors in Mexico’s Jalisco state have asked a court to dismiss the case against a Mexican author accused of inciting the murder of a young woman with a vampire novel following criticism that the ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fmexico-vampire-author-detention-rodriguez-mendez-1340cff506d73a8eb70427f23fbdd4b3&c=12156243773523003161&mkt=en-us",
+"datum": "2026-12-23T16:03+00:00",
+"bron": "bing"
+},
+{
 "medium": "BBC",
 "kop": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
 "lead": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
 "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
 "datum": "2026-12-23T16:02+00:00",
 "bron": "rss"
+},
+{
+"medium": "AP",
+"kop": "Steelers QB Will Howard isn’t auditioning for the future, but eyeing the playoffs in the present",
+"lead": "Will Howard isn't worried about the Pittsburgh Steelers’ future or his place in it. The second-year quarterback is focused on taking the team to the playoffs.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fpittsburgh-steelers-mike-mccarthy-will-howard-c35da8c7aa52b82d5805038cc10f3b84&c=16586671000427292437&mkt=en-us",
+"datum": "2026-12-23T16:01+00:00",
+"bron": "bing"
 },
 {
 "medium": "NOS",
@@ -810,10 +1778,42 @@
 {
 "medium": "De Telegraaf",
 "kop": "Timothy en Michaël zien op Ibiza dat álles anders is na B&B vol liefde: ’Soms explodeert het tussen ons’",
-"lead": "Ze vonden de liefde op tv en veroverden de harten van heel Nederland. Voor Timothy en Michaël uit B&B vol liefde werd 2026 een jaar om nooit te vergeten. Sindsdien zitten ze in een achtbaan van optredens, bekendheid en avonturen. Op Ibiza vertellen waarom ze de toekomst op zijn beloop laten. „We lev…",
+"lead": "Ze vonden de liefde op tv en veroverden de harten van heel Nederland. Voor Timothy en Michaël uit B&B vol liefde werd 2026 een jaar om nooit te vergeten. Sindsdien zitten ze in een achtbaan van optredens, bekendheid en avonturen. Op Ibiza vertellen ze waarom ze de toekomst op zijn beloop laten. „We …",
 "link": "https://www.telegraaf.nl/lifestyle/vrije-tijd/timothy-en-michael-zien-op-ibiza-dat-alles-anders-is-na-bb-vol-liefde-soms-explodeert-het-tussen-ons/164307122.html",
 "datum": "2026-12-23T16:00+00:00",
 "bron": "rss"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Quincy Promes legt zich niet neer bij 8 jaar cel en gaat in cassatie",
+"lead": "Oud-topvoetballer Quincy Promes gaat in cassatie bij de Hoge Raad, de hoogste rechter van Nederland. Promes werd gisteren in hoger beroep veroordeeld tot acht jaar cel voor het neersteken van een acht ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fnieuws%2fbinnenland%2fartikel%2f5672313%2fquincy-promes-oud-voetballer-cassatie-na-veroordeling-hoger&c=8009166607392012889&mkt=en-us",
+"datum": "2026-12-23T16:00+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "Hoe kijken de Klimaatjongeren van 2016 naar het verslapte klimaatdebat? ‘We lijken wel immuun geworden’",
+"lead": "Klimaatjongeren: Zij hoorden bij de voorhoede. Toen jongeren zich in 2016 massaal lieten horen omdat ze ambitieuzer klimaatbeleid wilden, vormden zij het eerste bestuur van de Jonge Klimaatbeweging. Z ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f24%2fals-twintigers-eisten-ze-strenger-klimaatbeleid-nu-als-dertigers-blikken-ze-terug-mensen-liggen-nog-steeds-te-slapen-a4944047&c=15543699377048718831&mkt=en-us",
+"datum": "2026-12-23T16:00+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "Het nieuws van donderdag 24 december 2026",
+"lead": "Zij hoorden bij de voorhoede. Toen jongeren zich in 2016 massaal lieten horen omdat ze ambitieuzer klimaatbeleid wilden, vormden zij het eerste bestuur van de Jonge Klimaatbeweging. Zes twintigers die ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f24%2f&c=4987055193975575097&mkt=en-us",
+"datum": "2026-12-23T16:00+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "Steelers sign veteran backup QB Cooper Rush to practice squad",
+"lead": "Pittsburgh also placed defensive lineman Keeanu Benton on injured reserve with a lower-leg ​injury and signed ​veteran Dean ⁠Lowry to the 53-man roster from the New York Giants' practice squad.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fsports%2fsteelers-sign-veteran-backup-qb-cooper-rush-practice-squad--flm-2026-12-24%2f&c=4016840694062049740&mkt=en-us",
+"datum": "2026-12-23T16:00+00:00",
+"bron": "bing"
 },
 {
 "medium": "AD",
@@ -848,6 +1848,22 @@
 "bron": "rss"
 },
 {
+"medium": "Reuters",
+"kop": "Why Europe's summers are getting deadlier",
+"lead": "Heat waves killed about 43,600 people in Europe in the summer of 2026 and 272,000 since 2005, according to a Reuters estimate based on temperature data and death records from 19 countries. Reuters ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fvideo%2fwatch%2fidRW734623122026RP1%2f&c=8824558258169099679&mkt=en-us",
+"datum": "2026-12-23T15:48+00:00",
+"bron": "bing"
+},
+{
+"medium": "AP",
+"kop": "Jake Hall’s 28 points help New Mexico down Boise State 73-61",
+"lead": "Led by Jake Hall's 28 points, the New Mexico Lobos defeated the Boise State Broncos 73-61 at the Capistrano Invitational.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fmens-college-basketball-jake-hall-spencer-ahrens-new-mexico-college-basketball-130204cf5e0fa422c9f9976394d55346&c=971468067960410127&mkt=en-us",
+"datum": "2026-12-23T15:48+00:00",
+"bron": "bing"
+},
+{
 "medium": "de Volkskrant",
 "kop": "Dreigend faillissement zeehondenopvang WEC afgewend, deel schulden kwijtgescholden",
 "lead": "",
@@ -856,12 +1872,36 @@
 "bron": "rss"
 },
 {
+"medium": "AP",
+"kop": "Tiger Woods solicita exención por criterio de ganancias en la PGA para jugar otra temporada",
+"lead": "Tiger Woods optó el miércoles por aprovechar una exención única basada en la lista de ganancias de por vida en la Gira de la PGA, a fin de tener un estatus de participante normal en la próxima campaña ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2ftiger-woods-exencion-pga-ganancias-4027dd9c5dcf4b5266dbcc3e72405f2b&c=12078149090133456281&mkt=en-us",
+"datum": "2026-12-23T15:46+00:00",
+"bron": "bing"
+},
+{
+"medium": "AP",
+"kop": "Trump signs 5-year bill to protect farmers and expand ethanol in gasoline",
+"lead": "A five-year farm bill that aims to expand the use of ethanol in gasoline and strengthen the federal safety net for farmers has become law.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2fvideo%2ftrump-signs-5-year-bill-to-protect-farmers-and-expand-ethanol-in-gasoline-a0f5d075563848ea93a532c568aa1122&c=15008112386976511963&mkt=en-us",
+"datum": "2026-12-23T15:46+00:00",
+"bron": "bing"
+},
+{
 "medium": "NU.nl",
 "kop": "Britt Dekker verlaat Talpa en gaat zich focussen op NPO Zapp en paardensport",
 "lead": "Britt Dekker heeft besloten Talpa na zeven jaar te verlaten. De 34-jarige presentatrice wil zich meer gaan focussen op programma's bij NPO Zapp en op de paardensport, vertelt ze aan Shownieuws .",
 "link": "https://www.nu.nl/media/6420822/britt-dekker-verlaat-talpa-en-gaat-zich-focussen-op-npo-zapp-en-paardensport.html",
 "datum": "2026-12-23T15:45+01:00",
 "bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "VS en China verlengen pauze in handelsoorlog",
+"lead": "De Verenigde Staten en China hebben hun handelsbestand met een half jaar verlengd. Dat heeft de regering van president Trump bekendgemaakt, een week nadat Donald Trump en Xi Jinping elkaar ontmoetten ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fvs-en-china-pauzeren-handelsoorlog-a4944568&c=2733603415939477679&mkt=en-us",
+"datum": "2026-12-23T15:45+00:00",
+"bron": "bing"
 },
 {
 "medium": "Al Jazeera",
@@ -912,12 +1952,116 @@
 "bron": "rss"
 },
 {
+"medium": "Reuters",
+"kop": "Mexico prosecutors move to drop case against novelist accused of inspiring killing",
+"lead": "Prosecutors in Mexico's Jalisco ‌state said on Wednesday they had moved to drop a case against a writer they had accused of inspiring the killing of a woman through his novel, after criticism from ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2famericas%2fmexico-prosecutors-move-drop-case-against-novelist-accused-inspiring-killing-2026-12-23%2f&c=14324001013512892580&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "UN appoints senior insider as caretaker chief after deadlock",
+"lead": "The United ​Nations on Wednesday appointed a senior insider as a caretaker to oversee the organization for ‌the next two months, after the world's most powerful nations failed to agree on a new UN ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fun-appoints-senior-insider-temporary-caretaker-after-deadlock-2026-12-23%2f&c=3938579258427484305&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "US and China agree on 6-month extension of Busan trade pact",
+"lead": "The United States and China ​have agreed to a six-month extension ‌of the Busan trade agreement to July 10, US Treasury Secretary Scott Bessent said on Wednesday.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fchina%2fus-china-agree-6-month-extension-busan-trade-pact-2026-12-23%2f&c=1056035497778470086&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+"lead": "Pakistani air strikes on three civilian homes in neighbouring Afghanistan killed at least 12 and injured ​20, a deputy spokesperson for the Afghan Taliban government ‌said on Wednesday.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fasia-pacific%2fpakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23%2f&c=12479929199582582726&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "US weekly jobless claims unchanged at historically low levels",
+"lead": "The number of Americans filing new claims for jobless benefits was unchanged last week, but cyberattacks on several states' unemployment ​insurance systems muddled the picture, making it difficult to ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fus%2fus-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23%2f&c=10207851903068988148&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+"lead": "China is considering broad new rare earth export ​restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access to advanced artificial intelligence ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fchina%2fchina-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23%2f&c=13682037316717881750&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "At least 11 killed in traffic accident in Mexico's Chiapas state",
+"lead": "At ​least 11 ‌people were killed in ​a traffic ​accident involving a ⁠bus ​in Mexico's Chiapas ​state on Wednesday, local authorities ​said.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2famericas%2fleast-11-killed-traffic-accident-mexicos-chiapas-state-2026-12-23%2f&c=1780001058298985710&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "AP",
+"kop": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
+"lead": "The Philadelphia Eagles' final home game of the season against the Houston Texans on Christmas Eve has ticket prices plummeting, reflecting the team's struggles.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2feagles-texans-preview-barkley-770d7d3495b35b0368c073a758b112e7&c=4347092461431481275&mkt=en-us",
+"datum": "2026-12-23T15:35+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "In memoriam: zij stierven in 2026",
+"lead": "Een onvermijdelijk incompleet overzicht van bekende of invloedrijke Nederlanders en buitenlanders die het afgelopen jaar zijn overleden.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fsamenleving%2f1623483%2fin-memoriam-zij-stierven-in-2026&c=11945260676795186785&mkt=en-us",
+"datum": "2026-12-23T15:34+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "Kanarie in de kolenmijn, papegaai in de polder",
+"lead": "Dat Boskalis juridisch verhuist uit Nederland is serieus nieuws, schrijft columnist Han Dirk Hekking. Dan graag ook een serieuze argumentatie.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fopinie%2f1623381%2fkanarie-in-de-kolenmijn-papegaai-in-de-polder&c=358579675388805174&mkt=en-us",
+"datum": "2026-12-23T15:34+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "Gerrit Zalm: ‘Corpsballen, dat was niet mijn volk. Mensen met gouden lepels in de mond’",
+"lead": "Een ziekte belette Gerrit Zalm het spreken. Hij heeft zijn stem terug, en praat met het FD over zijn jeugd, de politiek en de bankenwereld. En over zijn lange carrière: ‘Ik denk toch dat minister van ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fpolitiek%2f1619320%2fgerrit-zalm-corpsballen-dat-was-niet-mijn-volk-mensen-met-gouden-lepels-in-de-mond&c=1602885397128421503&mkt=en-us",
+"datum": "2026-12-23T15:34+00:00",
+"bron": "bing"
+},
+{
+"medium": "AP",
+"kop": "Wizards’ Davis ruled out; Cavs’ Tyson to miss at least 7-10 days",
+"lead": "Washington Wizards center Anthony Davis is missing Wednesday night’s game against the Cleveland Cavaliers with midback soreness after his status was downgraded shortly before tipoff.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fwizards-davis-injury-back-bff00de7777c100af95a030a92fb2a1f&c=5962972832849253310&mkt=en-us",
+"datum": "2026-12-23T15:30+00:00",
+"bron": "bing"
+},
+{
 "medium": "De Telegraaf",
 "kop": "Mart Hoogkamer verwacht tweede kindje: ‘Allermooiste kerstcadeau’",
 "lead": "Mart Hoogkamer heeft samen met zijn vriendin Jennifer van Ooijen op Instagram met een video bekendgemaakt dat hun tweede kindje op komst is. Jennifer is nu 11 weken zwanger. De zanger noemt in het onderschrift van de video de komst ‘het allermooiste kerstcadeau’. Het geslacht is nog niet bekendgemaa…",
 "link": "https://www.telegraaf.nl/video/mart-hoogkamer-verwacht-tweede-kindje-allermooiste-kerstcadeau/166699532.html",
 "datum": "2026-12-23T15:29+00:00",
 "bron": "rss"
+},
+{
+"medium": "Reuters",
+"kop": "Trump lauds Clint Eastwood's conservative politics after actor's death",
+"lead": "President Donald Trump paid tribute to Clint Eastwood on Wednesday, crediting the actor and director who died on ​Tuesday with paving the way for other Hollywood figures ‌to speak openly about their ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2fus%2ftrump-lauds-clint-eastwoods-conservative-politics-after-actors-death-2026-12-23%2f&c=14608896336323995373&mkt=en-us",
+"datum": "2026-12-23T15:29+00:00",
+"bron": "bing"
 },
 {
 "medium": "NRC",
@@ -1016,6 +2160,30 @@
 "bron": "rss"
 },
 {
+"medium": "Reuters",
+"kop": "US excludes Canadian military from two exercises, general tells CBC News",
+"lead": "The United States has excluded the Canadian military from two low-level exercises, a senior Canadian commander told the public broadcaster ​CBC News.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2famericas%2fus-excludes-canadian-military-two-exercises-general-tells-cbc-news-2026-12-23%2f&c=1762225558461389184&mkt=en-us",
+"datum": "2026-12-23T15:15+00:00",
+"bron": "bing"
+},
+{
+"medium": "Reuters",
+"kop": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
+"lead": "Gold prices steadied on Wednesday as investors awaited US ‌inflation data for clues on the Federal Reserve's monetary policy outlook.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662e93cd4d0fb033d620c42ac547&url=https%3a%2f%2fwww.reuters.com%2fworld%2findia%2fgold-holds-ground-markets-await-us-inflation-data-2026-12-23%2f&c=10713086358980559554&mkt=en-us",
+"datum": "2026-12-23T15:15+00:00",
+"bron": "bing"
+},
+{
+"medium": "AP",
+"kop": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+"lead": "Elon Musk’s SpaceX company has offered an explanation for why its satellite systems restricted the speeds of Ukrainian drones fighting against Russia.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2fspacex-musk-ukraine-drones-speed-restrictions-starlink-starshield-5a5add1d3a101667fc9902d5eb0c78d6&c=11276499973126640690&mkt=en-us",
+"datum": "2026-12-23T15:15+00:00",
+"bron": "bing"
+},
+{
 "medium": "De Telegraaf",
 "kop": "Brian Brobbey krijgt nieuwe domper te verwerken: ’Een andere en serieuze blessure’",
 "lead": "Brian Brobbey heeft zijn laatste minuten van 2026 al gemaakt. De spits is voorlopig uitgeschakeld bij Sunderland, zo meldde manager Régis Le Bris.",
@@ -1025,8 +2193,8 @@
 },
 {
 "medium": "NOS",
-"kop": "Aardverschuiving in zuiden Peru, zeker 34 doden",
-"lead": "Bij een aardverschuiving op een doorgaande weg in Peru zijn zeker 34 mensen om het leven gekomen. De ramp vond plaats in het zuiden van het land bij de plaats San Gabán. De weg is een belangrijke verbindingsweg tussen Peru en Brazilië. De slachtoffers zaten in auto's en bussen die onder de aarde bed…",
+"kop": "Aardverschuiving in zuiden Peru, zeker 54 doden",
+"lead": "Bij een aardverschuiving op een doorgaande weg in Peru zijn zeker 54 mensen om het leven gekomen. De ramp vond plaats in het zuiden van het land bij de plaats San Gabán. De weg is een belangrijke verbindingsweg tussen Peru en Brazilië. De slachtoffers zaten in auto's en bussen die onder de aarde bed…",
 "link": "https://nos.nl/l/2645129",
 "datum": "2026-12-23T15:10+01:00",
 "bron": "rss"
@@ -1038,6 +2206,14 @@
 "link": "https://www.trouw.nl/duurzaamheid-economie/bedrijven-verlengen-geldigheid-cadeaukaarten-om-cyberincident~b4e9e380/",
 "datum": "2026-12-23T15:10+00:00",
 "bron": "rss"
+},
+{
+"medium": "AP",
+"kop": "Head Start providers launch legal challenge to halt Trump overhaul of early education program",
+"lead": "A national coalition of parent advocacy groups and Head Start providers has launched a legal challenge against the Trump administration's planned overhaul of the federally funded preschool program.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662ebb464fa4b8940422be0722ad&url=https%3a%2f%2fapnews.com%2farticle%2ftrump-education-head-start-aclu-3100f5f4ab7a0db47e3cff17da96de66&c=3485766017102633400&mkt=en-us",
+"datum": "2026-12-23T15:08+00:00",
+"bron": "bing"
 },
 {
 "medium": "NOS",
@@ -1070,6 +2246,22 @@
 "link": "https://www.nrc.nl/nieuws/2026/12/23/een-kerstverhaal-over-twee-broers-met-een-plot-te-mooi-om-waar-te-zijn-a4944477",
 "datum": "2026-12-23T15:02+01:00",
 "bron": "rss"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Harry Potter-letters voor deur Circustheater gestolen: 'Mogelijk nieuwjaarsstunt'",
+"lead": "Voor de deur van het Circustheater in Scheveningen zijn deze week knalgele Harry Potter-letters gestolen. Op de plek waar de letters stonden, was een briefje achtergelaten waaruit blijkt dat de letter ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fnieuws%2fbinnenland%2fartikel%2f5672310%2fharry-potter-letters-circustheater-scheveningen-gestolen&c=8708372213159803593&mkt=en-us",
+"datum": "2026-12-23T15:02+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "Meer geld maakt gelukkiger, ook voor wie al rijk is",
+"lead": "Meer inkomen leidt wel degelijk tot meer geluk, blijkt uit onderzoek. Dat geldt voor de meeste individuen, maar ook voor de meeste landen.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fsamenleving%2f1623678%2fmeer-geld-maakt-gelukkiger-ook-voor-wie-al-rijk-is&c=5226179602889174701&mkt=en-us",
+"datum": "2026-12-23T15:01+00:00",
+"bron": "bing"
 },
 {
 "medium": "AD",
@@ -1144,6 +2336,14 @@
 "bron": "rss"
 },
 {
+"medium": "RTL Nieuws",
+"kop": "Kersthit levert Jona Lewie elk jaar duizenden euro's op",
+"lead": "Jona Lewie verdient jaarlijks nog steeds tonnen met zijn kersthit Stop The Cavalry. Het levert de inmiddels 79-jarige Britse zanger elk feestdagenseizoen ongeveer 120.000 pond (ruim 143.000 euro) op, ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672311%2fkersthit-levert-jona-lewie-elk-jaar-duizenden-euros-op&c=1159925856640643477&mkt=en-us",
+"datum": "2026-12-23T14:42+00:00",
+"bron": "bing"
+},
+{
 "medium": "De Telegraaf",
 "kop": "Om elf uur moet het stil zijn, tot die tijd slaat Rusland genadeloos toe: ’Zelfs Kerstmis gedwongen onder de grond’",
 "lead": "Woensdagavond moet in Oekraïne een kerstbestand van 48 uur ingaan. De nacht ervoor vielen bij Russische aanvallen zeker veertien doden. Kerst wordt er gevierd met bomen onder dronenetten, diners in schuilkelders en kinderen die onder de grond zingen.",
@@ -1190,6 +2390,14 @@
 "link": "https://www.trouw.nl/buitenland/op-de-deense-social-theta-mag-het-best-een-beetje-saai-zijn~b02faef8/",
 "datum": "2026-12-23T14:36+00:00",
 "bron": "rss"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Tim de Wit sluit jaar af met woorden voor gewonde Jeroen Pauw",
+"lead": "In Pauw & De Wit is woensdagavond opnieuw kort stilgestaan bij het fietsongeluk waarbij Jeroen Pauw ernstig gewond raakte. Presentator Tim de Wit sloot de laatste uitzending van het jaar op NPO 1 af d ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672309%2ftim-de-wit-sluit-jaar-af-met-woorden-voor-gewonde-jeroen-pauw&c=14147493889611938015&mkt=en-us",
+"datum": "2026-12-23T14:33+00:00",
+"bron": "bing"
 },
 {
 "medium": "AD",
@@ -1304,6 +2512,14 @@
 "bron": "rss"
 },
 {
+"medium": "NRC",
+"kop": "SpaceX erkent voor het eerst dat het de satellietcommunicatie via Starlink in Oekraïne heeft beperkt",
+"lead": "SpaceX, het bedrijf van Elon Musk, heeft woensdag voor het eerst erkend dat het de snelheidslimiet voor alle Starlink-communicatie in Oekraïne heeft beperkt. Het bedrijf van Musk stelt medio oktober t ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fspacex-erkent-voor-het-eerst-dat-het-de-satellietcommunicatie-via-starlink-in-oekraine-heeft-beperkt-a4944566&c=3966136851234092629&mkt=en-us",
+"datum": "2026-12-23T14:16+00:00",
+"bron": "bing"
+},
+{
 "medium": "de Volkskrant",
 "kop": "‘Magere jaren’ in de horeca duren voort: ook in 2027 blijft de hand op de knip, voorspelt ING",
 "lead": "",
@@ -1313,7 +2529,7 @@
 },
 {
 "medium": "BBC",
-"kop": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+"kop": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
 "lead": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
 "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
 "datum": "2026-12-23T14:08+00:00",
@@ -1366,6 +2582,14 @@
 "link": "https://www.telegraaf.nl/lifestyle/eten-en-drinken/vier-generaties-thuischefs-koken-kerstdiners-van-tiktok-gerechten-tot-creaties-uit-moeders-receptenboek/164306963.html",
 "datum": "2026-12-23T14:00+00:00",
 "bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Are we ready for a world without work?",
+"lead": "Eventually, the world would wave goodbye to poverty, cancer and long commutes. De redactie van NRC selecteert de beste artikelen uit The Economist voor een breder perspectief op internationale ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fare-we-ready-for-a-world-without-work-a4944137&c=2085009931753796920&mkt=en-us",
+"datum": "2026-12-23T14:00+00:00",
+"bron": "bing"
 },
 {
 "medium": "NU.nl",
@@ -1430,6 +2654,14 @@
 "link": "https://www.trouw.nl/buitenland/inwoners-van-kyiv-snakken-naar-het-kerstbestand-misschien-is-poetin-ook-wel-moe-van-de-oorlog~ba064ce2/",
 "datum": "2026-12-23T13:48+00:00",
 "bron": "rss"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Robert ten Brink ziet zichzelf nog tien jaar All You Need Is Love presenteren: 'Waarom niet?'",
+"lead": "Robert ten Brink (71) is voorlopig nog lang niet klaar met zijn werk als cupido. De presentator ziet het namelijk best zitten om nog eens tien jaar door te gaan met 'All You Need Is Love'. Dat vertelt ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672304%2frobert-ten-brink-tien-jaar-all-you-need-love&c=17356948453155697085&mkt=en-us",
+"datum": "2026-12-23T13:48+00:00",
+"bron": "bing"
 },
 {
 "medium": "De Telegraaf",
@@ -1552,6 +2784,30 @@
 "bron": "rss"
 },
 {
+"medium": "FD",
+"kop": "Mogelijke exportban Chinese metalen stuwt mijnbouwers op Wall Street",
+"lead": "Na een dinsdagdip vonden de beurzen in de Verenigde Staten woensdag hun mojo terug, ondanks een wat aarzelende start. Vooral de koerswinsten van mijnbouwbedrijven sprongen eruit.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2ffinanciele-markten%2f1623712%2fmogelijke-exportban-chinese-metalen-stuwt-mijnbouwers-op-wall-street&c=6299187627616503506&mkt=en-us",
+"datum": "2026-12-23T13:16+00:00",
+"bron": "bing"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Influencer Duncan Tromp belandt met hoofdwond in ziekenhuis tijdens Het Perfecte Plaatje",
+"lead": "Een ongeluk zit in een klein hoekje, weet Duncan Tromp (26) inmiddels als geen ander. Tijdens de opnames van 'Het Perfecte Plaatje' stoot de fotograaf zijn hoofd hard tegen een balk. Dat levert hem ee ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672186%2finfluencer-duncan-tromp-ziekenhuis-het-perfecte-plaatje&c=13583064082375557815&mkt=en-us",
+"datum": "2026-12-23T13:15+00:00",
+"bron": "bing"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Cesar Zuiderwijk wil testament opstellen",
+"lead": "Cesar Zuiderwijk gaat in het nieuwe jaar zijn testament opstellen. De Golden Earring-drummer hoopt het echter nog niet nodig te hebben, zegt hij in een interview met het AD.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672298%2fcesar-zuiderwijk-wil-testament-opstellen&c=877054969646396245&mkt=en-us",
+"datum": "2026-12-23T13:14+00:00",
+"bron": "bing"
+},
+{
 "medium": "Trouw",
 "kop": "Eisenkot waarschuwt Iran na ontmoeting met Trump",
 "lead": "",
@@ -1574,6 +2830,14 @@
 "link": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
 "datum": "2026-12-23T13:10+00:00",
 "bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Minstens 54 doden in Peru na aardverschuiving, veroorzaakt door El Niño",
+"lead": "In het zuiden van Peru zijn door een aardverschuiving minstens 54 doden gevallen. Dat meldt persbureau Reuters. De natuurramp vond maandag plaats in het zuiden van Peru, in de buurt van de plaats San ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fminstens-54-doden-in-peru-na-aardverschuiving-veroorzaakt-door-el-nino-a4944564&c=17064667325367527416&mkt=en-us",
+"datum": "2026-12-23T13:06+00:00",
+"bron": "bing"
 },
 {
 "medium": "de Volkskrant",
@@ -1624,6 +2888,14 @@
 "bron": "rss"
 },
 {
+"medium": "RTL Nieuws",
+"kop": "Jasmine Sendar deed GTST met 'heel veel plezier'",
+"lead": "Jasmine Sendar vindt het jammer dat aan haar tijd bij Goede Tijden, Slechte Tijden een einde is gekomen. De actrice heeft het met \"heel veel plezier\" gedaan, zegt ze in een video op Instagram.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672297%2fjasmine-sendar-deed-gtst-met-heel-veel-plezier&c=8753925903330513018&mkt=en-us",
+"datum": "2026-12-23T12:48+00:00",
+"bron": "bing"
+},
+{
 "medium": "de Volkskrant",
 "kop": "Voormalig bankpresident wordt nieuwe Servische premier – en moet meteen aan de bak met munitieramp",
 "lead": "",
@@ -1640,12 +2912,44 @@
 "bron": "rss"
 },
 {
+"medium": "RTL Nieuws",
+"kop": "Michael Boogerd zou opnieuw doping gebruiken als hij zijn carrière mocht overdoen",
+"lead": "Michael Boogerd zou weer doping gebruiken als hij zijn carrière kon overdoen. In 'Het Waren 2 Fantastische Dagen' legt hij uit waarom.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672198%2fmichael-boogerd-doping-weer-doen&c=18005708526012400249&mkt=en-us",
+"datum": "2026-12-23T12:44+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "Finse luchtmacht haalt object neer na schending luchtruim, vermoedelijk drone uit Rusland",
+"lead": "De Finse luchtmacht heeft woensdag met een gevechtsvliegtuig een object neergehaald dat over de oostgrens het luchtruim was binnengevlogen. Volgens de luchtmacht was het waarschijnlijk een drone of ee ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2ffinse-luchtmacht-haalt-object-neer-na-schending-luchtruim-vermoedelijk-drone-uit-rusland-a4944565&c=16853697128576496142&mkt=en-us",
+"datum": "2026-12-23T12:44+00:00",
+"bron": "bing"
+},
+{
 "medium": "BBC",
 "kop": "Anthropic's internal AI agents could cheat safety controls, report says",
 "lead": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
 "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
 "datum": "2026-12-23T12:36+00:00",
 "bron": "rss"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "\"Ik vond alles lekker\"",
+"lead": "Bonnie St. Claire (77) kampte jarenlang met een drankprobleem. Als kind nam de zangeres tijdens verjaardagsfeestjes bij haar ouders thuis al stiekem haar eerste slokjes alcohol, vertelt ze in het ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672140%2fbonnie-st-claire-kind-alcohol&c=1661026313815336746&mkt=en-us",
+"datum": "2026-12-23T12:36+00:00",
+"bron": "bing"
+},
+{
+"medium": "RTL Nieuws",
+"kop": "Bonnie St. Claire wil voor haar dood nog één keer aan de alcohol",
+"lead": "Bonnie St. Claire hoopt op haar sterfbed nog één keer alcohol te mogen proeven. De 77-jarige zangeres wil dan aan de likeur, vertelde ze woensdag in het SBS6-programma Het Waren 2 Fantastische Dagen.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662c936c458787070edd39d8563e&url=https%3a%2f%2fwww.rtl.nl%2fboulevard%2fartikel%2f5672296%2fbonnie-st-claire-wil-voor-haar-dood-nog-een-keer-aan-de-alcohol&c=13955697582561388967&mkt=en-us",
+"datum": "2026-12-23T12:32+00:00",
+"bron": "bing"
 },
 {
 "medium": "NRC",
@@ -1662,6 +2966,14 @@
 "link": "https://nos.nl/l/2645112",
 "datum": "2026-12-23T12:26+01:00",
 "bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "Glenne Headly. in 63 Theaters",
+"lead": "Cameraman Vittorio Storaro, production designer Richard Sylbert, kostuumontwerpster Milena Canonero en enkele andere 'heads of department' kan de Oscar voor Dick Tracy volgend jaar al bijna niet meer ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fauteur%2fglenne-headly-in-63-theaters%2f&c=16752867978171413484&mkt=en-us",
+"datum": "2026-12-23T12:25+00:00",
+"bron": "bing"
 },
 {
 "medium": "Trouw",
@@ -1704,6 +3016,14 @@
 "bron": "rss"
 },
 {
+"medium": "NRC",
+"kop": "Hek zonder dam",
+"lead": "Of Nederland een witte Kerst krijgt? Dat hangt een beetje van Bolle Jos af. Kan hij leveren nu er boven allerlei Nederlandse en Belgische havens ingenieuze drones de boel in de gaten houden? Of hangen ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fhek-zonder-dam-a4944535&c=5470503172774104570&mkt=en-us",
+"datum": "2026-12-23T11:56+00:00",
+"bron": "bing"
+},
+{
 "medium": "NOS",
 "kop": "Podcast De Dag: het jaar van... Bob Deen",
 "lead": "Elisabeth en Marco zoeken op het landgoed Clingendael in Wassenaar Rusland- en Oekraïne-expert Bob Deen op. Hij werd dit jaar directeur van instituut Clingendael: denktank, opleidingsinstituut voor diplomaten en vooral bekend van de geopolitiek analisten die geregeld in de media duiding geven bij he…",
@@ -1728,6 +3048,22 @@
 "bron": "rss"
 },
 {
+"medium": "FD",
+"kop": "Pharming legt productie medicijn Ruconest stil tot minstens half januari",
+"lead": "Ruconest is een medicijn tegen de zeldzame acute zwellingsziekte HAE en goed voor ongeveer 80% van de omzet voor het bedrijf uit Leiden.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fbedrijfsleven%2f1623711%2fpharming-legt-productie-medicijn-ruconest-stil-tot-minstens-half-januari&c=4663324451275468102&mkt=en-us",
+"datum": "2026-12-23T11:49+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "Beau van Erven Dorens: ‘Ik ben voor commerciële tv gemaakt. Ik ben namelijk óók een opportunist’",
+"lead": "Presentator: Dit voorjaar werd RTL Tonight-presentator Beau van Erven Dorens „báf bij het grofvuil” gezet. Dat deed even pijn, maar na een week had hij „alweer honderd plannen”, zoals een handboek voo ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fbeau-van-erven-dorens-ik-ben-voor-commerciele-tv-gemaakt-ik-ben-namelijk-ook-een-opportunist-a4942709&c=4715150290982997311&mkt=en-us",
+"datum": "2026-12-23T11:49+00:00",
+"bron": "bing"
+},
+{
 "medium": "NU.nl",
 "kop": "Wessel Nijman wacht op dartssucces op televisie: 'Dominosteentje moet vallen'",
 "lead": "Op vloertoernooien is Wessel Nijman een van de beste spelers ter wereld, maar op grote televisietoernooien blijft succes al jaren uit. Toch is het volgens de 26-jarige darter slechts een kwestie van tijd voordat hij ook daar doorbreekt. \"Ik wacht tot dat ene dominosteentje omvalt.\"",
@@ -1742,6 +3078,22 @@
 "link": "https://www.nu.nl/darts/6420274/wessel-nijman-wil-tv-vloek-doorbreken-op-wk-darts-iedereen-praat-erover.html",
 "datum": "2026-12-23T11:48+01:00",
 "bron": "rss"
+},
+{
+"medium": "NRC",
+"kop": "AIVD-baas Simone Smit: ‘Soms moeten mensen zelf geraakt worden, voordat ze alert worden op suffe wachtwoorden’",
+"lead": "Directeur-generaal AIVD: Simone Smit is dit voorjaar begonnen als baas van de AIVD, als eerste vrouw ooit. We worden „continu aangevallen”, zegt ze, „van alle kanten”. De dienst probeert „zo open moge ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2faivd-baas-simone-smit-soms-moeten-mensen-zelf-geraakt-worden-voordat-ze-alert-worden-op-suffe-wachtwoorden-a4943329&c=10040212610213667473&mkt=en-us",
+"datum": "2026-12-23T11:45+00:00",
+"bron": "bing"
+},
+{
+"medium": "NRC",
+"kop": "De man achter Ursula heet Björn. En is misschien wel de machtigste man van Europa",
+"lead": "Björn Seibert: De stafchef van Commissievoorzitter Ursula von der Leyen treedt zelden uit haar schaduw, maar zijn macht is onbetwist. Zelfs de Amerikanen lopen met hem weg. En dat terwijl Björn Seiber ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d58c0499db1432b196e43dc8d&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f23%2fde-man-achter-ursula-heet-bjorn-en-is-misschien-wel-de-machtigste-man-van-europa-a4943405&c=8979378970981069074&mkt=en-us",
+"datum": "2026-12-23T11:45+00:00",
+"bron": "bing"
 },
 {
 "medium": "NRC",
@@ -1934,6 +3286,14 @@
 "link": "https://www.telegraaf.nl/financieel/innovatievraag-wordt-het-niet-eens-tijd-dat-robots-belasting-gaan-betalen/165990227.html",
 "datum": "2026-12-23T11:00+00:00",
 "bron": "rss"
+},
+{
+"medium": "FD",
+"kop": "De Match Act vraagt om een tegenzet",
+"lead": "Nederland moet blijven lobbyen tegen de omstreden Match Act, maar moet daarnaast de diplomatieke druk op Brussel flink verhogen om de gewenste strategische autonomie eindelijk kracht bij te zetten.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fopinie%2f1623676%2fde-match-act-vraagt-om-een-tegenzet&c=6621061563398153851&mkt=en-us",
+"datum": "2026-12-23T10:59+00:00",
+"bron": "bing"
 },
 {
 "medium": "De Telegraaf",
@@ -2316,6 +3676,14 @@
 "kop": "Bioplasticmaker Avantium schuift commerciële leveringen op naar 2027",
 "lead": "Avantium ontwikkelt op basis van suikers het bioplastic PEF, een duurzaam alternatief voor het op fossiele grondstoffen gebaseerde PET.",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a5888174957bb65109389df5e2a&url=https%3a%2f%2ffd.nl%2fbedrijfsleven%2f1623629%2fbioplasticmaker-avantium-schuift-commerciele-leveringen-op-naar-2027&c=4490356633289875717&mkt=en-us",
+"datum": "2026-12-23T10:17+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "Bioplasticmaker Avantium schuift commerciële leveringen op naar 2027",
+"lead": "Avantium ontwikkelt op basis van suikers het bioplastic PEF, een duurzaam alternatief voor het op fossiele grondstoffen gebaseerde PET.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fbedrijfsleven%2f1623629%2fbioplasticmaker-avantium-schuift-commerciele-leveringen-op-naar-2027&c=4490356633289875717&mkt=en-us",
 "datum": "2026-12-23T10:17+00:00",
 "bron": "bing"
 },
@@ -2744,6 +4112,14 @@
 "bron": "bing"
 },
 {
+"medium": "FD",
+"kop": "‘AEX kan doorstoten naar 1200 punten’",
+"lead": "Het beursjaar is nog niet voorbij, maar niemand houdt er rekening mee dat het nog misgaat aan het Damrak. Technisch analisten verwachten dat de trends in 2027 verder worden voortgezet, al kan een grot ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2ffinanciele-markten%2f1623626%2faex-kan-doorstoten-naar-1200-punten&c=560163463510571229&mkt=en-us",
+"datum": "2026-12-23T09:10+00:00",
+"bron": "bing"
+},
+{
 "medium": "RTL Nieuws",
 "kop": "Staat moet Ghaith (6) naar Nederland helpen komen voor hartoperatie, oordeelt hof",
 "lead": "De Nederlandse staat moet het doodzieke Gazaanse jongetje Ghaith (6) helpen naar Nederland te komen voor een hartoperatie. Dat heeft het gerechtshof in Den Haag besloten. Vandaag diende het hoger bero ...",
@@ -2936,6 +4312,14 @@
 "bron": "bing"
 },
 {
+"medium": "FD",
+"kop": "Chris Buijink bracht rust en vertrouwen terug naar de bankensector",
+"lead": "Als voorzitter van de Nederlandse Vereniging van Banken moest Buijink in 2019 een gebutst imago van de sector herstellen. Vorige week overleed hij op 72-jarige leeftijd.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2feconomie%2f1623621%2fchris-buijink-bracht-rust-en-vertrouwen-terug-naar-de-bankensector&c=5894698807537836685&mkt=en-us",
+"datum": "2026-12-23T08:37+00:00",
+"bron": "bing"
+},
+{
 "medium": "Al Jazeera",
 "kop": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
 "lead": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
@@ -2988,6 +4372,14 @@
 "kop": "Het succes van Oracle hangt af van OpenAI",
 "lead": "OpenAI is met zo’n $300 mrd goed voor ongeveer de helft van Oracles toekomstige omzet. Kan de ChatGPT-maker dat wel betalen?",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a5888174957bb65109389df5e2a&url=https%3a%2f%2ffd.nl%2ffinanciele-markten%2f1623624%2fhet-succes-van-oracle-hangt-af-van-openai&c=4247787629852677610&mkt=en-us",
+"datum": "2026-12-23T08:09+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "Het succes van Oracle hangt af van OpenAI",
+"lead": "OpenAI is met zo’n $300 mrd goed voor ongeveer de helft van Oracles toekomstige omzet. Kan de ChatGPT-maker dat wel betalen?",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2ffinanciele-markten%2f1623624%2fhet-succes-van-oracle-hangt-af-van-openai&c=4247787629852677610&mkt=en-us",
 "datum": "2026-12-23T08:09+00:00",
 "bron": "bing"
 },
@@ -3100,6 +4492,14 @@
 "kop": "‘Investeringsfonds Andreessen Horowitz stak honderden miljoenen in uitkleedapps’",
 "lead": "Het fonds, dat ook investeerde in onder meer OpenAI en SpaceX, blijkt honderden miljoenen te hebben gestoken in ontwikkelaars van uitkleedapps en erotische chatbots.",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a5888174957bb65109389df5e2a&url=https%3a%2f%2ffd.nl%2fbedrijfsleven%2f1623692%2finvesteringsfonds-andreessen-horowitz-stak-honderden-miljoenen-in-uitkleedapps&c=9651405590437880155&mkt=en-us",
+"datum": "2026-12-23T07:49+00:00",
+"bron": "bing"
+},
+{
+"medium": "FD",
+"kop": "‘Investeringsfonds Andreessen Horowitz stak honderden miljoenen in uitkleedapps’",
+"lead": "Het fonds, dat ook investeerde in onder meer OpenAI en SpaceX, blijkt honderden miljoenen te hebben gestoken in ontwikkelaars van uitkleedapps en erotische chatbots.",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662d9e124d8bb4077624ddfb4196&url=https%3a%2f%2ffd.nl%2fbedrijfsleven%2f1623692%2finvesteringsfonds-andreessen-horowitz-stak-honderden-miljoenen-in-uitkleedapps&c=9651405590437880155&mkt=en-us",
 "datum": "2026-12-23T07:49+00:00",
 "bron": "bing"
 },
@@ -5368,6 +6768,14 @@
 "bron": "bing"
 },
 {
+"medium": "ANP",
+"kop": "Bitmine Immersion Technologies (BMNR) kondigt de Post-Quantum Institutional Alliance aan met Anchorage Digital, BitGo, BNY, Coinbase, Ethereum In",
+"lead": "NORWALK, Connecticut, 23 december 2026 /PRNewswire/ -- (NYSE: BMNR) Bitmine Immersion Technologies, Inc. (\"Bitmine\" of de \"onderneming\"), een bedrijf van het Et ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226011%2fbitmine-immersion-technologies-bmnr-kondigt-de-post-quantum-institutional-alliance-aan-met-anchorage-digital-bitgo-bny-coinbase-ethereum-in&c=9911229316601982791&mkt=en-us",
+"datum": "2026-12-22T18:49+00:00",
+"bron": "bing"
+},
+{
 "medium": "Al Jazeera",
 "kop": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
 "lead": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws.",
@@ -5500,6 +6908,14 @@
 "kop": "OTN-netwerksynergie van Shenzhen Power Supply Bureau",
 "lead": "SHENZHEN, China, 23 december 2026 /PRNewswire/ -- De Nationale Spelen, een van China's grootste en meest prestigieuze multisportevenementen, stellen extreem hog ...",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a592caf4b51a5596cca666b646c&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226009%2fotn-netwerksynergie-van-shenzhen-power-supply-bureau&c=17495942652058783177&mkt=en-us",
+"datum": "2026-12-22T18:25+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "OTN-netwerksynergie van Shenzhen Power Supply Bureau",
+"lead": "SHENZHEN, China, 23 december 2026 /PRNewswire/ -- De Nationale Spelen, een van China's grootste en meest prestigieuze multisportevenementen, stellen extreem hog ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226009%2fotn-netwerksynergie-van-shenzhen-power-supply-bureau&c=17495942652058783177&mkt=en-us",
 "datum": "2026-12-22T18:25+00:00",
 "bron": "bing"
 },
@@ -6604,6 +8020,46 @@
 "kop": "HitGen Enters into Strategic Multi-Target Collaboration with Pfizer to Advance Induced Proximity Therapeutics",
 "lead": "Collaboration to leverage HitGen's novel technology platform to discover potential next-generation, targeted therapies HitGen is eligible to receive more than ...",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a592caf4b51a5596cca666b646c&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226006%2fhitgen-enters-into-strategic-multi-target-collaboration-with-pfizer-to-advance-induced-proximity-therapeutics&c=8608531684180803395&mkt=en-us",
+"datum": "2026-12-22T16:01+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,116 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezitt",
+"lead": "Bitmine bezit 5,00% van het totale ETH-aanbod van 122,3 miljoen tokens en heeft in slechts 17 maanden 100% van zijn doelstelling 'Alchemy of 5%' bereikt. Bitm ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226019%2fbitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6116-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezitt&c=7841592381504469960&mkt=en-us",
+"datum": "2026-12-22T16:01+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "Huaweis intelligente agent beveiligt het elektriciteitsverbruik van huishoudens in Xiangtan",
+"lead": "XIANGTAN, China, 22 december 2026 /PRNewswire/ -- De industriestad Xiangtan in de provincie Hunan kent een enorme industriële belasting en een aanzienlijk versc ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226015%2fhuaweis-intelligente-agent-beveiligt-het-elektriciteitsverbruik-van-huishoudens-in-xiangtan&c=705091449950889640&mkt=en-us",
+"datum": "2026-12-22T16:01+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
+"lead": "SUZHOU, China and MÖLNDAL, Sweden, Dec. 23, 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (together \"R ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226013%2fribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke&c=3754419023252275746&mkt=en-us",
+"datum": "2026-12-22T16:01+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "Huawei en State Grid Shaanxi ontwikkelen de Qin Xiaozhi AI-werknemer en hervormen de netoperaties",
+"lead": "SHENZHEN, China, 23 december 2026 /PRNewswire/ -- Op 24 juni 2026 hebben Huawei en State Grid Shaanxi Information and Communication Company officieel versie 1.0 ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226008%2fhuawei-en-state-grid-shaanxi-ontwikkelen-de-qin-xiaozhi-ai-werknemer-en-hervormen-de-netoperaties&c=7061172248478344949&mkt=en-us",
+"datum": "2026-12-22T16:01+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "HitGen Enters into Strategic Multi-Target Collaboration with Pfizer to Advance Induced Proximity Therapeutics",
+"lead": "Collaboration to leverage HitGen's novel technology platform to discover potential next-generation, targeted therapies HitGen is eligible to receive more than ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-231226006%2fhitgen-enters-into-strategic-multi-target-collaboration-with-pfizer-to-advance-induced-proximity-therapeutics&c=8608531684180803395&mkt=en-us",
 "datum": "2026-12-22T16:01+00:00",
 "bron": "bing"
 },
@@ -8688,6 +10144,14 @@
 "bron": "rss"
 },
 {
+"medium": "de Volkskrant",
+"kop": "Zijn olympische titel was ‘een grote verrassing’, maar schaatser Ning Zhongyan laat dit seizoen zien dat het geen toevalstreffer was",
+"lead": "",
+"link": "https://www.volkskrant.nl/sport/zijn-olympische-titel-was-een-grote-verrassing-maar-schaatser-ning-zhongyan-laat-dit-seizoen-zien-dat-het-geen-toevalstreffer-was~bf0a136a/",
+"datum": "2026-12-22T10:19+00:00",
+"bron": "rss"
+},
+{
 "medium": "Al Jazeera",
 "kop": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
 "lead": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
@@ -10208,14 +11672,6 @@
 "bron": "rss"
 },
 {
-"medium": "AD",
-"kop": "AD Voetbalpodcast | ‘De ondergrond bij Feyenoord is wel heel giftig momenteel’",
-"lead": "Het voetbaljaar 2026 zit er bijna op. Tijd voor de AD Voetbalpodcast om in twee delen terug te blikken op wat we dit hele jaar gezien hebben. Van de titel voor PSV tot de verrassing NEC en van ontslagen trainers tot zij die ons ontvallen zijn. In deel 2 praten Etienne Verhoeff, Maarten Wijffels, Sjo…",
-"link": "https://www.ad.nl/voetbal/ad-voetbalpodcast-de-ondergrond-bij-feyenoord-is-wel-heel-giftig-momenteel~a42af5cd9/",
-"datum": "2026-12-22T02:00+00:00",
-"bron": "rss"
-},
-{
 "medium": "Al Jazeera",
 "kop": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
 "lead": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
@@ -10468,6 +11924,14 @@
 "kop": "International Collaboration Aims to Improve Cancer Care in Guatemala",
 "lead": "The National Comprehensive Cancer Network and Instancia por la Salud y el Desarrollo de las Mujeres sign agreement to work together in support of new, national ...",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a592caf4b51a5596cca666b646c&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-221226093%2finternational-collaboration-aims-to-improve-cancer-care-in-guatemala&c=8744102184745813052&mkt=en-us",
+"datum": "2026-12-21T23:07+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "International Collaboration Aims to Improve Cancer Care in Guatemala",
+"lead": "The National Comprehensive Cancer Network and Instancia por la Salud y el Desarrollo de las Mujeres sign agreement to work together in support of new, national ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-221226093%2finternational-collaboration-aims-to-improve-cancer-care-in-guatemala&c=8744102184745813052&mkt=en-us",
 "datum": "2026-12-21T23:07+00:00",
 "bron": "bing"
 },
@@ -11896,6 +13360,14 @@
 "bron": "bing"
 },
 {
+"medium": "ANP",
+"kop": "Galileo C1--W Robot Dog Brings Reliable Verification Inside Europe's Luxury Building Sites",
+"lead": "W, a wheel-legged robot from Galileo Robotics, has begun deployment at luxury real estate developments in Marbella, working with a Spanish construction-inspection software partner to bring neutral, ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2fartikel%2fCSN-221226003%2fgalileo-c1-w-robot-dog-brings-reliable-verification-inside-europes-luxury-building-sites&c=3641307779849564860&mkt=en-us",
+"datum": "2026-12-21T17:51+00:00",
+"bron": "bing"
+},
+{
 "medium": "Trouw",
 "kop": "Kritiek op CDA houdt aan om ‘onbegrijpelijke’ stem tegen de evacuatie van 6-jarige Ghaith",
 "lead": "",
@@ -12500,6 +13972,22 @@
 "kop": "LEQUAL B.V.",
 "lead": "Groepsdruk op de piste: 43% van de wintersporters neemt risico’s om de groep bij te houden ...",
 "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c1a592caf4b51a5596cca666b646c&url=https%3a%2f%2fpersportaal.anp.nl%2forganisatie%2f479f0631-6752-4812-b88d-2e176c04c12f%2flequal-bv&c=30065611689850640&mkt=en-us",
+"datum": "2026-12-21T16:00+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "MijnZorgWinkel sluit zich aan bij Qshops en laat klanten retour online regelen",
+"lead": "Zorgpremie die verzekerden kiezen stijgt in 2027 tot € 166 per gemeente per jaar ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2f&c=6145744535018586171&mkt=en-us",
+"datum": "2026-12-21T16:00+00:00",
+"bron": "bing"
+},
+{
+"medium": "ANP",
+"kop": "LEQUAL B.V.",
+"lead": "Groepsdruk op de piste: 43% van de wintersporters neemt risico’s om de groep bij te houden ...",
+"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c662dd80b4e7d8e833c42ba2178aa&url=https%3a%2f%2fpersportaal.anp.nl%2forganisatie%2f479f0631-6752-4812-b88d-2e176c04c12f%2flequal-bv&c=30065611689850640&mkt=en-us",
 "datum": "2026-12-21T16:00+00:00",
 "bron": "bing"
 },
@@ -16085,1086 +17573,6 @@
 "lead": "Facebook- en Instagram-eigenaar Meta heeft een bericht over het overlijden van de Braziliaanse inheemse leider Raoni Metuktire verwijderd, omdat hij met ontbloot bovenlijf op een foto stond. Dat meldt het Raoni Instituut zondag.",
 "link": "https://www.ad.nl/buitenland/meta-verwijdert-overlijdensbericht-braziliaanse-inheemse-leider-raoni-metuktire-vanwege-ontbloot-bovenlijf~ae6b5147/",
 "datum": "2026-12-21T00:26+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Peter Bosz prijst na zege op PEC Zwolle verdediger Armando Obispo en vindt dat PSV een penalty is onthouden",
-"lead": "PSV sloot het kalenderjaar 2026 af met een kleine 1-0 zege op PEC Zwolle. Hoewel de Eredivisie-koploper een groot overwicht had en meerdere kansen afdwong, had trainer Peter Bosz toch niet rustig gezeten, bekende hij na afloop.",
-"link": "https://www.telegraaf.nl/sport/voetbal/peter-bosz-prijst-na-zege-op-pec-zwolle-verdediger-armando-obispo-en-vindt-dat-psv-een-penalty-is-onthouden/166552904.html",
-"datum": "2026-12-21T00:12+00:00",
-"bron": "rss"
-},
-{
-"medium": "BBC",
-"kop": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-"lead": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-"link": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-"datum": "2026-12-21T00:12+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-"lead": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
-"link": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
-"datum": "2026-12-21T00:10+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-"lead": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
-"link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
-"datum": "2026-12-21T00:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "NOS",
-"kop": "Amerikaanse Senaat verbiedt seksuele relaties tussen senatoren en medewerkers",
-"lead": "De Amerikaanse Senaat heeft een reglementswijziging goedgekeurd waardoor seksuele relaties tussen senatoren en medewerkers niet langer zijn toegestaan. Het besluit volgt op een reeks schandalen waarbij Congresleden werden beschuldigd van seksueel wangedrag. Volgens de nieuwe regel, die unaniem werd …",
-"link": "https://nos.nl/l/2644844",
-"datum": "2026-12-20T23:57+01:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Twee lichamen aangetroffen na schietpartij in woning Rotterdam, heftige emoties bij nabestaanden",
-"lead": "In een woning aan de Gijsinglaan in Rotterdam-West zijn zondagavond twee overleden personen aangetroffen. De politie gaat uit van een misdrijf. Bij de flat verzamelden zich in de loop van de avond en nacht geschokte nabestaanden.",
-"link": "https://www.ad.nl/binnenland/twee-lichamen-aangetroffen-na-schietpartij-in-woning-rotterdam-heftige-emoties-bij-nabestaanden~ae2179a7/",
-"datum": "2026-12-20T23:46+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Students narrowly escape university fire in Hama, Syria",
-"lead": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
-"datum": "2026-12-20T23:46+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Jermaine Wattimena ergerde zich aan ‘irritant’ jongetje in publiek: ‘Hij zei steeds: mis, mis, mis’",
-"lead": "Jermaine Wattimena plaatste zich dankzij een 3-0 zege op Ricky Evans eenvoudig voor de derde ronde van het WK darts. Na afloop ging het in Ally Pally echter vooral om een akkefietje met een jongetje in het publiek. „Ik dacht: deze jongen moet even zijn mond houden.”",
-"link": "https://www.ad.nl/darts/jermaine-wattimena-ergerde-zich-aan-irritant-jongetje-in-publiek-hij-zei-steeds-mis-mis-mis~a1ba457d/",
-"datum": "2026-12-20T23:45+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-"lead": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-"datum": "2026-12-20T23:32+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-"lead": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
-"link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
-"datum": "2026-12-20T23:31+00:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Dartster Beau Greaves doet het weer op WK: 'Dit vergeet ik nooit meer'",
-"lead": "Beau Greaves straalde zondag na haar bijzondere comeback tegen Gabriel Clemens (3-2). Voor 'Beau 'n Arrow' is er met de zege een last van haar schouders gevallen, ook al mag ze waarschijnlijk niet meer op de vrouwentour spelen.",
-"link": "https://www.nu.nl/darts/6420552/dartster-beau-greaves-doet-het-weer-op-wk-dit-vergeet-ik-nooit-meer.html",
-"datum": "2026-12-20T23:30+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Dartster Beau Greaves wint weer op WK: 'Dit vergeet ik nooit meer'",
-"lead": "Beau Greaves straalde zondag na haar bijzondere comeback tegen Gabriel Clemens (3-2) op het WK darts. Voor 'Beau 'n' Arrow' is er met de zege in de tweede ronde een last van haar schouders gevallen, ook al mag ze waarschijnlijk niet meer op de vrouwentour spelen.",
-"link": "https://www.nu.nl/darts/6420552/dartster-beau-greaves-wint-weer-op-wk-dit-vergeet-ik-nooit-meer.html",
-"datum": "2026-12-20T23:30+01:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Daghoroscoop 21 december: Neem vanmiddag rust, Leeuw!",
-"lead": "Wil jij weten wat er vandaag voor jou in de sterren geschreven staat? Lees hier de daghoroscoop voor jouw sterrenbeeld.",
-"link": "https://www.telegraaf.nl/vrouw/psyche/daghoroscoop-21-december-neem-vanmiddag-rust-leeuw/166242064.html",
-"datum": "2026-12-20T23:30+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Twee doden aangetroffen in woning Rotterdam, politie gaat uit van misdrijf",
-"lead": "In een woning aan de Gijsinglaan in de Rotterdamse wijk Delfshaven zijn twee overleden personen gevonden. De politie gaat uit van een misdrijf en doet onderzoek.",
-"link": "https://www.telegraaf.nl/binnenland/twee-doden-aangetroffen-in-woning-rotterdam-politie-gaat-uit-van-misdrijf/166552965.html",
-"datum": "2026-12-20T23:13+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Napoli-voorzitter haalt op social media hard uit naar Noa Lang: ‘Leer het tenue waardig te dragen’",
-"lead": "Noa Lang heeft het al een tijdje aan de stok met de supporters van Napoli en nu krijgt de Oranje-international ook kritiek van de eigen voorzitter. Aurelio de Laurentiis haalde op social media hard uit naar Lang, die zondag een negatieve hoofdrol speelde tegen Atalanta (2-2).",
-"link": "https://www.ad.nl/voetbal/napoli-voorzitter-haalt-op-social-media-hard-uit-naar-noa-lang-leer-het-tenue-waardig-te-dragen~ae02fec3/",
-"datum": "2026-12-20T23:04+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "LIVE WK darten | Dit zijn de wedstrijden van maandag",
-"lead": "Het WK darten is zondag begonnen aan de tweede ronde. Onder meer Kevin Doets, Jermaine Wattimena, Luke Littler en Beau Greaves verzekerden zich van een plaats bij de laatste 32. Volg alle ontwikkelingen en partijen hier op de voet via ons liveblog.",
-"link": "https://www.telegraaf.nl/sport/darts/live-wk-darten-dit-zijn-de-wedstrijden-van-maandag/166454487.html",
-"datum": "2026-12-20T22:55+00:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Amerikaanse Senaat akkoord met exportregels die ASML kunnen dwarszitten",
-"lead": "De Amerikaanse Senaat heeft zondag nieuwe wetgeving aangenomen om de export van computerchips naar het buitenland te beperken. Naar verwachting stemt het Huis van Afgevaardigden maandag ook in. Dat heeft mogelijk grote gevolgen voor de Nederlandse chipmachinebouwer ASML.",
-"link": "https://www.nu.nl/economie/6420554/amerikaanse-senaat-akkoord-met-exportregels-die-asml-kunnen-dwarszitten.html",
-"datum": "2026-12-20T22:49+01:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Twee doden gevonden in Rotterdamse woning, politie houdt rekening met misdrijf",
-"lead": "In een woning aan de Gijsinglaan in Rotterdam zijn twee overleden personen aangetroffen. De politie gaat uit van een misdrijf en is een uitgebreid onderzoek gestart. De omgeving rond het appartementencomplex is afgezet. Meerdere politie-eenheden zijn aanwezig.",
-"link": "https://www.ad.nl/binnenland/twee-doden-gevonden-in-rotterdamse-woning-politie-houdt-rekening-met-misdrijf~ae2179a7/",
-"datum": "2026-12-20T22:46+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Twee Nederlanders al bij laatste 32, bekijk hier het resterende programma van tweede ronde",
-"lead": "Nog negen van de achttien Nederlanders zijn over in Ally Pally. Het WK darts is in volle gang en op zondag 3 januari weten we wie zich de wereldkampioen van 2027 mag noemen. Pakt Luke Littler opnieuw de hoofdprijs, of krijgen we een Nederlandse winnaar? Lees hier alles over het programma en het prij…",
-"link": "https://www.ad.nl/darts/twee-nederlanders-al-bij-laatste-32-bekijk-hier-het-resterende-programma-van-tweede-ronde~a67d3fee/",
-"datum": "2026-12-20T22:45+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Doets hoopt stiekem op WK-exit Littler en bijt van zich af na ‘mysterieuze’ teksten: ‘Moet ik dan liegen?’",
-"lead": "Kevin Doets ligt op koers voor de gedroomde vierde ronde tegen Luke ‘The Nuke’ Littler. De Nederlander én de wereldkampioen wonnen zondag, waardoor er nog één horde is voor een clash tussen de twee op het WK darts. Doets kwam ook terug op zijn problemen uit de eerste ronde: „Ik hoef niet te zeggen w…",
-"link": "https://www.ad.nl/darts/doets-hoopt-stiekem-op-wk-exit-littler-en-bijt-van-zich-af-na-mysterieuze-teksten-moet-ik-dan-liegen~a36566b7/",
-"datum": "2026-12-20T22:44+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "WK darten: Jermaine Wattimena en Kevin Doets naar derde ronde, Beau Greaves stunt opnieuw met waanzinnige comeback, ook Luke Littler verder",
-"lead": "Jermaine Wattimena en Kevin Doets hebben zich zondagavond verzekerd van een plaats in de derde ronde op het WK darten. In Londen was Doets de Engelsman Connor Scutt met 3-1 de baas, Wattimena klopte Ricky Evans met 3-0.",
-"link": "https://www.telegraaf.nl/sport/darts/wk-darten-jermaine-wattimena-en-kevin-doets-naar-derde-ronde-beau-greaves-stunt-opnieuw-met-waanzinnige-comeback-ook-luke-littler-verder/166548958.html",
-"datum": "2026-12-20T22:40+00:00",
-"bron": "rss"
-},
-{
-"medium": "NOS",
-"kop": "Thaise politie vindt 120 gevangengezette migranten op onbewoond eiland",
-"lead": "De Thaise politie heeft op een onbewoond eiland voor de kust van Thailand meer dan 120 migranten aangetroffen uit Bangladesh en Myanmar. Volgens Thaise media kwam de politie de mensen op het spoor nadat vrijdag twee mannen uit Bangladesh van het eiland Koh Tao Than waren ontsnapt en naar het vastela…",
-"link": "https://nos.nl/l/2644841",
-"datum": "2026-12-20T22:38+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Drie mensen in Gaza omgekomen bij Israëlische luchtaanval, baby sterft door kou",
-"lead": "Drie mensen zijn zondag om het leven gekomen door Israëlische droneaanvallen in Gaza. Sinds de beëdiging van de nieuwe Israëlische premier Gadi Eisenkot heeft Israël tientallen Palestijnen gedood.",
-"link": "https://www.nu.nl/midden-oostenconflict/6420548/drie-mensen-in-gaza-omgekomen-bij-israelische-luchtaanval-baby-sterft-door-kou.html",
-"datum": "2026-12-20T22:31+01:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-"lead": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
-"link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-"datum": "2026-12-20T22:28+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "LIVE buitenlands voetbal | Real Madrid wint bij Deportivo en brengt achterstand op Barcelona weer terug tot acht punten",
-"lead": "Het hele weekend wordt er ook weer op de buitenlandse velden gevoetbald. Volg de ontwikkelingen in onder andere de Premier League, La Liga, Serie A en Bundesliga hier op de voet.",
-"link": "https://www.telegraaf.nl/sport/voetbal/live-buitenlands-voetbal-real-madrid-wint-bij-deportivo-en-brengt-achterstand-op-barcelona-weer-terug-tot-acht-punten/166501432.html",
-"datum": "2026-12-20T22:20+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Greaves (22) knikkert ook voormalig halvefinalist uit het WK na zinderende comeback: ‘Zit helemaal te trillen’",
-"lead": "Beau Greaves heeft het opnieuw geflikt: de 22-jarige dartster heeft na James Wade ook de Duitser Gabriel Clemens, vier jaar geleden nog halvefinalist op het WK, verslagen. Na Fallon Sherrock is ze nu de tweede vrouw ooit met twee zeges in Ally Pally. „Na een overwinning als deze krijg je toch het ge…",
-"link": "https://www.ad.nl/darts/greaves-22-knikkert-ook-voormalig-halvefinalist-uit-het-wk-na-zinderende-comeback-zit-helemaal-te-trillen~aa74f64b4/",
-"datum": "2026-12-20T22:18+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "AD Voetbalpodcast | ‘PSV is de terechte winterkampioen en als De Bruyne er ook nog bij komt..’",
-"lead": "De winterkampioen 2026 is toch weer PSV. In de laatste speelronde van dit jaar liep de ploeg van Peter Bosz uit op de concurrentie. Ajax verspeelde punten in Deventer en ook Heerenveen liet punten liggen bij Utrecht. In de AD Voetbalpodcast bespreken Etienne Verhoeff en Mikos Gouka het voetbalweeken…",
-"link": "https://www.ad.nl/voetbal/ad-voetbalpodcast-psv-is-de-terechte-winterkampioen-en-als-de-bruyne-er-ook-nog-bij-komt~a42af5cd9/",
-"datum": "2026-12-20T22:15+00:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Dartster Beau Greaves dendert door op WK, ook gemaskerde Luke Littler wint",
-"lead": "Beau Greaves heeft zondag de derde ronde van het WK darts bereikt. De Engelse speelster versloeg Gabriel Clemens dankzij een sensationele comeback: 3-2. Ook titelverdediger Luke Littler boekte een overwinning. Hij had een opvallende opkomst.",
-"link": "https://www.nu.nl/darts/6420551/dartster-beau-greaves-dendert-door-op-wk-ook-gemaskerde-luke-littler-wint.html",
-"datum": "2026-12-20T22:00+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "The case for a Canadian-led multilateral defence bank",
-"lead": "The new institution will help thousands of smaller military contractors, argue the finance ministers of Canada and Luxembourg.",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/the-case-for-a-canadian-led-multilateral-defence-bank-a4944131",
-"datum": "2026-12-20T22:00+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "Influencers promoten hun prikpennen in posts over ‘medisch afvallen’. Wanneer wordt het delen van persoonlijke verhalen verboden reclame?",
-"lead": "Langs de randen van de wet maken influencers reclame voor afslanktrajecten die ze volgen bij commerciële zorgaanbieders. Volgens experts blijft dat niet zonder gezondheidsrisico’s. „Dat gesprek hoort in de spreekkamer, niet in een reclame.”",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/influencers-promoten-hun-prikpennen-in-posts-over-medisch-afvallen-wanneer-wordt-het-delen-van-persoonlijke-verhalen-verboden-reclame-a4943603",
-"datum": "2026-12-20T22:00+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Koploper PSV profiteert optimaal van misstap Ajax met magere zege op PEC",
-"lead": "PSV heeft zondag de koppositie in de Eredivisie verstevigd. De ploeg van trainer Peter Bosz won met 1-0 van PEC Zwolle. Ricardo Pepi maakte het enige doelpunt van de wedstrijd.",
-"link": "https://www.nu.nl/voetbal/6420546/koploper-psv-profiteert-optimaal-van-misstap-ajax-met-magere-zege-op-pec.html",
-"datum": "2026-12-20T21:53+01:00",
-"bron": "rss"
-},
-{
-"medium": "NOS",
-"kop": "Spoor tussen Coevorden en Bad Bentheim hersteld na sabotage, dienstregeling normaal",
-"lead": "Na een week van vertragingen en uitgevallen treinen rijden vanaf morgenochtend de treinen op het traject tussen Coevorden en Bad Bentheim in Duitsland weer volgens de dienstregeling. De Duitse spoorvervoerder Bentheimer Eisenbahn laat weten dat de schade langs het spoor, die door sabotage was ontsta…",
-"link": "https://nos.nl/l/2644831",
-"datum": "2026-12-20T21:49+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "Twee Kamerleden Groep Markuszower verlaten fractie en stappen over naar partij van Mona Keijzer",
-"lead": "Eerst stapten Shanna Schilder en Tamara ten Hove over van de PVV naar de Groep Markuszower. Nu volgt hun overstap naar de nieuwe partij van Mona Keijzer. Volgens de twee slaat de Groep Markuszower „een richting in die de onze niet is”.",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/twee-kamerleden-groep-markuszower-verlaten-fractie-en-stappen-over-naar-partij-van-mona-keijzer-a4944228",
-"datum": "2026-12-20T21:47+01:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Valentijn Driessen ’vlucht’ uit Dubai voor Jake Paul: ’Ik hoef dat niet mee te maken’",
-"lead": "Valentijn Driessen gaat de kerst in Dubai vieren. Hij is daar gelijktijdig met Jake Paul, die daar op Kerstavond zal boksen tegen Cedric Doumbé. De Amerikaan hoeft echter niet te rekenen op de komst van Driessen.",
-"link": "https://www.telegraaf.nl/video/valentijn-driessen-vlucht-uit-dubai-voor-jake-paul-ik-hoef-dat-niet-mee-te-maken/166550177.html",
-"datum": "2026-12-20T21:28+00:00",
-"bron": "rss"
-},
-{
-"medium": "AP",
-"kop": "Watkins sparks No. 4 USC to 82-75 win over No. 16 Duke in Players Era showcase",
-"lead": "JuJu Watkins had 31 points and 10 rebounds and No. 4 USC beat No. 16 Duke 82-75 on Sunday night in the Players Era women’s showcase.Watkins was the 2025 AP Player of the Year.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fplayers-era-duke-usc-score-c1e84b731cefa448b36c20b3e5987530&c=9341510682463541827&mkt=en-us",
-"datum": "2026-12-20T21:27+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
-"lead": "Asian markets have advanced after U.S. stocks closed out last week with a 3-day rally. U.S. futures were little changed and oil prices gained.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fstocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2&c=17372340807861131666&mkt=en-us",
-"datum": "2026-12-20T21:19+00:00",
-"bron": "bing"
-},
-{
-"medium": "NU.nl",
-"kop": "Twee Kamerleden verlaten Groep Markuszower en voegen zich bij Mona Keijzer",
-"lead": "Mona Keijzer krijgt er twee zetels bij in de Tweede Kamer. Shanna Schilder en Tamara ten Hove stappen uit Groep Markuszower en nemen hun zetels mee naar de kersverse partij van Keijzer.",
-"link": "https://www.nu.nl/politiek/6420547/twee-kamerleden-verlaten-groep-markuszower-en-voegen-zich-bij-mona-keijzer.html",
-"datum": "2026-12-20T21:17+01:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "What will the end of the UN mission in Lebanon mean?",
-"lead": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-"link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-"datum": "2026-12-20T21:16+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Test Volvo EX60: ruim, comfortabel en ideale caravantrekker",
-"lead": "Nadat recente modellen als de EX30 en EX90 missers vertoonden die je bij Volvo niet verwacht, is bij de EX60 goed nagedacht om er een hele goede auto van te maken.",
-"link": "https://www.ad.nl/auto/test-volvo-ex60-ruim-comfortabel-en-ideale-caravantrekker~ad31e3be/",
-"datum": "2026-12-20T21:15+00:00",
-"bron": "rss"
-},
-{
-"medium": "NOS",
-"kop": "Twee Kamerleden Groep Markuszower stappen over naar Keijzer",
-"lead": "De Kamerleden Shanna Schilder en Tamara ten Hove verlaten de fractie van de Groep Markuszower en stappen over naar de partij van Mona Keijzer. Ze vinden de koers van de Groep Markuszower te wisselend en de fractie niet stabiel. Samen met vijf andere Kamerleden stapten Schilder en Ten Hove begin dit …",
-"link": "https://nos.nl/l/2644829",
-"datum": "2026-12-20T21:12+01:00",
-"bron": "rss"
-},
-{
-"medium": "Reuters",
-"kop": "Marie-Hélène Tremblay",
-"lead": "Marie-Hélène leads the firm’s Tax Disputes Resolution and Commodity Taxes group. She assists clients in avoiding tax litigation, as well as in navigating audits and objection processes before Revenu ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fpractical-law-the-journal%2fauthors%2fmarie-helene-tremblay%2f&c=14072845975565139076&mkt=en-us",
-"datum": "2026-12-20T21:10+00:00",
-"bron": "bing"
-},
-{
-"medium": "NU.nl",
-"kop": "Video | Kevin Doets gooit net geen negendarter door gemiste dubbel 12",
-"lead": "",
-"link": "https://www.nu.nl/333422/video/kevin-doets-gooit-net-geen-negendarter-door-gemiste-dubbel-12.html",
-"datum": "2026-12-20T21:09+01:00",
-"bron": "rss"
-},
-{
-"medium": "de Volkskrant",
-"kop": "Thaise politie vindt Rohingya en andere migranten die door smokkelaars vast werden gehouden",
-"lead": "",
-"link": "https://www.volkskrant.nl/buitenland/thaise-politie-vindt-rohingya-en-andere-migranten-die-door-smokkelaars-vast-werden-gehouden~bf316225/",
-"datum": "2026-12-20T21:09+00:00",
-"bron": "rss"
-},
-{
-"medium": "NOS",
-"kop": "Twee doden in Iran door ontploffende auto, staatsmedia spreken van liquidatie",
-"lead": "In de Iraanse hoofdstad Teheran zijn twee doden gevallen door een exploderende pick-uptruck. Het is nog onduidelijk hoe het voertuig vanmorgen tot ontploffing is gekomen, noch of er sprake is geweest van opzet. In Iraanse media gaan tegenstrijdige berichten rond over de explosie. Het was een gericht…",
-"link": "https://nos.nl/l/2644828",
-"datum": "2026-12-20T21:06+01:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Klimaatactivisten besmeuren winkelcentrum en demonstreren in onderbroek",
-"lead": "Actievoerders van Extinction Rebellion hebben zondagmiddag voor opschudding gezorgd in The Mall of the Netherlands in Leidschendam. Bij kledingwinkel Cotton Club smeerden demonstranten nep-olie uit en namen zij in hun ondergoed plaats voor de ingang. Met de actie willen zij aandacht vragen voor de v…",
-"link": "https://www.telegraaf.nl/video/klimaatactivisten-besmeuren-winkelcentrum-en-demonstreren-in-onderbroek/166550406.html",
-"datum": "2026-12-20T21:02+00:00",
-"bron": "rss"
-},
-{
-"medium": "Reuters",
-"kop": "OpenAI faces harsher demands from lenders, FT reports",
-"lead": "OpenAI's lenders are imposing stricter criteria on the company amid rising concerns ​about the ChatGPT maker's creditworthiness, the Financial Times ‌reported on Sunday, citing people familiar with ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fbusiness%2ffinance%2fopenai-faces-harsher-demands-lenders-ft-reports-2026-12-20%2f&c=12163179705852601407&mkt=en-us",
-"datum": "2026-12-20T21:02+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "Nvidia to help develop research centre with Israel's Sheba medical center",
-"lead": "Israel's Sheba Medical Center said on Sunday it was ​teaming up with Nvidia to establish ‌a research centre in southern Israel that will develop artificial intelligence models to ​predict health and ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fbusiness%2fhealthcare-pharmaceuticals%2fnvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20%2f&c=11219561441630236222&mkt=en-us",
-"datum": "2026-12-20T21:02+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Key partner in Malaysia Anwar’s government pulls support, ministers to resign in major blow",
-"lead": "A key partner in Malaysian Prime Minister Anwar Ibrahim’s unity government has withdrawn its support, dealing a major blow to his ruling alliance.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fmalaysia-anwar-partner-withdraw-0808ff89a3b66483c08d2ddfe1ddcb8c&c=13749794252657209656&mkt=en-us",
-"datum": "2026-12-20T21:02+00:00",
-"bron": "bing"
-},
-{
-"medium": "NOS",
-"kop": "Houthi's bestoken doelen in Saudi-Arabië en raken gasbedrijf",
-"lead": "Bij een droneaanval in Jeddah in Saudi-Arabië is een gasbedrijf geraakt. De aanval wordt geclaimd door de Houthi's, de sjiitische gewapende groepering die in grote delen van Jemen aan de macht is. De aanval was gericht op Khazeen Gas Co, een bedrijf dat gespecialiseerd is in de opslag van gas. Het i…",
-"link": "https://nos.nl/l/2644826",
-"datum": "2026-12-20T21:01+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Kevin Doets bereikt derde ronde WK darts na missen dubbel 12 voor negendarter",
-"lead": "Kevin Doets heeft zondag de derde ronde van het WK darts in Londen bereikt. De Nederlander miste de dubbel 12 om een negendarter te gooien, maar won desondanks van Connor Scutt.",
-"link": "https://www.nu.nl/darts/6420544/kevin-doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.html",
-"datum": "2026-12-20T21:01+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Doets bereikt derde ronde WK darts na missen dubbel 12 voor negendarter",
-"lead": "Kevin Doets heeft zondag de derde ronde van het WK darts in Londen bereikt. De Nederlander miste de dubbel 12 om een negendarter te gooien, maar won wel van Connor Scutt.",
-"link": "https://www.nu.nl/darts/6420544/doets-bereikt-derde-ronde-wk-darts-na-missen-dubbel-12-voor-negendarter.html",
-"datum": "2026-12-20T21:01+01:00",
-"bron": "rss"
-},
-{
-"medium": "AP",
-"kop": "Paul McCartney gets real about his post-Beatles era in Grammy-nominated documentary ‘Man on the Run’",
-"lead": "Man on the Run” covers just McCartney's post-Beatles decade, shedding new light on one of the world's most famous people.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fpaul-mccartney-man-on-run-documentary-be63ccfde9a0f04785bb491789f00c6a&c=3255322649367179452&mkt=en-us",
-"datum": "2026-12-20T21:01+00:00",
-"bron": "bing"
-},
-{
-"medium": "AD",
-"kop": "Test Mercedes-Benz GLC: ruim, snel en comfortabel",
-"lead": "De nieuwe Mercedes GLC is de opvolger van de EQC. De volledig als elektrische auto ontworpen SUV blijkt een reus van een auto. Hij is langer dan de BMW iX3 en Audi Q6.",
-"link": "https://www.ad.nl/auto/test-mercedes-benz-glc-ruim-snel-en-comfortabel~a485f23d/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "In ‘Wuthering Heights’ staan de acteurs op standje tien. Dat is véél, maar ook indrukwekkend",
-"lead": "",
-"link": "https://www.trouw.nl/cultuur-media/in-wuthering-heights-staan-de-acteurs-op-standje-tien-dat-is-veel-maar-ook-indrukwekkend~b6b5ef80/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Oekraïners beleven vijfde kerst in de opvang. ‘Hoe kun je leven als je niet in de toekomst gelooft?’",
-"lead": "",
-"link": "https://www.trouw.nl/religie-filosofie/oekrainers-beleven-vijfde-kerst-in-de-opvang-hoe-kun-je-leven-als-je-niet-in-de-toekomst-gelooft~be559ea3/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "‘Advent is een uitnodiging om te vertragen’, zegt predikant Hanneke Ouwerkerk",
-"lead": "",
-"link": "https://www.trouw.nl/religie-filosofie/advent-is-een-uitnodiging-om-te-vertragen-zegt-predikant-hanneke-ouwerkerk~b639b947/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Het gaat beter met de zwarte kaaiman. De lokale bevolking in de Amazone mag weer jagen",
-"lead": "",
-"link": "https://www.trouw.nl/duurzaamheid-economie/het-gaat-beter-met-de-zwarte-kaaiman-de-lokale-bevolking-in-de-amazone-mag-weer-jagen~bdb80734/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "5 miljoen kilometer dichter bij de zon",
-"lead": "",
-"link": "https://www.trouw.nl/duurzaamheid-economie/5-miljoen-kilometer-dichter-bij-de-zon~bf5cd698/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Architect David Gianotten (OMA) ziet de invloed van winkelcentra overal opduiken: ‘We zijn heel erg vermalled’",
-"lead": "",
-"link": "https://www.trouw.nl/duurzaamheid-economie/architect-david-gianotten-oma-ziet-de-invloed-van-winkelcentra-overal-opduiken-we-zijn-heel-erg-vermalled~b242b7f0/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Frank de Wit stopt definitief met topjudo: ‘Een paar keer omvallen leidde toch tot iets positiefs’",
-"lead": "",
-"link": "https://www.trouw.nl/sport/frank-de-wit-stopt-definitief-met-topjudo-een-paar-keer-omvallen-leidde-toch-tot-iets-positiefs~b698b1d1/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "‘Miljardairs kunnen een einde maken aan dakloosheid’",
-"lead": "",
-"link": "https://www.trouw.nl/opinie/lezersreacties-miljardairs-kunnen-een-einde-maken-aan-dakloosheid~bf0debdd/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Laten we niet alleen somberen over gratis kinderopvang",
-"lead": "",
-"link": "https://www.trouw.nl/opinie/laten-we-niet-alleen-somberen-over-gratis-kinderopvang~b7c34fca/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "De psychiatrie heeft zelf een aandachtstekort",
-"lead": "",
-"link": "https://www.trouw.nl/opinie/opinie-de-psychiatrie-heeft-zelf-een-aandachtstekort~b03d00e61/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Welke taalkundige bron is de beste?",
-"lead": "",
-"link": "https://www.trouw.nl/cultuur-media/welke-taalkundige-bron-is-de-beste~b48472de/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Vechten, vuur stoken en rijden onder invloed: Defensie wil alcoholmisbruik onder militairen aan banden leggen",
-"lead": "",
-"link": "https://www.trouw.nl/binnenland/vechten-vuur-stoken-en-rijden-onder-invloed-defensie-wil-alcoholmisbruik-onder-militairen-aan-banden-leggen~be2cd320/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Gevolg van al die datalekken: online-oplichting neemt grote vlucht",
-"lead": "",
-"link": "https://www.trouw.nl/binnenland/gevolg-van-al-die-datalekken-online-oplichting-neemt-grote-vlucht~b7631e8c/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "De macht van AI-pooiers blijft maar toenemen, dus hebben we een offensief nodig",
-"lead": "",
-"link": "https://www.trouw.nl/opinie/de-macht-van-ai-pooiers-blijft-maar-toenemen-dus-hebben-we-een-offensief-nodig~bf156ce5d/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Nynke Cuperus (1947-2026) moderniseerde nooit, maar boerde zoals haar voorouders dat hadden gedaan",
-"lead": "",
-"link": "https://www.trouw.nl/verdieping/nynke-cuperus-1947-2026-moderniseerde-nooit-maar-boerde-zoals-haar-voorouders-dat-hadden-gedaan~bdc41c95/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "De winsterselectie: Bad Bunny zet de VS op scherp",
-"lead": "NRC Vandaag is met vakantie, maar we zijn niet helemaal weg. Deze week hoor je de winterselectie: zes van onze beste afleveringen van afgelopen jaar. Deze aflevering kwam eerder uit op 7 februari.Bad ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7b2c6d4ae3b32263a30b52439f&url=https%3a%2f%2fwww.nrc.nl%2fnieuws%2f2026%2f12%2f21%2fde-winsterselectie-bad-bunny-zet-de-vs-op-scherp-a4944239&c=17417516165953492154&mkt=en-us",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Phipps scores 20 to help Nevada beat Loyola Chicago 89-86 in OT for 9th straight victory",
-"lead": "Styles Phipps scored 20 points, including four in overtime, and Nevada beat Loyola Chicago 89-86 at the Texas Legends Classic for its ninth straight victory.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fmens-college-basketball-college-basketball-nevada-general-news-college-sports-b9ed64de4ecc0d9139e0f1df8868dc2c&c=17636839113245095938&mkt=en-us",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-"lead": "On Thursday, both Eisenkot and new Israeli Defense Minister Avigdor Lieberman met with the head of the U.S. military’s Central Command, Adm. Brad Cooper, about Iran and other issues.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fisrael-eisenkot-trump-meeting-florida-gaza-iran-17e3e9f318774927f2a19b21ecb55fc3&c=14985854411671226356&mkt=en-us",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Final arguments are next in New York hate crime trial that could lead to the death penalty",
-"lead": "A jury in New York is returning to court to hear closing arguments in a trial that could lead to the federal death penalty for a man who admits killing 10 people because they were Black.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fpayton-gendron-buffalo-death-penalty-ba64b0b0eaa8f56470898590e1f6c314&c=14063890887865673431&mkt=en-us",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "bing"
-},
-{
-"medium": "Trouw",
-"kop": "Vechten, vandalisme en rijden onder invloed: Defensie wil alcoholmisbruik onder militairen aan banden leggen",
-"lead": "",
-"link": "https://www.trouw.nl/binnenland/vechten-vandalisme-en-rijden-onder-invloed-defensie-wil-alcoholmisbruik-onder-militairen-aan-banden-leggen~be2cd320/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Nog even volhouden: de allerdonkerste dag van het jaar is al achter de rug",
-"lead": "",
-"link": "https://www.trouw.nl/nieuws/nog-even-volhouden-de-allerdonkerste-dag-van-het-jaar-is-al-achter-de-rug~bc33de86/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Even de hele wereld zien in een ei in je handpalm",
-"lead": "",
-"link": "https://www.trouw.nl/binnenland/even-de-hele-wereld-zien-in-een-ei-in-je-handpalm~bc75eb1b/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "We zijn in de winter 5 miljoen kilometer dichter bij de zon. Waarom is het dan gemiddeld kouder?",
-"lead": "",
-"link": "https://www.trouw.nl/duurzaamheid-economie/we-zijn-in-de-winter-5-miljoen-kilometer-dichter-bij-de-zon-waarom-is-het-dan-gemiddeld-kouder~bf5cd698/",
-"datum": "2026-12-20T21:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Koppositie voor PSV, Feyenoord volgt op 15 punten: dit is de ranglijst in de winterstop",
-"lead": "Koploper PSV kan zondagavond tegen PEC Zwolle profiteren van puntenverlies van Ajax in de VriendenLoterij Eredivisie. Ajax bleef bij Go Ahead Eagles steken op 0-0 en volgt op 2 punten. SC Heerenveen gaat als verrassende nummer 3 de winterstop in. Feyenoord verloor thuis met 1-4 van FC Twente en blij…",
-"link": "https://www.ad.nl/voetbal/koppositie-voor-psv-feyenoord-volgt-op-15-punten-dit-is-de-ranglijst-in-de-winterstop~a5ebff08/",
-"datum": "2026-12-20T20:55+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Winterkampioen PSV boekt magere zege op PEC en profiteert van uitglijder Ajax",
-"lead": "Overdreven soepel ging het niet, maar PSV heeft zichzelf wel getrakteerd op een fraai kerstcadeau. De Eindhovenaren vochten zich voorbij PEC Zwolle (1-0), pakten wederom de wintertitel én vergrootten de voorsprong op naaste belager Ajax.",
-"link": "https://www.ad.nl/voetbal/winterkampioen-psv-boekt-magere-zege-op-pec-en-profiteert-van-uitglijder-ajax~a9999ff4/",
-"datum": "2026-12-20T20:53+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "PSV vergroot op valreep voorsprong op achtervolgers dankzij neusje voor de goal van Ricardo Pepi",
-"lead": "Het neusje voor de goal van Ricardo Pepi heeft PSV aan de winst geholpen in de laatste wedstrijd van 2026, thuis tegen PEC Zwolle. Na een stroeve eerste helft was het de Amerikaan die matchwinnaar werd en daarmee andermaal zijn grote waarde bewees (1-0).",
-"link": "https://www.telegraaf.nl/sport/voetbal/psv-vergroot-op-valreep-voorsprong-op-achtervolgers-dankzij-neusje-voor-de-goal-van-ricardo-pepi/166528046.html",
-"datum": "2026-12-20T20:53+00:00",
-"bron": "rss"
-},
-{
-"medium": "AP",
-"kop": "Lions vencen 27-24 a Vikings gracias a su defensiva y empatan en el liderato de la NFC Norte",
-"lead": "Detroit logró siete capturas y dos intercepciones y Jahmyr Gibbs corrió para 133 yardas y dos touchdowns, para que los Lions vencieran el domingo 27-24 a los Vikings de Minnesota para empatar en el ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2flions-detroit-vikings-minnesota-gibbs-30afb0bc7a66035d5cdaa62a61d84073&c=12830329711558949342&mkt=en-us",
-"datum": "2026-12-20T20:51+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Frankie Valli, Four Seasons leader with enduring falsetto and ‘Jersey Boys’ inspiration, dies at 92",
-"lead": "Frankie Valli, the high-pitched frontman of the Four Seasons who branded such rock ’n’ roll standards as “Sherry” and “Big Girls Don’t Cry” with his piercing falsetto and remained a popular ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2ffrankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8&c=713690567185879539&mkt=en-us",
-"datum": "2026-12-20T20:49+00:00",
-"bron": "bing"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-"lead": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-"datum": "2026-12-20T20:47+00:00",
-"bron": "rss"
-},
-{
-"medium": "Reuters",
-"kop": "Eurostar reports data security incident involving supplier app",
-"lead": "High-speed rail operator ​Eurostar on ‌Sunday said a data ​security ​incident involving a ⁠supplier app ​had taken ​place on December 17.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2ftechnology%2feurostar-reports-data-security-incident-involving-supplier-app-2026-12-20%2f&c=7120146706053368334&mkt=en-us",
-"datum": "2026-12-20T20:44+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales",
-"lead": "Alphabet , Google's parent company, reported paying just $362 million in income tax across the European Union outside Ireland in 2025, despite generating around $100 billion ​in European sales.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fbusiness%2fmedia-telecom%2falphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20%2f&c=2289245899871271335&mkt=en-us",
-"datum": "2026-12-20T20:44+00:00",
-"bron": "bing"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Local New York governments sue Trump over Lake Ontario name change",
-"lead": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-"link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-"datum": "2026-12-20T20:40+00:00",
-"bron": "rss"
-},
-{
-"medium": "Reuters",
-"kop": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-"lead": "President ​Volodymyr Zelenskiy thanked Canada on ‌Sunday for a decision that he said would enable Ukraine to secure ​around $3.15 billion in support ​for its 2027 budget.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2famericas%2fukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20%2f&c=8127664900541351690&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-"lead": "A bulk carrier and a tanker were ​struck by unknown projectiles in separate ‌incidents in the Strait of Hormuz, causing fires on board both vessels, the ​United Kingdom Maritime Trade Operations ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2fmiddle-east%2fbulk-carrier-struck-by-projectile-strait-hormuz-ukmto-says-2026-12-20%2f&c=10205731970940084517&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
-"lead": "BEIRUT - Streams of Hezbollah supporters flocked to Beirut on Sunday, filling the main squares near cabinet's headquarters in the ‌largest anti-government rally yet organized by the Lebanese armed ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2fmiddle-east%2fhezbollah-stages-largest-anti-government-rally-yet-beirut-2026-12-20%2f&c=1648225802972031800&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress",
-"lead": "The US Senate refused on Sunday to advance legislation setting defense policy for the coming ​year, despite Republican leaders' attempts to pass the measure before ‌Democrats take control of Congress ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2fus%2fus-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20%2f&c=9910733972833470087&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "Families prepare for worst as India coal mine rescue enters final phase",
-"lead": "Indian army divers joined rescuers searching for coal miners on Sunday in the last leg of operations, a ​week after a huge explosion killed 50, with little chance of ‌finding any survivors.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2findia%2farmy-divers-join-india-coal-mine-rescue-scant-hope-survivors-week-2026-12-20%2f&c=10751347035931996330&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
-"lead": "The Saudi-led ​coalition ‌said on ​Monday ​that Yemen's Iran-aligned ⁠Houthis ​had ​attacked a pier ​at ​the Jazan City ‌for ⁠Primary and Downstream ​Industries ​port ⁠in ​southern ​Saudi ⁠Arabia.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2fmiddle-east%2fsaudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20%2f&c=10165005946076229544&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "Reuters",
-"kop": "India and Pakistan summon diplomats over border gunfire incident",
-"lead": "India's foreign ​ministry ‌said on Sunday ​it ​had summoned ⁠a ​senior diplomat ​from Pakistan's High ​Commission ​over what it ‌said ⁠was an infiltration ​along ​the ⁠two countries' ​border.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7e1e7d4b50898d126525f57d5b&url=https%3a%2f%2fwww.reuters.com%2fworld%2findia%2findia-summons-pakistan-diplomat-over-border-incident-2026-12-20%2f&c=18094937120397742241&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-"lead": "Detroit had seven sacks and two interceptions and Jahmyr Gibbs rushed for 133 yards and two touchdowns as the Lions beat the Minnesota Vikings 27-24 to move into a tie for first place in the NFC North ...",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2flions-vikings-score-89a5da62e1c2dcfc54174f4d02560771&c=16063508703098559936&mkt=en-us",
-"datum": "2026-12-20T20:39+00:00",
-"bron": "bing"
-},
-{
-"medium": "AP",
-"kop": "Cowboys quedan eliminados de playoffs tras otro bochorno defensivo",
-"lead": "Los Cowboys de Dallas dejaron el sur de California en agosto después del campamento de entrenamiento, pensando que podían competir por el Super Bowl tras haber corregido una defensa endeble.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fcowboys-dallas-rams-los-angeles-prescott-6c67583abb8294362128d2ffcd105888&c=17271753966591947955&mkt=en-us",
-"datum": "2026-12-20T20:38+00:00",
-"bron": "bing"
-},
-{
-"medium": "AD",
-"kop": "Ipswich Town ontslaat trainer O’Neil, al zeven Serie A-coaches die de kerst niet haalden",
-"lead": "De transfermarkt gaat op 1 januari weer open, maar geruchten zijn er al genoeg. Volg al het transfernieuws hier.",
-"link": "https://www.ad.nl/voetbal/ipswich-town-ontslaat-trainer-oneil-al-zeven-serie-a-coaches-die-de-kerst-niet-haalden~abfbf81f/",
-"datum": "2026-12-20T20:26+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "‘Dit is een geweldige start van mijn seizoen’: Mathieu van der Poel declasseert concurrentie in Koksijde",
-"lead": "Vooraf noemde hij het ‘een van de mooiste crossen van de kalender’. Mathieu van der Poel bezorgde andermaal zijn concurrenten een moeilijke middag. Net als bij de vrouwen - waar Sara Casasola glansrijk wist te winnen - was het verschil tussen de nummer één en twee gigantisch in Koksijde.",
-"link": "https://www.ad.nl/wielrennen/dit-is-een-geweldige-start-van-mijn-seizoen-mathieu-van-der-poel-declasseert-concurrentie-in-koksijde~ae0ad39e/",
-"datum": "2026-12-20T20:25+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Who is Iran’s new oil minister, Hamid Bovard?",
-"lead": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
-"link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-"datum": "2026-12-20T20:19+00:00",
-"bron": "rss"
-},
-{
-"medium": "AP",
-"kop": "It’s displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
-"lead": "The Mississippian sphere of influence stretched through much of the eastern half of what is now the United States, with rivers connecting separate villages that grew corn and shared traditional art.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7ea3d9437bb1a2935d8f4fee30&url=https%3a%2f%2fapnews.com%2farticle%2fwinter-solstice-native-americans-indiana-mounds-737bd827cd36c55c119cad5fa4cd7cc6&c=13664706497644662732&mkt=en-us",
-"datum": "2026-12-20T20:17+00:00",
-"bron": "bing"
-},
-{
-"medium": "Trouw",
-"kop": "Twee Markuszower-Kamerleden stappen over naar Keijzer",
-"lead": "",
-"link": "https://www.trouw.nl/politiek/twee-markuszower-kamerleden-stappen-over-naar-keijzer~bc299ee2/",
-"datum": "2026-12-20T20:16+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Svetlana werd hét gezicht van de oppositie in Belarus, echtgenoot Sergej keert zich nu fel tegen haar en wil geen rol in de schaduw",
-"lead": "Een bijzondere ruzie verdeelt de oppositie van Belarus. Svetlana Tichanovskaja, al zes jaar lang hét gezicht van de politieke strijd tegen de Belarussische dictator Aleksandr Loekasjenko, wordt fel aangevallen door niemand minder dan haar eigen man. Sergej Tichanovski zat vijf jaar lang vast en weig…",
-"link": "https://www.ad.nl/buitenland/svetlana-werd-het-gezicht-van-de-oppositie-in-belarus-echtgenoot-sergej-keert-zich-nu-fel-tegen-haar-en-wil-geen-rol-in-de-schaduw~a6e3c1c4/",
-"datum": "2026-12-20T20:15+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Jonkies floreren, aankopen vallen tegen: de lichtpunten en tegenvallers bij Ajax",
-"lead": "Ajax sloot het kalenderjaar 2026 af met een teleurstellend 0-0 gelijkspel tegen Go Ahead Eagles. In de Adelaarshorst kwamen de lichtpunten (👍) en tegenvallers (👎) van het eerste half jaar onder trainer Míchel (en technisch directeur Jordi Cruijff) aan het licht.",
-"link": "https://www.ad.nl/voetbal/jonkies-floreren-aankopen-vallen-tegen-de-lichtpunten-en-tegenvallers-bij-ajax~a05715cc2/",
-"datum": "2026-12-20T20:15+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "GTA 6 per direct verboden door het Iraanse regime: ’Seks, drugs en onconventionele relaties in game’",
-"lead": "GTA 6 is vanaf zondag formeel verboden in Iran. Het islamitische regime heeft een verbod uitgevaardigd op verkoop en online verspreiding van de game.",
-"link": "https://www.telegraaf.nl/buitenland/gta-6-per-direct-verboden-door-het-iraanse-regime-seks-drugs-en-onconventionele-relaties-in-game/166538539.html",
-"datum": "2026-12-20T20:06+00:00",
-"bron": "rss"
-},
-{
-"medium": "de Volkskrant",
-"kop": "Twee Kamerleden van Groep Markuszower stappen over naar Keijzer",
-"lead": "",
-"link": "https://www.volkskrant.nl/politiek/twee-kamerleden-van-groep-markuszower-stappen-over-naar-keijzer~b33581f8/",
-"datum": "2026-12-20T20:05+00:00",
-"bron": "rss"
-},
-{
-"medium": "BBC",
-"kop": "'Dunesday' helps smash US box office record with $465m weekend",
-"lead": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-"link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-"datum": "2026-12-20T20:05+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "LIVE Eredivisie | Kan PSV met invaller Sam Lammers na rust de ban breken tegen PEC Zwolle?",
-"lead": "Koploper PSV sluit het Eredivisie-weekend af tegen PEC Zwolle en kan na het gelijkspel van Ajax goede zaken doen. Volg het duel vanaf 20.00 uur via ons liveblog.",
-"link": "https://www.telegraaf.nl/sport/voetbal/live-eredivisie-kan-psv-met-invaller-sam-lammers-na-rust-de-ban-breken-tegen-pec-zwolle/166528046.html",
-"datum": "2026-12-20T20:04+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "LIVE WK darten | Kan Beau Greaves opnieuw stunten? Later op de avond ook Luke Littler en Jermaine Wattimena in actie",
-"lead": "Het WK darten nadert het einde van de eerste ronde. Zondag worden de eerste acht partijen in de eerste ronde gespeeld. Kevin Doets en Jeremain Wattimena komen deze avond aan de oche. Volg alle ontwikkelingen en partijen hier op de voet via ons liveblog.",
-"link": "https://www.telegraaf.nl/sport/darts/live-wk-darten-kan-beau-greaves-opnieuw-stunten-later-op-de-avond-ook-luke-littler-en-jermaine-wattimena-in-actie/166454487.html",
-"datum": "2026-12-20T20:04+00:00",
-"bron": "rss"
-},
-{
-"medium": "FD",
-"kop": "Misstanden op Schiphol bij Emirates-dochter Dnata",
-"lead": "Begin je dag met de podcast Dagkoers van Het Financieele Dagblad. Binnen een kwartier brengen we je op de hoogte van wat er speelt in de wereld van het FD.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7b40104b499324ed3f9f2f55f8&url=https%3a%2f%2ffd.nl%2feconomie%2f1623376%2fmisstanden-op-schiphol-bij-emirates-dochter-dnata&c=3957143666932914630&mkt=en-us",
-"datum": "2026-12-20T20:03+00:00",
-"bron": "bing"
-},
-{
-"medium": "Al Jazeera",
-"kop": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-"lead": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
-"link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-"datum": "2026-12-20T20:01+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "LIVE WK Darts | Kevin Doets wint en gooit bijna een 9-darter, later Wattimena en Littler",
-"lead": "Het WK Darts dendert door! Vanavond staan er vier potten op het programma met twee Nederlanders. Kevin Doets heeft daar al voor succes gezorgd: hij won van Connor Scutt. Jermaine Wattimena en wereldkampioen Luke Littler komen nog in actie. Volg de hele avond hier live!",
-"link": "https://www.ad.nl/darts/live-wk-darts-kevin-doets-wint-en-gooit-bijna-een-9-darter-later-wattimena-en-littler~a36566b7/",
-"datum": "2026-12-20T20:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "WK darten: Kevin Doets klopt Connor Scutt en plaatst zich voor derde ronde",
-"lead": "Kevin Doets heeft zich verzekerd van een plaats in de derde ronde op het WK darten. In Londen was Doets de Engelsman Connor Scutt met 3-1 de baas.",
-"link": "https://www.telegraaf.nl/sport/darts/wk-darten-kevin-doets-klopt-connor-scutt-en-plaatst-zich-voor-derde-ronde/166548958.html",
-"datum": "2026-12-20T20:00+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Nederlander (31) overleden bij ongeluk door spookrijder (86) in Duitsland",
-"lead": "Een 31-jarige man uit Nederland is zondag om het leven gekomen door een aanrijding met een spookrijder op een snelweg in Duitsland. Een 35-jarige Nederlandse vrouw raakte zeer ernstig gewond. Zij is met een traumahelikopter naar een ziekenhuis gebracht. De spookrijder zelf, een man van 86, overleed …",
-"link": "https://www.telegraaf.nl/binnenland/nederlander-31-overleden-bij-ongeluk-door-spookrijder-86-in-duitsland/166549593.html",
-"datum": "2026-12-20T19:57+00:00",
-"bron": "rss"
-},
-{
-"medium": "Trouw",
-"kop": "Bondscoach Arjan Veurink: ‘Ik sta heel erg open voor meningen, want ik geloof niet in autocratisch leiderschap’",
-"lead": "",
-"link": "https://www.trouw.nl/sport/bondscoach-arjan-veurink-ik-sta-heel-erg-open-voor-meningen-want-ik-geloof-niet-in-autocratisch-leiderschap~bea03170/",
-"datum": "2026-12-20T19:55+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Dies Janse ondanks domper in Deventer: ’Alle vertrouwen dat we met Ajax achterstand op PSV gaan goedmaken’",
-"lead": "Het doelpuntloze gelijkspel van Ajax bij Go Ahead Eagles (0-0) heeft geen negatieve invloed op het kersthumeur van Dies Janse (20). De verdediger kijkt ’redelijk tevreden’ terug op de eerste seizoenshelft. „Persoonlijk was die wel oké. Ik heb redelijk wat minuten mogen maken en laten zien dat ik er …",
-"link": "https://www.telegraaf.nl/sport/voetbal/dies-janse-ondanks-domper-in-deventer-alle-vertrouwen-dat-we-met-ajax-achterstand-op-psv-gaan-goedmaken/166546968.html",
-"datum": "2026-12-20T19:55+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Twee Kamerleden verlaten Groep Markuszower en voegen zich bij Mona Keijzer",
-"lead": "De Tweede Kamerleden Shanna Schilder en Tamara ten Hove stappen over van de Groep Markuszower naar de nieuwe partij van Mona Keijzer. Ze vinden de koers van hun oude fractie ‘onduidelijk en wisselend’.",
-"link": "https://www.ad.nl/politiek/twee-kamerleden-verlaten-groep-markuszower-en-voegen-zich-bij-mona-keijzer~af01ddf8/",
-"datum": "2026-12-20T19:54+00:00",
-"bron": "rss"
-},
-{
-"medium": "de Volkskrant",
-"kop": "Manchester United met rode lantaarn naar de kerstdagen",
-"lead": "",
-"link": "https://www.volkskrant.nl/sport/manchester-united-met-rode-lantaarn-naar-de-kerstdagen~bf666d64/",
-"datum": "2026-12-20T19:53+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Twee afgesplitste PVV’ers stappen uit Fractie Markuszower en sluiten zich aan bij Mona Keijzer",
-"lead": "De Tweede Kamerleden Shanna Schilder en Tamara ten Hove stappen over van de Groep Markuszower naar de nieuwe partij van Mona Keijzer. Ze vinden de koers van hun oude fractie „onduidelijk en wisselend”, schrijven ze in een verklaring die door het team van Keijzer naar buiten is gebracht. Ook hekelen …",
-"link": "https://www.telegraaf.nl/politiek/twee-afgesplitste-pvvers-stappen-uit-fractie-markuszower-en-sluiten-zich-aan-bij-mona-keijzer/166549718.html",
-"datum": "2026-12-20T19:52+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "PSV kan Zwolse muur niet slechten in eerste helft, koploper wil gat met naaste belager Ajax vergroten",
-"lead": "PSV en PEC Zwolle sluiten het eredivisiejaar 2026 af in Eindhoven. Maakt de koploper geen fout tegen de Zwollenaren? Volg het hier live.",
-"link": "https://www.ad.nl/voetbal/psv-kan-zwolse-muur-niet-slechten-in-eerste-helft-koploper-wil-gat-met-naaste-belager-ajax-vergroten~a9999ff4/",
-"datum": "2026-12-20T19:50+00:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "Het Knarrenhof blijkt minder ideëel. Hoe reageren hofjesbewoners? ‘Ik word er wel een beetje zuur van’",
-"lead": "De voorman van stichting Knarrenhof – seniorenwoningen rond een gezamenlijke tuin plus ontmoetingsruimte – heeft altijd benadrukt te werken „zonder winstoogmerk”. Intussen wordt zijn vennootschap steeds vermogender, onthulde NRC . „De genoemde bedragen verbazen me”, klinkt het op het knarrenhof van …",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/het-knarrenhof-blijkt-minder-ideeel-hoe-reageren-hofjesbewoners-ik-word-er-wel-een-beetje-zuur-van-a4944208",
-"datum": "2026-12-20T19:45+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "Protest met dierenknuffels en saucijzenbroodje: werkt de mildere aanpak van dierenactivisten beter?",
-"lead": "Dierenactivisten richten zich de laatste tijd vaker op connectie met vleeseters in plaats van confrontatie. „Maar ik merk dat soms schreeuwen en krijsen ook heel goed werkt.”",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/protest-met-dierenknuffels-en-saucijzenbroodje-werkt-de-mildere-aanpak-van-dierenactivisten-beter-a4944186",
-"datum": "2026-12-20T19:45+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "‘Ik zat te kloten, vond mezelf grappig’, zegt Stijn, die op TikTok een aanslag aankondigde op het Amsterdamse festival Op de Ring",
-"lead": "Stijn (20) wil later voor de klas staan of bij defensie werken. Maar eerst moet de rechter beoordelen of hij tijdens de 750ste verjaardag van Amsterdam heeft gedreigd met een terroristisch misdrijf.",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/ik-zat-te-kloten-vond-mezelf-grappig-zegt-stijn-die-op-tiktok-een-aanslag-aankondigde-op-het-amsterdamse-festival-op-de-ring-a4944103",
-"datum": "2026-12-20T19:45+01:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Valentijn Driessen ziet Ajax geen kampioen worden: ’Een landstitel is een brug te ver’",
-"lead": "De laatste speelronde van de VriendenLoterij Eredivisie voor de winterstop zit er na zondag op. Regerend landskampioen PSV gaat als koploper kerst vieren. Ajax, de nummer twee, liet in Deventer punten liggen tegen Go Ahead Eagles. Valentijn Driessen ziet een zorgelijke tendens in de Nederlandse comp…",
-"link": "https://www.telegraaf.nl/video/valentijn-driessen-ziet-ajax-geen-kampioen-worden-een-landstitel-is-een-brug-te-ver/166549229.html",
-"datum": "2026-12-20T19:45+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "LIVE | Zaporizja onder vuur: minstens vijf doden bij Russische luchtaanvallen",
-"lead": "De Oekraïense bevolking leeft al ruim vier jaar in onzekerheid door de Russische terreur. Vredesgesprekken leverden tot nu toe weinig op, de gevechten gaan door. Volg de laatste ontwikkelingen rond de oorlog in Oekraïne in ons liveblog.",
-"link": "https://www.telegraaf.nl/buitenland/live-zaporizja-onder-vuur-minstens-vijf-doden-bij-russische-luchtaanvallen/166525057.html",
-"datum": "2026-12-20T19:42+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "NHL rouwt om Finse legende Antti Niemi (43): ex-doelman overleden na ongeval in woning",
-"lead": "Voormalig NHL-doelman Antti Niemi, die een cruciale rol speelde bij het winnen van de eerste Stanley Cup-titel voor de Chicago Blackhawks in bijna vijf decennia, is overleden. Hij werd 43 jaar oud. Het overlijden van Niemi werd zondag bevestigd door de Finse club Kiekko-Vantaa, waarvan hij meerderhe…",
-"link": "https://www.telegraaf.nl/sport/nhl-rouwt-om-finse-legende-antti-niemi-43-ex-doelman-overleden-na-ongeval-in-woning/166548442.html",
-"datum": "2026-12-20T19:35+00:00",
-"bron": "rss"
-},
-{
-"medium": "Al Jazeera",
-"kop": "Beirut shooting leaves one person dead after Hezbollah rally",
-"lead": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-"link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-"datum": "2026-12-20T19:32+00:00",
-"bron": "rss"
-},
-{
-"medium": "De Telegraaf",
-"kop": "Chaos in Spaans winkelcentrum: gemaskerde mannen plunderen juwelier",
-"lead": "Bezoekers filmden hoe de overvallers de winkel plunderden. Een beveiliger probeerde tevergeefs in te grijpen. De Catalaanse politie onderzoekt de zaak.",
-"link": "https://www.telegraaf.nl/video/chaos-in-spaans-winkelcentrum-gemaskerde-mannen-plunderen-juwelier/166539783.html",
-"datum": "2026-12-20T19:31+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Ze waren nog kinderen toen Fortuyn werd vermoord, nu volgen ze zijn politieke spoor",
-"lead": "Ze maakten hem nooit bewust mee, maar Pim Fortuyn is hun grote voorbeeld. Drie jonge leiders van lokale partijen uit de regio grepen dit jaar de macht in hun gemeente, geïnspireerd door hun politieke held. „Hij is van ons afgepakt. Nu mogen wij het proberen.’’",
-"link": "https://www.ad.nl/binnenland/ze-waren-nog-kinderen-toen-fortuyn-werd-vermoord-nu-volgen-ze-zijn-politieke-spoor~a5214251/",
-"datum": "2026-12-20T19:30+00:00",
-"bron": "rss"
-},
-{
-"medium": "de Volkskrant",
-"kop": "Duitse handbalsters verliezen de belangrijkste wedstrijd op het EK, Frankrijk pakt titel",
-"lead": "",
-"link": "https://www.volkskrant.nl/sport/duitse-handbalsters-verliezen-de-belangrijkste-wedstrijd-op-het-ek-frankrijk-pakt-titel~be79d8d5/",
-"datum": "2026-12-20T19:30+00:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Eurostar slachtoffer van cyberaanval: mogelijk gegevens van klanten buitgemaakt",
-"lead": "De hogesnelheidsdienst Eurostar zegt slachtoffer te zijn geworden van een cyberaanval. Daarbij zijn mogelijk gegevens van passagiers gestolen, maar het gaat volgens het bedrijf niet om betaal- en paspoortgegevens of wachtwoorden.",
-"link": "https://www.ad.nl/economie/eurostar-slachtoffer-van-cyberaanval-mogelijk-gegevens-van-klanten-buitgemaakt~a2a977b5/",
-"datum": "2026-12-20T19:26+00:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Manchester United zakt naar laatste plek door nederlaag tegen koploper Arsenal",
-"lead": "Manchester United heeft zondag een nieuw dieptepunt bereikt. De gevallen topclub staat laatste in de Premier League na een nederlaag bij koploper Arsenal: 3-2. Toch was er ook een lichtpuntje voor de ploeg van trainer Mauricio Pochettino.",
-"link": "https://www.nu.nl/voetbal/6420534/manchester-united-zakt-naar-laatste-plek-door-nederlaag-tegen-koploper-arsenal.html",
-"datum": "2026-12-20T19:24+01:00",
-"bron": "rss"
-},
-{
-"medium": "AD",
-"kop": "Tweede dag Serious Request levert ruim 5,7 miljoen op, bijna evenveel als recordbedrag vorig jaar",
-"lead": "De teller van de 3FM-actie Serious Request staat bij de tweede tussenstand op 5.737.896 euro. Dat werd zondagavond bekendgemaakt op NPO 3FM. Het bedrag ligt net onder dat van vorig jaar, toen geld werd opgehaald voor Spieren voor Spieren. Toen stond de teller bij de tweede tussenstand op ruim 5,9 mi…",
-"link": "https://www.ad.nl/show/tweede-dag-serious-request-levert-ruim-5-7-miljoen-op-bijna-evenveel-als-recordbedrag-vorig-jaar~a86ef9fe/",
-"datum": "2026-12-20T19:24+00:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Schade na sabotage op nieuwe spoorlijn tussen Drenthe en Duitsland hersteld",
-"lead": "De treinen op de nieuwe spoorlijn tussen Coevorden en het Duitse Bad Bentheim rijden vanaf maandag volgens de dienstregeling. De schade op het Duitse deel van het traject is hersteld na de sabotage van vorige week.",
-"link": "https://www.nu.nl/binnenland/6420538/schade-na-sabotage-op-nieuwe-spoorlijn-tussen-drenthe-en-duitsland-hersteld.html",
-"datum": "2026-12-20T19:21+01:00",
-"bron": "rss"
-},
-{
-"medium": "NU.nl",
-"kop": "Malediven claimen Britse eilandengroep die aan Mauritius wordt overgedragen",
-"lead": "De Malediven hebben documenten vrijgegeven die zouden aantonen dat ze een historische aanspraak maken op de Chagos-eilanden. De eilanden horen sinds 1965 bij het Verenigd Koninkrijk, maar de Britten wilden de eilanden overdragen aan Mauritius.",
-"link": "https://www.nu.nl/buitenland/6420533/malediven-claimen-britse-eilandengroep-die-aan-mauritius-wordt-overgedragen.html",
-"datum": "2026-12-20T19:08+01:00",
-"bron": "rss"
-},
-{
-"medium": "NRC",
-"kop": "Kleine partijen zijn meer dan alleen splinters, lieten ze dit jaar zien",
-"lead": "Ook kleine partijen kunnen een vitale rol spelen in de parlementaire democratie. Meer dan ooit drukten kleine partijen het afgelopen jaar hun stempel op politiek en bestuur.",
-"link": "https://www.nrc.nl/nieuws/2026/12/20/kleine-partijen-zijn-meer-dan-alleen-splinters-lieten-ze-dit-jaar-zien-a4944184",
-"datum": "2026-12-20T19:08+01:00",
-"bron": "rss"
-},
-{
-"medium": "FD",
-"kop": "Ardian werd doelwit van cyberaanval",
-"lead": "De Franse investeringsmaatschappij Ardian is doelwit geworden van een cyberaanval. Dat meldt persbureau Reuters.",
-"link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28bc7b40104b499324ed3f9f2f55f8&url=https%3a%2f%2ffd.nl%2f-%2f1623368%2fardian-werd-doelwit-van-cyberaanval&c=5117183462993948896&mkt=en-us",
-"datum": "2026-12-20T19:04+00:00",
-"bron": "bing"
-},
-{
-"medium": "NOS",
-"kop": "Maastricht krijgt herdenkingsmonument voor zwarte Amerikaanse WO II-soldaten",
-"lead": "Het verwachte herdenkingsmonument voor zwarte soldaten die hebben geholpen bij de bevrijding van Nederland in de Tweede Wereldoorlog, komt in Maastricht. L1 Nieuws meldt dat er behoefte was aan zo'n monument nadat vorig jaar panelen over zwarte soldaten in Margraten zonder opgaaf van reden waren weg…",
-"link": "https://nos.nl/l/2644811",
-"datum": "2026-12-20T19:02+01:00",
 "bron": "rss"
 }
 ]

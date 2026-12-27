@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-27T05:48+00:00",
+ "opgehaald": "2026-12-27T13:21+00:00",
  "feeds": {
   "https://feeds.nos.nl/nosnieuwsalgemeen": {
    "medium": "NOS",
@@ -19,17 +19,17 @@
   "https://feeds.nos.nl/nosnieuwspolitiek": {
    "medium": "NOS",
    "ok": true,
-   "items": 0
+   "items": 1
   },
   "https://feeds.nos.nl/nosnieuwseconomie": {
    "medium": "NOS",
    "ok": true,
-   "items": 4
+   "items": 5
   },
   "https://www.nu.nl/rss/Algemeen": {
    "medium": "NU.nl",
    "ok": true,
-   "items": 30
+   "items": 29
   },
   "https://www.ad.nl/home/rss.xml": {
    "medium": "AD",
@@ -39,12 +39,12 @@
   "https://www.volkskrant.nl/voorpagina/rss.xml": {
    "medium": "de Volkskrant",
    "ok": true,
-   "items": 25
+   "items": 30
   },
   "https://www.trouw.nl/voorpagina/rss.xml": {
    "medium": "Trouw",
    "ok": true,
-   "items": 39
+   "items": 34
   },
   "https://www.telegraaf.nl/rss": {
    "medium": "De Telegraaf",
@@ -54,7 +54,7 @@
   "https://www.nrc.nl/rss/": {
    "medium": "NRC",
    "ok": true,
-   "items": 34
+   "items": 38
   },
   "https://www.bing.com/news/search?q=site%3Artl.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "RTL Nieuws",
@@ -84,7 +84,7 @@
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
    "medium": "BBC",
    "ok": true,
-   "items": 31
+   "items": 33
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
    "medium": "Al Jazeera",

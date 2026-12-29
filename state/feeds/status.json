@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-29T02:58+00:00",
+ "opgehaald": "2026-12-29T12:35+00:00",
  "feeds": {
   "https://feeds.nos.nl/nosnieuwsalgemeen": {
    "medium": "NOS",
@@ -24,7 +24,7 @@
   "https://feeds.nos.nl/nosnieuwseconomie": {
    "medium": "NOS",
    "ok": true,
-   "items": 6
+   "items": 7
   },
   "https://www.nu.nl/rss/Algemeen": {
    "medium": "NU.nl",
@@ -39,12 +39,12 @@
   "https://www.volkskrant.nl/voorpagina/rss.xml": {
    "medium": "de Volkskrant",
    "ok": true,
-   "items": 47
+   "items": 51
   },
   "https://www.trouw.nl/voorpagina/rss.xml": {
    "medium": "Trouw",
    "ok": true,
-   "items": 58
+   "items": 53
   },
   "https://www.telegraaf.nl/rss": {
    "medium": "De Telegraaf",
@@ -54,12 +54,12 @@
   "https://www.nrc.nl/rss/": {
    "medium": "NRC",
    "ok": true,
-   "items": 53
+   "items": 57
   },
   "https://www.bing.com/news/search?q=site%3Artl.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "RTL Nieuws",
-   "ok": true,
-   "items": 12
+   "ok": false,
+   "fout": "not well-formed (invalid token): line 1, column 41"
   },
   "https://www.bing.com/news/search?q=site%3Afd.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "FD",
@@ -73,18 +73,18 @@
   },
   "https://www.bing.com/news/search?q=site%3Atelegraaf.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "De Telegraaf",
-   "ok": true,
-   "items": 0
+   "ok": false,
+   "fout": "not well-formed (invalid token): line 1, column 41"
   },
   "https://www.bing.com/news/search?q=site%3Aanp.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "ANP",
-   "ok": false,
-   "fout": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 5
   },
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
    "medium": "BBC",
    "ok": true,
-   "items": 22
+   "items": 25
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
    "medium": "Al Jazeera",
@@ -98,13 +98,13 @@
   },
   "https://www.bing.com/news/search?q=site%3Areuters.com&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "Reuters",
-   "ok": true,
-   "items": 12
+   "ok": false,
+   "fout": "not well-formed (invalid token): line 1, column 41"
   },
   "https://www.bing.com/news/search?q=site%3Aapnews.com&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "AP",
-   "ok": true,
-   "items": 12
+   "ok": false,
+   "fout": "not well-formed (invalid token): line 1, column 41"
   }
  }
 }

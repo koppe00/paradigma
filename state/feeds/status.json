@@ -1,5 +1,5 @@
 {
- "opgehaald": "2026-12-31T17:55+00:00",
+ "opgehaald": "2026-12-31T23:38+00:00",
  "feeds": {
   "https://feeds.nos.nl/nosnieuwsalgemeen": {
    "medium": "NOS",
@@ -24,7 +24,7 @@
   "https://feeds.nos.nl/nosnieuwseconomie": {
    "medium": "NOS",
    "ok": true,
-   "items": 11
+   "items": 10
   },
   "https://www.nu.nl/rss/Algemeen": {
    "medium": "NU.nl",
@@ -39,12 +39,12 @@
   "https://www.volkskrant.nl/voorpagina/rss.xml": {
    "medium": "de Volkskrant",
    "ok": true,
-   "items": 65
+   "items": 64
   },
   "https://www.trouw.nl/voorpagina/rss.xml": {
    "medium": "Trouw",
    "ok": true,
-   "items": 63
+   "items": 62
   },
   "https://www.telegraaf.nl/rss": {
    "medium": "De Telegraaf",
@@ -54,7 +54,7 @@
   "https://www.nrc.nl/rss/": {
    "medium": "NRC",
    "ok": true,
-   "items": 64
+   "items": 63
   },
   "https://www.bing.com/news/search?q=site%3Artl.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "RTL Nieuws",
@@ -78,13 +78,13 @@
   },
   "https://www.bing.com/news/search?q=site%3Aanp.nl&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "ANP",
-   "ok": false,
-   "fout": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 8
   },
   "https://feeds.bbci.co.uk/news/world/rss.xml": {
    "medium": "BBC",
    "ok": true,
-   "items": 33
+   "items": 37
   },
   "https://www.aljazeera.com/xml/rss/all.xml": {
    "medium": "Al Jazeera",
@@ -98,8 +98,8 @@
   },
   "https://www.bing.com/news/search?q=site%3Areuters.com&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "Reuters",
-   "ok": false,
-   "fout": "not well-formed (invalid token): line 1, column 41"
+   "ok": true,
+   "items": 12
   },
   "https://www.bing.com/news/search?q=site%3Aapnews.com&format=rss&qft=sortbydate%3D%221%22": {
    "medium": "AP",
